@@ -1,6 +1,27 @@
 {
-  "generatedAt": "2026-11-30T04:04:36.542Z",
+  "generatedAt": "2026-12-02T18:09:10.152Z",
   "events": [
+    {
+      "appId": 2278830,
+      "name": "GunSuit Guardians",
+      "added": 11,
+      "total": 53,
+      "date": "2026-12-02"
+    },
+    {
+      "appId": 701160,
+      "name": "Kingdom Two Crowns",
+      "added": 11,
+      "total": 57,
+      "date": "2026-12-02"
+    },
+    {
+      "appId": 1127500,
+      "name": "Mini Motorways",
+      "added": 5,
+      "total": 175,
+      "date": "2026-12-02"
+    },
     {
       "appId": 227300,
       "name": "Euro Truck Simulator 2",
@@ -112,13 +133,6 @@
       "added": 1,
       "total": 37,
       "date": "2026-09-04"
-    },
-    {
-      "appId": 813780,
-      "name": "Age of Empires II: Definitive Edition",
-      "added": 13,
-      "total": 370,
-      "date": "2026-09-02"
     }
   ]
 }
