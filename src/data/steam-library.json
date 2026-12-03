@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-12-02T18:09:10.134Z",
+  "fetchedAt": "2026-12-03T22:07:30.466Z",
   "profile": {
     "steamId": "76561198063836659",
     "personaName": "Manxus",
     "avatarUrl": "https://avatars.steamstatic.com/f2ae06c1a578e40f3ebaa08c64d69c726a6026f0_full.jpg",
     "profileUrl": "https://steamcommunity.com/id/manxuss/",
-    "lastLogoff": 1796228545
+    "lastLogoff": 1796330692
   },
   "games": [
     {
@@ -6446,7 +6446,7 @@
     {
       "appId": 1343400,
       "name": "RuneScape",
-      "playtimeHours": 1582.9,
+      "playtimeHours": 1584.5,
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/1343400/55a774ff8df98442993a6290f0f0153d32b638a8.jpg",
       "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1343400/164e54273831e76f820378b4c6e0c21e0a4834e2/header.jpg?t=1771947591",
       "genres": [
@@ -34792,7 +34792,7 @@
     {
       "appId": 1267910,
       "name": "Melvor Idle",
-      "playtimeHours": 225.1,
+      "playtimeHours": 226.3,
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/1267910/88eca64c662c128de095b4e452881398ac71969c.jpg",
       "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1267910/header.jpg?t=1718290779",
       "genres": [
@@ -86271,6 +86271,20 @@
       }
     },
     {
+      "appId": 3809900,
+      "name": "Habbo Hotel: Origins",
+      "playtimeHours": 57.3,
+      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/3809900/711460e96508785cefae53b05debeff63f4ad930.jpg",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/3809900/header.jpg",
+      "genres": [],
+      "playerModes": [],
+      "hardwareSupport": [],
+      "releaseDate": null,
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3809900/75bbbb3348f27099951079822249bd4bda81966d/library_capsule_2x.jpg",
+      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3809900/e04036cdb75e1da7a3c158b72edb029dffdd8644/library_header_2x.jpg",
+      "achievements": null
+    },
+    {
       "appId": 1272080,
       "name": "PAYDAY 3",
       "playtimeHours": 57.2,
@@ -92084,20 +92098,6 @@
         "total": 60,
         "unlocked": 0
       }
-    },
-    {
-      "appId": 3809900,
-      "name": "Habbo Hotel: Origins",
-      "playtimeHours": 48.5,
-      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/3809900/711460e96508785cefae53b05debeff63f4ad930.jpg",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/3809900/header.jpg",
-      "genres": [],
-      "playerModes": [],
-      "hardwareSupport": [],
-      "releaseDate": null,
-      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3809900/75bbbb3348f27099951079822249bd4bda81966d/library_capsule_2x.jpg",
-      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3809900/e04036cdb75e1da7a3c158b72edb029dffdd8644/library_header_2x.jpg",
-      "achievements": null
     },
     {
       "appId": 3314790,
@@ -126692,193 +126692,9 @@
       }
     },
     {
-      "appId": 339160,
-      "name": "Tales of the Orient: The Rising Sun",
-      "playtimeHours": 24.1,
-      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/339160/d761a0f46e033f019f82e939789e5cb1b12752aa.jpg",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/339160/header.jpg?t=1739448313",
-      "genres": [
-        "Casual",
-        "Indie"
-      ],
-      "playerModes": [
-        "Single-player"
-      ],
-      "hardwareSupport": [],
-      "releaseDate": "Feb 27, 2015",
-      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/339160/library_600x900_2x.jpg",
-      "libraryHeaderUrl": null,
-      "achievements": {
-        "total": 16,
-        "unlocked": 16,
-        "items": [
-          {
-            "apiName": "TALES_1",
-            "name": "Good Start",
-            "description": "Complete 1 Level!",
-            "icon": "75975c08675dfbc1c4a941ec0f96ac1b2ab1b10b",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1457369159,
-            "globalPct": 26.1
-          },
-          {
-            "apiName": "TALES_2",
-            "name": "Keep Going",
-            "description": "Complete 5 Levels!",
-            "icon": "2ee99356b924961d71305154e9a6834cc72877d4",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1457373437,
-            "globalPct": 21.5
-          },
-          {
-            "apiName": "TALES_3",
-            "name": "10 is good!",
-            "description": "Complete 10 levels!",
-            "icon": "d3069091b5f5600aec313d73d55a180f5ac94ab8",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1457385329,
-            "globalPct": 19.6
-          },
-          {
-            "apiName": "TALES_4",
-            "name": "1/4 of the way!",
-            "description": "Complete 25 levels!",
-            "icon": "21d39c848cb468f5ecdd4c199b10afe364dd8884",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1457449870,
-            "globalPct": 15.6
-          },
-          {
-            "apiName": "TALES_5",
-            "name": "Half way!",
-            "description": "Complete 50 levels!",
-            "icon": "6e1c802cc9c28442ec3ee0cca7b5c1e12cf85471",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1457559696,
-            "globalPct": 13.2
-          },
-          {
-            "apiName": "TALES_6",
-            "name": "Almost there!",
-            "description": "Complete 75 levels!",
-            "icon": "31bad58cbd08abf2c590372c7bcf1583769f7e0d",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1457889079,
-            "globalPct": 12.1
-          },
-          {
-            "apiName": "TALES_7",
-            "name": "You did it!",
-            "description": "Complete 100 levels!",
-            "icon": "eede7445b4098f493dc0ef0e635c2541a8dd077c",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1458041413,
-            "globalPct": 11.4
-          },
-          {
-            "apiName": "TALES_8",
-            "name": "1 Hour!",
-            "description": "Play the Game for 1 Hour!",
-            "icon": "076efc4c2bbf18ac67159f4a8899d043ec51c8f0",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1457372561,
-            "globalPct": 21.1
-          },
-          {
-            "apiName": "TALES_9",
-            "name": "5 Hours!",
-            "description": "Play the Game for 5 Hours!",
-            "icon": "e46e0e1595f5d71f6d56bada2924c338018fd9ed",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1457457118,
-            "globalPct": 14
-          },
-          {
-            "apiName": "TALES_10",
-            "name": "10 Hours!",
-            "description": "Play the Game for 10 Hours!",
-            "icon": "43e66ab6fb50bc1d851e16acfe507ceee78cdf55",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1457564609,
-            "globalPct": 11.3
-          },
-          {
-            "apiName": "TALES_11",
-            "name": "I can't stop playing!",
-            "description": "Complete 200 levels!",
-            "icon": "e79552ca71d62dc1d7098d55de4f577c5132312e",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1496015285,
-            "globalPct": 7.2
-          },
-          {
-            "apiName": "TALES_12",
-            "name": "Constructor",
-            "description": "Buy your first building",
-            "icon": "92f90ca7291e8d6d66a92dbd6ab7f86dd6198fce",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1457369200,
-            "globalPct": 25.1
-          },
-          {
-            "apiName": "TALES_13",
-            "name": "Happy Ending",
-            "description": "Complete the game",
-            "icon": "c9c6299a33e82b7a38d6b165ff453d76bc91e921",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1458041448,
-            "globalPct": 11.3
-          },
-          {
-            "apiName": "TALES_SWAP",
-            "name": "Swap Mode",
-            "description": "Play a level on Swap Mode!",
-            "icon": "696f3eb3b8e9dcf1b0eb8e4f500f2a8f1c2c39ee",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1457369159,
-            "globalPct": 24.5
-          },
-          {
-            "apiName": "TALES_CHAIN",
-            "name": "Chain Mode",
-            "description": "Complete a level on Chain Mode!",
-            "icon": "a58aa5fb1d6f9987820942730fccf793c1beb313",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1457373865,
-            "globalPct": 17.5
-          },
-          {
-            "apiName": "TALES_POP",
-            "name": "Pop Mode",
-            "description": "Complete a level on Pop Mode!",
-            "icon": "69e547a61d5fc19d57a4870765610bc0ee45870c",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1457373437,
-            "globalPct": 18.6
-          }
-        ]
-      }
-    },
-    {
       "appId": 2766910,
       "name": "PengPong",
-      "playtimeHours": 24,
+      "playtimeHours": 24.5,
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/2766910/10d6718b87ebc4212b195a4d63f1dee74ea0c9f0.jpg",
       "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2766910/8f95b9be5cb5fa43ca802c35045eab30057533d5/header.jpg?t=1794386513",
       "genres": [
@@ -127888,6 +127704,190 @@
             "unlocked": true,
             "unlockTime": 1795950622,
             "globalPct": 6.2
+          }
+        ]
+      }
+    },
+    {
+      "appId": 339160,
+      "name": "Tales of the Orient: The Rising Sun",
+      "playtimeHours": 24.1,
+      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/339160/d761a0f46e033f019f82e939789e5cb1b12752aa.jpg",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/339160/header.jpg?t=1739448313",
+      "genres": [
+        "Casual",
+        "Indie"
+      ],
+      "playerModes": [
+        "Single-player"
+      ],
+      "hardwareSupport": [],
+      "releaseDate": "Feb 27, 2015",
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/339160/library_600x900_2x.jpg",
+      "libraryHeaderUrl": null,
+      "achievements": {
+        "total": 16,
+        "unlocked": 16,
+        "items": [
+          {
+            "apiName": "TALES_1",
+            "name": "Good Start",
+            "description": "Complete 1 Level!",
+            "icon": "75975c08675dfbc1c4a941ec0f96ac1b2ab1b10b",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1457369159,
+            "globalPct": 26.1
+          },
+          {
+            "apiName": "TALES_2",
+            "name": "Keep Going",
+            "description": "Complete 5 Levels!",
+            "icon": "2ee99356b924961d71305154e9a6834cc72877d4",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1457373437,
+            "globalPct": 21.5
+          },
+          {
+            "apiName": "TALES_3",
+            "name": "10 is good!",
+            "description": "Complete 10 levels!",
+            "icon": "d3069091b5f5600aec313d73d55a180f5ac94ab8",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1457385329,
+            "globalPct": 19.6
+          },
+          {
+            "apiName": "TALES_4",
+            "name": "1/4 of the way!",
+            "description": "Complete 25 levels!",
+            "icon": "21d39c848cb468f5ecdd4c199b10afe364dd8884",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1457449870,
+            "globalPct": 15.6
+          },
+          {
+            "apiName": "TALES_5",
+            "name": "Half way!",
+            "description": "Complete 50 levels!",
+            "icon": "6e1c802cc9c28442ec3ee0cca7b5c1e12cf85471",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1457559696,
+            "globalPct": 13.2
+          },
+          {
+            "apiName": "TALES_6",
+            "name": "Almost there!",
+            "description": "Complete 75 levels!",
+            "icon": "31bad58cbd08abf2c590372c7bcf1583769f7e0d",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1457889079,
+            "globalPct": 12.1
+          },
+          {
+            "apiName": "TALES_7",
+            "name": "You did it!",
+            "description": "Complete 100 levels!",
+            "icon": "eede7445b4098f493dc0ef0e635c2541a8dd077c",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1458041413,
+            "globalPct": 11.4
+          },
+          {
+            "apiName": "TALES_8",
+            "name": "1 Hour!",
+            "description": "Play the Game for 1 Hour!",
+            "icon": "076efc4c2bbf18ac67159f4a8899d043ec51c8f0",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1457372561,
+            "globalPct": 21.1
+          },
+          {
+            "apiName": "TALES_9",
+            "name": "5 Hours!",
+            "description": "Play the Game for 5 Hours!",
+            "icon": "e46e0e1595f5d71f6d56bada2924c338018fd9ed",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1457457118,
+            "globalPct": 14
+          },
+          {
+            "apiName": "TALES_10",
+            "name": "10 Hours!",
+            "description": "Play the Game for 10 Hours!",
+            "icon": "43e66ab6fb50bc1d851e16acfe507ceee78cdf55",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1457564609,
+            "globalPct": 11.3
+          },
+          {
+            "apiName": "TALES_11",
+            "name": "I can't stop playing!",
+            "description": "Complete 200 levels!",
+            "icon": "e79552ca71d62dc1d7098d55de4f577c5132312e",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1496015285,
+            "globalPct": 7.2
+          },
+          {
+            "apiName": "TALES_12",
+            "name": "Constructor",
+            "description": "Buy your first building",
+            "icon": "92f90ca7291e8d6d66a92dbd6ab7f86dd6198fce",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1457369200,
+            "globalPct": 25.1
+          },
+          {
+            "apiName": "TALES_13",
+            "name": "Happy Ending",
+            "description": "Complete the game",
+            "icon": "c9c6299a33e82b7a38d6b165ff453d76bc91e921",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1458041448,
+            "globalPct": 11.3
+          },
+          {
+            "apiName": "TALES_SWAP",
+            "name": "Swap Mode",
+            "description": "Play a level on Swap Mode!",
+            "icon": "696f3eb3b8e9dcf1b0eb8e4f500f2a8f1c2c39ee",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1457369159,
+            "globalPct": 24.5
+          },
+          {
+            "apiName": "TALES_CHAIN",
+            "name": "Chain Mode",
+            "description": "Complete a level on Chain Mode!",
+            "icon": "a58aa5fb1d6f9987820942730fccf793c1beb313",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1457373865,
+            "globalPct": 17.5
+          },
+          {
+            "apiName": "TALES_POP",
+            "name": "Pop Mode",
+            "description": "Complete a level on Pop Mode!",
+            "icon": "69e547a61d5fc19d57a4870765610bc0ee45870c",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1457373437,
+            "globalPct": 18.6
           }
         ]
       }
@@ -225530,6 +225530,321 @@
       }
     },
     {
+      "appId": 421040,
+      "name": "Plantera",
+      "playtimeHours": 6.7,
+      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/421040/59e3b68f6dcfc375411d777393444ce91de783a6.jpg",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/421040/header.jpg?t=1792166165",
+      "genres": [
+        "Casual",
+        "Indie",
+        "Simulation"
+      ],
+      "playerModes": [
+        "Single-player"
+      ],
+      "hardwareSupport": [],
+      "releaseDate": "Jan 28, 2016",
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/421040/library_600x900_2x.jpg",
+      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/421040/library_header.jpg",
+      "achievements": {
+        "total": 29,
+        "unlocked": 28,
+        "items": [
+          {
+            "apiName": "01",
+            "name": "Scarecrow",
+            "description": "Scare away 500 birds",
+            "icon": "0299589605a78df240ee4a58a81e97acb235ead3",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796164381,
+            "globalPct": 38.5
+          },
+          {
+            "apiName": "02",
+            "name": "Fox Hunter",
+            "description": "Scare away 100 foxes",
+            "icon": "4e36f8049d688ce8f73e16e52d2bf91ce222b362",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796146101,
+            "globalPct": 45.2
+          },
+          {
+            "apiName": "03",
+            "name": "Wolf Hunter",
+            "description": "Scare away 100 wolves",
+            "icon": "4437510e717a78273f525554e11f6ba327178016",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796139156,
+            "globalPct": 41.9
+          },
+          {
+            "apiName": "04",
+            "name": "Bunny Hunter",
+            "description": "Scare away 100 bunnies",
+            "icon": "a2ef922ee6050eee1599ead8d34845b3a1280fd8",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796134442,
+            "globalPct": 54.2
+          },
+          {
+            "apiName": "05",
+            "name": "Expander",
+            "description": "Buy 5 garden expansions",
+            "icon": "cf3e8d7a1d95d9d2499aa7cee924526aac544221",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796134281,
+            "globalPct": 58
+          },
+          {
+            "apiName": "06",
+            "name": "Freeholder",
+            "description": "Buy 15 garden expansions",
+            "icon": "35530ad134d5353a2553986898bcea36d3b554ed",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796139203,
+            "globalPct": 41.3
+          },
+          {
+            "apiName": "07",
+            "name": "Land Owner",
+            "description": "Buy 25 garden expansions",
+            "icon": "e7058e4cf849e26e8536a7570fca19ca6d6ccad6",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796259065,
+            "globalPct": 26.2
+          },
+          {
+            "apiName": "08",
+            "name": "Planter",
+            "description": "Have planted a total of 50 plants",
+            "icon": "75f4b0730cc0abe307a58185c3e03714e2d1adf0",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796146112,
+            "globalPct": 22.9
+          },
+          {
+            "apiName": "09",
+            "name": "Grower",
+            "description": "Have planted a total of 50 bushes",
+            "icon": "4126a60446445b2038f0f17cb6cff1df9560d5ba",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796145507,
+            "globalPct": 22.1
+          },
+          {
+            "apiName": "10",
+            "name": "Landscaper",
+            "description": "Have planted a total of 50 trees",
+            "icon": "1295c995bbf61509c504fd4703f51f4b4b3706e3",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796164760,
+            "globalPct": 18.9
+          },
+          {
+            "apiName": "11",
+            "name": "Lots of friends",
+            "description": "Have bought a total of 50 animals",
+            "icon": "d08c48aae7069ab6f257a247ead19ba3695bc9f9",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796152915,
+            "globalPct": 23.6
+          },
+          {
+            "apiName": "12",
+            "name": "Taking out the trash",
+            "description": "Trash 10 items",
+            "icon": "1b2fbd0105809914c895ab3b686cfcbc92ccd04f",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796129479,
+            "globalPct": 50.6
+          },
+          {
+            "apiName": "13",
+            "name": "Rich",
+            "description": "Gather 10k Gold",
+            "icon": "9101b4538b9dc2c4d47a14b6e499fb596a12a34e",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796131129,
+            "globalPct": 60.6
+          },
+          {
+            "apiName": "14",
+            "name": "Wealthy",
+            "description": "Gather 100k Gold",
+            "icon": "4cbf33f5207ac7c44238d2f8c92973e6aeb968e7",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796137387,
+            "globalPct": 53.6
+          },
+          {
+            "apiName": "15",
+            "name": "Worth a million",
+            "description": "Gather 1M Gold",
+            "icon": "e69e28f174ed8ab9922d050dfce341a6397fe931",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796152856,
+            "globalPct": 46.7
+          },
+          {
+            "apiName": "16",
+            "name": "Starting out",
+            "description": "Reach level 10",
+            "icon": "1c90b77ed551168aca2c8cea0ee51b264501037a",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796129668,
+            "globalPct": 67.6
+          },
+          {
+            "apiName": "17",
+            "name": "Apprentice",
+            "description": "Reach level 50",
+            "icon": "196ab70901cf5d5cb2a2b46acd06085540e0d8d2",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796166692,
+            "globalPct": 33.2
+          },
+          {
+            "apiName": "18",
+            "name": "Journeyman",
+            "description": "Reach level 100",
+            "icon": "953615c00cc2da5ceb2086203c72d715a064b096",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 23
+          },
+          {
+            "apiName": "19",
+            "name": "Whack a mole",
+            "description": "Bash 50 moles",
+            "icon": "bb92ca150538f2b95f914f3281449452df1dcbed",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796167083,
+            "globalPct": 31.1
+          },
+          {
+            "apiName": "20",
+            "name": "Entomologist",
+            "description": "Collect 500 butterflies",
+            "icon": "4da3de2e307a7c136624a7616140f5a7dec6f9cf",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796152944,
+            "globalPct": 29.5
+          },
+          {
+            "apiName": "21",
+            "name": "Cameo",
+            "description": "The Loot Hero has appeared!",
+            "icon": "e3ce85fa025e597e57c209c43ef6f9d3deab1671",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796129718,
+            "globalPct": 65.2
+          },
+          {
+            "apiName": "22",
+            "name": "A Real Hero",
+            "description": "The Loot Hero bashed a mean critter!",
+            "icon": "0051fd29bcbdea34a5978c86f2a9b79124fc625e",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796129722,
+            "globalPct": 63.5
+          },
+          {
+            "apiName": "23",
+            "name": "Familiar Face",
+            "description": "The Loot Hero have appeared 5 times",
+            "icon": "131e495928a5cf16034cab0f242d264bb9ae61c1",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796130829,
+            "globalPct": 56.6
+          },
+          {
+            "apiName": "24",
+            "name": "Clank Clank Clank",
+            "description": "The Loot Hero have appeared 25 times",
+            "icon": "f16eef34ab2df5fab4123a0421234c80fa4dd8da",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796145718,
+            "globalPct": 34.4
+          },
+          {
+            "apiName": "25",
+            "name": "Loot Farmer",
+            "description": "The Loot Hero have appeared 50 times",
+            "icon": "79c8bc24e36c4c37c539040e62ab09420b82676a",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796216088,
+            "globalPct": 25.1
+          },
+          {
+            "apiName": "26",
+            "name": "Looter",
+            "description": "Grab gold 100 times from the Loot Hero",
+            "icon": "d78236143c99d0b066df9781f38483b244af13ce",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796138529,
+            "globalPct": 51.8
+          },
+          {
+            "apiName": "27",
+            "name": "Loot Hero",
+            "description": "Grab gold 500 times from the Loot Hero",
+            "icon": "da2164b354b7bd0cd7a6abc264bc7a7ea2d51734",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796145136,
+            "globalPct": 36.9
+          },
+          {
+            "apiName": "28",
+            "name": "Master Looter",
+            "description": "Grab gold 1000 times from the Loot Hero",
+            "icon": "b3c1aa9558f8af9f06e46903a49dd18e44bbfe30",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796145740,
+            "globalPct": 29.3
+          },
+          {
+            "apiName": "29",
+            "name": "Ladybug",
+            "description": "Collect 10 ladybugs",
+            "icon": "6806a59a377373b9c9426832b15bfcc2feb09d88",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796131006,
+            "globalPct": 51.6
+          }
+        ]
+      }
+    },
+    {
       "appId": 320140,
       "name": "Absolute Drift",
       "playtimeHours": 6.7,
@@ -226680,321 +226995,6 @@
             "unlocked": false,
             "unlockTime": 0,
             "globalPct": 4.3
-          }
-        ]
-      }
-    },
-    {
-      "appId": 421040,
-      "name": "Plantera",
-      "playtimeHours": 6.6,
-      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/421040/59e3b68f6dcfc375411d777393444ce91de783a6.jpg",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/421040/header.jpg?t=1792166165",
-      "genres": [
-        "Casual",
-        "Indie",
-        "Simulation"
-      ],
-      "playerModes": [
-        "Single-player"
-      ],
-      "hardwareSupport": [],
-      "releaseDate": "Jan 28, 2016",
-      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/421040/library_600x900_2x.jpg",
-      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/421040/library_header.jpg",
-      "achievements": {
-        "total": 29,
-        "unlocked": 27,
-        "items": [
-          {
-            "apiName": "01",
-            "name": "Scarecrow",
-            "description": "Scare away 500 birds",
-            "icon": "0299589605a78df240ee4a58a81e97acb235ead3",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796164381,
-            "globalPct": 38.5
-          },
-          {
-            "apiName": "02",
-            "name": "Fox Hunter",
-            "description": "Scare away 100 foxes",
-            "icon": "4e36f8049d688ce8f73e16e52d2bf91ce222b362",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796146101,
-            "globalPct": 45.2
-          },
-          {
-            "apiName": "03",
-            "name": "Wolf Hunter",
-            "description": "Scare away 100 wolves",
-            "icon": "4437510e717a78273f525554e11f6ba327178016",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796139156,
-            "globalPct": 41.9
-          },
-          {
-            "apiName": "04",
-            "name": "Bunny Hunter",
-            "description": "Scare away 100 bunnies",
-            "icon": "a2ef922ee6050eee1599ead8d34845b3a1280fd8",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796134442,
-            "globalPct": 54.2
-          },
-          {
-            "apiName": "05",
-            "name": "Expander",
-            "description": "Buy 5 garden expansions",
-            "icon": "cf3e8d7a1d95d9d2499aa7cee924526aac544221",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796134281,
-            "globalPct": 58
-          },
-          {
-            "apiName": "06",
-            "name": "Freeholder",
-            "description": "Buy 15 garden expansions",
-            "icon": "35530ad134d5353a2553986898bcea36d3b554ed",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796139203,
-            "globalPct": 41.3
-          },
-          {
-            "apiName": "07",
-            "name": "Land Owner",
-            "description": "Buy 25 garden expansions",
-            "icon": "e7058e4cf849e26e8536a7570fca19ca6d6ccad6",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 26.2
-          },
-          {
-            "apiName": "08",
-            "name": "Planter",
-            "description": "Have planted a total of 50 plants",
-            "icon": "75f4b0730cc0abe307a58185c3e03714e2d1adf0",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796146112,
-            "globalPct": 22.9
-          },
-          {
-            "apiName": "09",
-            "name": "Grower",
-            "description": "Have planted a total of 50 bushes",
-            "icon": "4126a60446445b2038f0f17cb6cff1df9560d5ba",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796145507,
-            "globalPct": 22.1
-          },
-          {
-            "apiName": "10",
-            "name": "Landscaper",
-            "description": "Have planted a total of 50 trees",
-            "icon": "1295c995bbf61509c504fd4703f51f4b4b3706e3",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796164760,
-            "globalPct": 18.9
-          },
-          {
-            "apiName": "11",
-            "name": "Lots of friends",
-            "description": "Have bought a total of 50 animals",
-            "icon": "d08c48aae7069ab6f257a247ead19ba3695bc9f9",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796152915,
-            "globalPct": 23.6
-          },
-          {
-            "apiName": "12",
-            "name": "Taking out the trash",
-            "description": "Trash 10 items",
-            "icon": "1b2fbd0105809914c895ab3b686cfcbc92ccd04f",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796129479,
-            "globalPct": 50.6
-          },
-          {
-            "apiName": "13",
-            "name": "Rich",
-            "description": "Gather 10k Gold",
-            "icon": "9101b4538b9dc2c4d47a14b6e499fb596a12a34e",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796131129,
-            "globalPct": 60.6
-          },
-          {
-            "apiName": "14",
-            "name": "Wealthy",
-            "description": "Gather 100k Gold",
-            "icon": "4cbf33f5207ac7c44238d2f8c92973e6aeb968e7",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796137387,
-            "globalPct": 53.6
-          },
-          {
-            "apiName": "15",
-            "name": "Worth a million",
-            "description": "Gather 1M Gold",
-            "icon": "e69e28f174ed8ab9922d050dfce341a6397fe931",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796152856,
-            "globalPct": 46.7
-          },
-          {
-            "apiName": "16",
-            "name": "Starting out",
-            "description": "Reach level 10",
-            "icon": "1c90b77ed551168aca2c8cea0ee51b264501037a",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796129668,
-            "globalPct": 67.6
-          },
-          {
-            "apiName": "17",
-            "name": "Apprentice",
-            "description": "Reach level 50",
-            "icon": "196ab70901cf5d5cb2a2b46acd06085540e0d8d2",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796166692,
-            "globalPct": 33.2
-          },
-          {
-            "apiName": "18",
-            "name": "Journeyman",
-            "description": "Reach level 100",
-            "icon": "953615c00cc2da5ceb2086203c72d715a064b096",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 23
-          },
-          {
-            "apiName": "19",
-            "name": "Whack a mole",
-            "description": "Bash 50 moles",
-            "icon": "bb92ca150538f2b95f914f3281449452df1dcbed",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796167083,
-            "globalPct": 31.1
-          },
-          {
-            "apiName": "20",
-            "name": "Entomologist",
-            "description": "Collect 500 butterflies",
-            "icon": "4da3de2e307a7c136624a7616140f5a7dec6f9cf",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796152944,
-            "globalPct": 29.5
-          },
-          {
-            "apiName": "21",
-            "name": "Cameo",
-            "description": "The Loot Hero has appeared!",
-            "icon": "e3ce85fa025e597e57c209c43ef6f9d3deab1671",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796129718,
-            "globalPct": 65.2
-          },
-          {
-            "apiName": "22",
-            "name": "A Real Hero",
-            "description": "The Loot Hero bashed a mean critter!",
-            "icon": "0051fd29bcbdea34a5978c86f2a9b79124fc625e",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796129722,
-            "globalPct": 63.5
-          },
-          {
-            "apiName": "23",
-            "name": "Familiar Face",
-            "description": "The Loot Hero have appeared 5 times",
-            "icon": "131e495928a5cf16034cab0f242d264bb9ae61c1",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796130829,
-            "globalPct": 56.6
-          },
-          {
-            "apiName": "24",
-            "name": "Clank Clank Clank",
-            "description": "The Loot Hero have appeared 25 times",
-            "icon": "f16eef34ab2df5fab4123a0421234c80fa4dd8da",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796145718,
-            "globalPct": 34.4
-          },
-          {
-            "apiName": "25",
-            "name": "Loot Farmer",
-            "description": "The Loot Hero have appeared 50 times",
-            "icon": "79c8bc24e36c4c37c539040e62ab09420b82676a",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796216088,
-            "globalPct": 25.1
-          },
-          {
-            "apiName": "26",
-            "name": "Looter",
-            "description": "Grab gold 100 times from the Loot Hero",
-            "icon": "d78236143c99d0b066df9781f38483b244af13ce",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796138529,
-            "globalPct": 51.8
-          },
-          {
-            "apiName": "27",
-            "name": "Loot Hero",
-            "description": "Grab gold 500 times from the Loot Hero",
-            "icon": "da2164b354b7bd0cd7a6abc264bc7a7ea2d51734",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796145136,
-            "globalPct": 36.9
-          },
-          {
-            "apiName": "28",
-            "name": "Master Looter",
-            "description": "Grab gold 1000 times from the Loot Hero",
-            "icon": "b3c1aa9558f8af9f06e46903a49dd18e44bbfe30",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796145740,
-            "globalPct": 29.3
-          },
-          {
-            "apiName": "29",
-            "name": "Ladybug",
-            "description": "Collect 10 ladybugs",
-            "icon": "6806a59a377373b9c9426832b15bfcc2feb09d88",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796131006,
-            "globalPct": 51.6
           }
         ]
       }
@@ -277773,6 +277773,431 @@
       }
     },
     {
+      "appId": 1091920,
+      "name": "Plantera 2: Golden Acorn",
+      "playtimeHours": 2.6,
+      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/1091920/3db9e663adeec17611e19a87636ebe63f8bd994b.jpg",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091920/header.jpg?t=1778784922",
+      "genres": [
+        "Casual",
+        "Indie",
+        "Simulation"
+      ],
+      "playerModes": [
+        "Single-player"
+      ],
+      "hardwareSupport": [],
+      "releaseDate": "Apr 12, 2023",
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091920/library_600x900_2x.jpg",
+      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091920/library_header.jpg",
+      "achievements": {
+        "total": 40,
+        "unlocked": 23,
+        "items": [
+          {
+            "apiName": "01",
+            "name": "Happy Helper",
+            "description": "Equip a Mellow with a Mask",
+            "icon": "ed608960b1ad353d0df2e5e3e4df071e492f121a",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 51.9
+          },
+          {
+            "apiName": "02",
+            "name": "Stinger",
+            "description": "Bee stings a mean critter",
+            "icon": "728b70a4a3dd5e15fdc81e144bc149049ac5adde",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796306414,
+            "globalPct": 59
+          },
+          {
+            "apiName": "03",
+            "name": "Fisher",
+            "description": "Catch 10 fish",
+            "icon": "c3709e20d9988cfd6eb414fe7f2ef7fa7b3d23dc",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796302260,
+            "globalPct": 88.1
+          },
+          {
+            "apiName": "04",
+            "name": "Flipper",
+            "description": "Dolphins bump 100 fish",
+            "icon": "b1ecd960366acb703f4c90225cc11affd3a013b8",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796331832,
+            "globalPct": 53.7
+          },
+          {
+            "apiName": "05",
+            "name": "Frogger",
+            "description": "Frogs catch 100 butterflies",
+            "icon": "85e8092b688f03d2aa50c8a7f86bdd9ccf7ae0fd",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796306322,
+            "globalPct": 59
+          },
+          {
+            "apiName": "06",
+            "name": "Honeypot",
+            "description": "Bees produce 10 jars of honey",
+            "icon": "63ec390e445f65a534642ca3e70d52b453386fe9",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796306569,
+            "globalPct": 58.5
+          },
+          {
+            "apiName": "07",
+            "name": "Ajabaja",
+            "description": "Make a magpie drop something",
+            "icon": "d69b80ef2ebf74ed182c3f69f2c41e987da58781",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796302538,
+            "globalPct": 89.5
+          },
+          {
+            "apiName": "08",
+            "name": "VaragtP",
+            "description": "Meet VaragtP",
+            "icon": "341cc0298b957cebfd5e1de403d0e6616ab9f7af",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796323837,
+            "globalPct": 55
+          },
+          {
+            "apiName": "09",
+            "name": "Feed the Thieves",
+            "description": "Feed a bunny",
+            "icon": "96844619577dd476308bfd1daf215fec9cc4dd9e",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796302164,
+            "globalPct": 90
+          },
+          {
+            "apiName": "10",
+            "name": "Full Deck",
+            "description": "Unlock all cards",
+            "icon": "5a4fce87728fe7e7a9d7e63bd617b8ca4133a663",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 53.5
+          },
+          {
+            "apiName": "11",
+            "name": "Flora",
+            "description": "Have at least one of each plant",
+            "icon": "b95e1a2bd3acd3c5ab2496c7a7cf6e08d17d9f17",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 47
+          },
+          {
+            "apiName": "12",
+            "name": "Bushy",
+            "description": "Have at least one of each bush",
+            "icon": "fa65a06cb99c2672e36b19ebe75d2f9d7223a21e",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 47.2
+          },
+          {
+            "apiName": "13",
+            "name": "Timber",
+            "description": "Have at least one of each tree",
+            "icon": "4a17e3e7d80b5a98f55372a9809ac1fb38ad6172",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 46.2
+          },
+          {
+            "apiName": "14",
+            "name": "All the friends",
+            "description": "Have at least one of each item in the animal category",
+            "icon": "81291563f72dfa9f1b2bc8e3cf633353e93c045c",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 50.2
+          },
+          {
+            "apiName": "15",
+            "name": "Decorative",
+            "description": "Have at least one of each decoration",
+            "icon": "2f86c1abce2adb19266edb6e479c826ad019d848",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 50.8
+          },
+          {
+            "apiName": "16",
+            "name": "Hat party",
+            "description": "Have at least one of each hat equipped",
+            "icon": "43bdf3a0b51beddd0c806c3fa94ca4e84af66542",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 48.1
+          },
+          {
+            "apiName": "17",
+            "name": "Special",
+            "description": "Have at least one of each item in the special category",
+            "icon": "0f6004d5d9ced3ea07366f57a5b019e4fa9d88a6",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 52.2
+          },
+          {
+            "apiName": "18",
+            "name": "Plantera",
+            "description": "Have at least one of each item in your garden",
+            "icon": "605b4697b4f25c70e02c90f0fc500ca9484c9114",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 44.7
+          },
+          {
+            "apiName": "19",
+            "name": "Birdhouse",
+            "description": "Minibirds produce 10 eggs",
+            "icon": "c0ec3aa8fb8a36628788a7c0cf3b95ed9931041a",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796305034,
+            "globalPct": 62.9
+          },
+          {
+            "apiName": "20",
+            "name": "Deco Points",
+            "description": "Have a Deco Point of at least 10000",
+            "icon": "08bff588bfa59a5d22ac3969d77531d057d88a01",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796306716,
+            "globalPct": 58.1
+          },
+          {
+            "apiName": "21",
+            "name": "Deco Bonanza",
+            "description": "Have a Deco Point of at least 25000",
+            "icon": "a69d72f710d86b6bcd8004b2ab7db44e2c159ab2",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796332589,
+            "globalPct": 53.4
+          },
+          {
+            "apiName": "22",
+            "name": "Deco Mania",
+            "description": "Have a Deco Point of at least 50000",
+            "icon": "3906be7992df4245414b47e179a8597b4d8e5826",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 52.4
+          },
+          {
+            "apiName": "23",
+            "name": "Golden Acorn",
+            "description": "Gather or generate a total of 10 Golden Acorns",
+            "icon": "cfdae8e0067b151d48ed5261091bb52c4323e77f",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796304408,
+            "globalPct": 66.7
+          },
+          {
+            "apiName": "24",
+            "name": "Falling Gold",
+            "description": "Gather or generate a total of 50 Golden Acorns",
+            "icon": "e00bd1944b5c121360e582163a671e5502c06753",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796323020,
+            "globalPct": 57.2
+          },
+          {
+            "apiName": "25",
+            "name": "Gold Growing on Tree",
+            "description": "Gather or generate a total of 100 Golden Acorns",
+            "icon": "ef9e5a155b71aab34a2f1003e9d0b9f05f4490d7",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796324051,
+            "globalPct": 55.6
+          },
+          {
+            "apiName": "26",
+            "name": "Tea the Voice Actor",
+            "description": "Pet Tea the cat in the credits screen",
+            "icon": "11059ef7b6f32a50d1d02c2f6ecb9a2e9d4c84a2",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 43.3
+          },
+          {
+            "apiName": "27",
+            "name": "Oak Tree",
+            "description": "Reach Oak Tree LVL 5",
+            "icon": "52fbf272dda0e4956aaccfbf3b803b14b28a80f4",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796305125,
+            "globalPct": 63
+          },
+          {
+            "apiName": "28",
+            "name": "Big Oak Tree",
+            "description": "Reach Oak Tree LVL 10",
+            "icon": "1540ebdb8114bf0e9ea130851e365d55c4fdce0c",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796323807,
+            "globalPct": 55.5
+          },
+          {
+            "apiName": "29",
+            "name": "Giant Oak Tree",
+            "description": "Reach Oak Tree LVL 15",
+            "icon": "c58910878f2d3c85949c089fa883bd00311860fe",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796332588,
+            "globalPct": 53.1
+          },
+          {
+            "apiName": "30",
+            "name": "Oak Oak Oak",
+            "description": "Reach Oak Tree LVL 20",
+            "icon": "008abe66060ab990894614186772caebeec03776",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 50.1
+          },
+          {
+            "apiName": "31",
+            "name": "Expander",
+            "description": "Buy 5 garden expansions",
+            "icon": "98e580f24150e5e01be2cd3ac60dbd1994ec7aaf",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796304317,
+            "globalPct": 63.1
+          },
+          {
+            "apiName": "32",
+            "name": "Freeholder",
+            "description": "Buy 15 garden expansions",
+            "icon": "fd0c2d01d27e9e4f54e2fa41b1f2c1d4e3e65513",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796331080,
+            "globalPct": 49.5
+          },
+          {
+            "apiName": "33",
+            "name": "Land Owner",
+            "description": "Buy 25 garden expansions",
+            "icon": "dd4b5239c31ccedba2fd869bd35d2208951d6cef",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 43
+          },
+          {
+            "apiName": "34",
+            "name": "Starting out",
+            "description": "Reach level 10",
+            "icon": "60d293b2d862a32c7dd621b2bed3e57e50763ae6",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796302849,
+            "globalPct": 72.2
+          },
+          {
+            "apiName": "35",
+            "name": "Apprentice",
+            "description": "Reach level 50",
+            "icon": "9ebb9afc5f45a957207327db6f056dde6d3e3456",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 49.1
+          },
+          {
+            "apiName": "36",
+            "name": "Journeyman",
+            "description": "Reach level 100",
+            "icon": "5c3cb6461fcdd9b954e99a0d01d6dab98b1597aa",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 42.9
+          },
+          {
+            "apiName": "37",
+            "name": "Rich",
+            "description": "Gather 10k Gold",
+            "icon": "8cbf54a7441f6874b88c1926d418821edd0db99a",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796306252,
+            "globalPct": 60.9
+          },
+          {
+            "apiName": "38",
+            "name": "Wealthy",
+            "description": "Gather 100k Gold",
+            "icon": "bc45ab428688ca943186716bd7244c17e3a61a05",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796331060,
+            "globalPct": 52.8
+          },
+          {
+            "apiName": "39",
+            "name": "Worth a million",
+            "description": "Gather 1M Gold",
+            "icon": "f444adb91aa2ff46ae8a0a2dac776919e88e4f10",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 49.2
+          },
+          {
+            "apiName": "40",
+            "name": "Whack a mole",
+            "description": "Bash 10 moles",
+            "icon": "58549b52f394ab849616690357619558be952ecb",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796302474,
+            "globalPct": 63.1
+          }
+        ]
+      }
+    },
+    {
       "appId": 1331910,
       "name": "Morkredd",
       "playtimeHours": 2.5,
@@ -292553,7 +292978,7 @@
     },
     {
       "appId": 821250,
-      "name": "Flotsam",
+      "name": "Flotsam - A Floating City Builder",
       "playtimeHours": 2,
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/821250/904a15d401d4cb31d19270e0862441663bbe9d6e.jpg",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/821250/header.jpg",
@@ -373745,29 +374170,6 @@
       }
     },
     {
-      "appId": 1091920,
-      "name": "Plantera 2: Golden Acorn",
-      "playtimeHours": 0,
-      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/1091920/3db9e663adeec17611e19a87636ebe63f8bd994b.jpg",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091920/header.jpg?t=1778784922",
-      "genres": [
-        "Casual",
-        "Indie",
-        "Simulation"
-      ],
-      "playerModes": [
-        "Single-player"
-      ],
-      "hardwareSupport": [],
-      "releaseDate": "Apr 12, 2023",
-      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091920/library_600x900_2x.jpg",
-      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091920/library_header.jpg",
-      "achievements": {
-        "total": 40,
-        "unlocked": 0
-      }
-    },
-    {
       "appId": 1091980,
       "name": "The Bard's Tale IV: Director's Cut",
       "playtimeHours": 0,
@@ -379485,6 +379887,7 @@
       ],
       "releaseDate": "Mar 25, 2021",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1388590/library_600x900_2x.jpg",
+      "libraryHeaderUrl": null,
       "achievements": {
         "total": 59,
         "unlocked": 0
@@ -386312,7 +386715,7 @@
     },
     {
       "appId": 2116560,
-      "name": "Cepheus Protocol Experimental Branch",
+      "name": "Cepheus Protocol Closed Beta",
       "playtimeHours": 0,
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/2116560/34054bde6bd85a1299ea5f215164bb6bbed76304.jpg",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/2116560/header.jpg",
@@ -390694,7 +391097,7 @@
       "dateAdded": 1635423098,
       "priority": 0,
       "name": "App 498310",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/498310/1412c64300b702a1aaae52fe6f1b9784b9c9d8db/header.jpg?t=1796089498",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/498310/0f89b3d06f0561d6d9dd69490e3a7e3d8ec8144c/header.jpg?t=1796263074",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/498310/9dc11dd75f05b8769d4eb8ff35fe9fab1ea5a514/library_capsule_2x.jpg"
     },
     {
@@ -391690,7 +392093,7 @@
       "dateAdded": 1628456341,
       "priority": 0,
       "name": "App 727930",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/727930/header.jpg?t=1751545238",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/727930/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/727930/library_600x900_2x.jpg"
     },
     {
@@ -391730,7 +392133,7 @@
       "dateAdded": 1538501315,
       "priority": 392,
       "name": "Mega Man 11",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/742300/header.jpg?t=1787717265",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/742300/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/742300/library_600x900_2x.jpg"
     },
     {
@@ -394395,8 +394798,8 @@
       "priority": 0,
       "name": "Prison Architect 2",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1257610/header.jpg",
-      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1257610/library_600x900_2x.jpg",
-      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1257610/library_header.jpg"
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1257610/c53a9722cf44ac538e6b5aece48c27182d234d85/library_capsule_2x.jpg",
+      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1257610/c886f7fcb2f6133c618015c2c7ae3bc3ac5f7ee6/library_header_2x.jpg"
     },
     {
       "appId": 1259420,
@@ -395369,7 +395772,7 @@
       "dateAdded": 1732207930,
       "priority": 0,
       "name": "Disney Dreamlight Valley",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1401590/6d8dbdfe6e1596412fce1444bad31e4d2b0540c3/header_alt_assets_11.jpg?t=1795532345",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1401590/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1401590/library_600x900_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1401590/c94bb724094cc36681dea5cde132be842b8e5be4/library_header_2x.jpg"
     },
@@ -395532,7 +395935,7 @@
       "priority": 0,
       "name": "Killing Floor 3",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1430190/header.jpg",
-      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1430190/df16545f84dfd5a1916f2c46cf38230c7e82f835/library_capsule_2x.jpg",
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1430190/4d1b8dc62bf7b2552aa182a88bf91903d585b902/library_capsule_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1430190/1eeb014e6ad8187a7cca67c8142feab0d023c320/library_header_2x.jpg"
     },
     {
@@ -395784,7 +396187,7 @@
       "dateAdded": 1627406186,
       "priority": 0,
       "name": "Blue Energy",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1477310/header.jpg?t=1721919175",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1477310/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1477310/library_600x900_2x.jpg"
     },
     {
@@ -395800,7 +396203,7 @@
       "dateAdded": 1702036756,
       "priority": 0,
       "name": "Big Walk",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1478500/62eeee1507dbac905e128a62f2ce690550238db0/header.jpg?t=1785911674",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1478500/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1478500/5ce4747b1a7c3f3431fefd16976ce4316ac3615e/library_capsule_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1478500/62eeee1507dbac905e128a62f2ce690550238db0/library_header_2x.jpg"
     },
@@ -395809,7 +396212,7 @@
       "dateAdded": 1644169957,
       "priority": 0,
       "name": "Tune My Car",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1478730/header.jpg?t=1667475977",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1478730/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1478730/library_600x900_2x.jpg"
     },
     {
@@ -398070,7 +398473,8 @@
       "priority": 0,
       "name": "IDEA",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1873870/header.jpg",
-      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1873870/library_600x900_2x.jpg"
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1873870/library_600x900_2x.jpg",
+      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1873870/673091621db665d499f1cd15205666b0aa40e6be/library_header_2x.jpg"
     },
     {
       "appId": 1874170,
@@ -398974,7 +399378,7 @@
       "priority": 0,
       "name": "Cronos: The New Dawn",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/2101960/header.jpg",
-      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2101960/b3d069a3bf741929a329de50d9828b8e7e7b8ec1/library_capsule_2x.jpg",
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2101960/3f3dca6c68548423f2dd16a7708a1671a64db085/library_capsule_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2101960/d1dc7b5559d7ed576e5b094fe57fdb9c78a607cb/library_header_2x.jpg"
     },
     {
@@ -399784,7 +400188,7 @@
       "dateAdded": 1710119574,
       "priority": 0,
       "name": "Into the Radius 2",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2307350/c392da3c356501b682aca2645f990f14d39bfea4/header.jpg?t=1790683018",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/2307350/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2307350/6fc497a866ce6b849cb1fe8b4370dc33530900dd/library_capsule_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2307350/dd0caf73f4f1e768458707969e6d4bc6976392a8/library_header_2x.jpg"
     },
@@ -399811,7 +400215,7 @@
       "dateAdded": 1779980889,
       "priority": 0,
       "name": "Froguelike",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2315020/8a1f20ee936abd531d5efdac91d040442b2cefe0/header_alt_assets_0.jpg?t=1796232847",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/2315020/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2315020/library_600x900_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2315020/library_header.jpg"
     },
@@ -399856,7 +400260,7 @@
       "dateAdded": 1718473465,
       "priority": 0,
       "name": "God of War Ragnarök",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322010/header.jpg?t=1776465233",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/2322010/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322010/library_600x900_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322010/library_header.jpg"
     },
@@ -399963,7 +400367,7 @@
       "dateAdded": 1749483461,
       "priority": 0,
       "name": "Railborn",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2340970/93fac97732b31fdb3dd1dcc14047eb7179eb0865/header.jpg?t=1795564498",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/2340970/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2340970/a7190a457519b56d2b8c393c2e9c82bca72a3d2c/library_600x900_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2340970/ea098d59d802cd3ad07f5cffd0509c5264fa63f4/library_header_2x.jpg"
     },
@@ -400078,7 +400482,7 @@
       "dateAdded": 1718472919,
       "priority": 0,
       "name": "Black Myth: Wukong",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2358720/header.jpg?t=1760601605",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/2358720/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2358720/library_600x900_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2358720/library_header_2x.jpg"
     },
@@ -400728,7 +401132,7 @@
       "name": "Gray Zone Warfare",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/2479810/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2479810/fa08182d10bd995344caf3bc827d882a328296e8/library_capsule_2x.jpg",
-      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2479810/0992474ceeff2245228858446ccfb618a1d869ff/library_header_2x.jpg"
+      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2479810/cce8bf6b32325d29562a6c1dc24c8e705204ff6a/library_header_2x.jpg"
     },
     {
       "appId": 2482940,
@@ -401515,7 +401919,7 @@
       "name": "Outbound",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/2681030/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2681030/library_600x900_2x.jpg",
-      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2681030/e894f19189ad0fb6b4454cadf342d23374f87016/library_header_2x.jpg"
+      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2681030/1b7dcc770b76fd6b8bdb952d0219133e54e744b9/library_header_2x.jpg"
     },
     {
       "appId": 2681560,
@@ -403423,8 +403827,8 @@
       "priority": 0,
       "name": "Far Far West",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/3124540/header.jpg",
-      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3124540/b24c32ebbee7032db69c4e374617fde75c6abe42/library_capsule_2x.jpg",
-      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3124540/003e2faab114a4e6f42012c32c10ead9fadf7be9/library_header_2x.jpg"
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3124540/c5c3cefcdccdccede46e65aea6fe1eff33bcfc37/library_capsule_2x.jpg",
+      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3124540/5bb8d2fdb359b6460e8a71f155e62b40c2370e9c/library_header_2x.jpg"
     },
     {
       "appId": 3125250,
@@ -406712,7 +407116,7 @@
       "dateAdded": 1760356285,
       "priority": 0,
       "name": "RV There Yet?",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/3949040/header.jpg",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3949040/cae24b4ed7f4531be51f0d63f785b7d253f92dc3/header.jpg?t=1789134289",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3949040/701632e4a84f8378c23fdf18ae127cb6a0f3f904/library_capsule_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3949040/d2a38d8489493837f043dd4ca20cb536e05eb8d4/library_header_2x.jpg"
     },
@@ -408552,7 +408956,7 @@
       "priority": 0,
       "name": "App 4459990",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/4459990/header.jpg",
-      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4459990/9bcf7931988dfdea4a279f58b14fc241bab14217/library_capsule_2x.jpg",
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4459990/0d2061b2ce07e9320c9d51286cfc10c709cc1a8e/library_capsule_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4459990/c319b335377e4921763af03b01c61540e01e1a23/library_header_2x.jpg"
     },
     {
@@ -409658,7 +410062,7 @@
       "name": "App 5243200",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/5243200/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5243200/951e28e1f9ba74d6a8961236dd50c60f5d9cc492/library_capsule_2x.jpg",
-      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5243200/c27319407c2a8c0dfd27e338a5eaddd6631053b2/library_header_2x.jpg"
+      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5243200/156338f62583bc6449139fe0334f3cfe8c3a2a38/library_header_2x.jpg"
     },
     {
       "appId": 5266240,
