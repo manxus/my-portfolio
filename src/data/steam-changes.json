@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T22:07:30.487Z",
+  "generatedAt": "2026-12-04T11:33:50.305Z",
   "events": [
     {
       "appId": 2278830,
@@ -119,20 +119,6 @@
       "added": 6,
       "total": 24,
       "date": "2026-09-09"
-    },
-    {
-      "appId": 714010,
-      "name": "Aimlabs",
-      "added": 14,
-      "total": 114,
-      "date": "2026-09-04"
-    },
-    {
-      "appId": 3694480,
-      "name": "A Game About Feeding A Black Hole",
-      "added": 1,
-      "total": 37,
-      "date": "2026-09-04"
     }
   ]
 }
