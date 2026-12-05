@@ -1,17 +1,17 @@
 {
-  "fetchedAt": "2026-12-04T11:33:50.199Z",
+  "fetchedAt": "2026-12-05T04:11:11.681Z",
   "profile": {
     "steamId": "76561198063836659",
     "personaName": "Manxus",
     "avatarUrl": "https://avatars.steamstatic.com/f2ae06c1a578e40f3ebaa08c64d69c726a6026f0_full.jpg",
     "profileUrl": "https://steamcommunity.com/id/manxuss/",
-    "lastLogoff": 1796382471
+    "lastLogoff": 1796437417
   },
   "games": [
     {
       "appId": 730,
       "name": "Counter-Strike 2",
-      "playtimeHours": 3507.2,
+      "playtimeHours": 3507.4,
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/730/8dbc71957312bbd3baea65848b545be9eae2a355.jpg",
       "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/header.jpg?t=1749053861",
       "genres": [
@@ -34792,7 +34792,7 @@
     {
       "appId": 1267910,
       "name": "Melvor Idle",
-      "playtimeHours": 226.8,
+      "playtimeHours": 227,
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/1267910/88eca64c662c128de095b4e452881398ac71969c.jpg",
       "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1267910/header.jpg?t=1718290779",
       "genres": [
@@ -82757,6 +82757,20 @@
       }
     },
     {
+      "appId": 3809900,
+      "name": "Habbo Hotel: Origins",
+      "playtimeHours": 67.4,
+      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/3809900/711460e96508785cefae53b05debeff63f4ad930.jpg",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/3809900/header.jpg",
+      "genres": [],
+      "playerModes": [],
+      "hardwareSupport": [],
+      "releaseDate": null,
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3809900/75bbbb3348f27099951079822249bd4bda81966d/library_capsule_2x.jpg",
+      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3809900/e04036cdb75e1da7a3c158b72edb029dffdd8644/library_header_2x.jpg",
+      "achievements": null
+    },
+    {
       "appId": 578330,
       "name": "LEGO® City Undercover",
       "playtimeHours": 63,
@@ -83265,20 +83279,6 @@
           }
         ]
       }
-    },
-    {
-      "appId": 3809900,
-      "name": "Habbo Hotel: Origins",
-      "playtimeHours": 61,
-      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/3809900/711460e96508785cefae53b05debeff63f4ad930.jpg",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/3809900/header.jpg",
-      "genres": [],
-      "playerModes": [],
-      "hardwareSupport": [],
-      "releaseDate": null,
-      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3809900/75bbbb3348f27099951079822249bd4bda81966d/library_capsule_2x.jpg",
-      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3809900/e04036cdb75e1da7a3c158b72edb029dffdd8644/library_header_2x.jpg",
-      "achievements": null
     },
     {
       "appId": 205100,
@@ -108666,525 +108666,9 @@
       }
     },
     {
-      "appId": 287390,
-      "name": "Metro: Last Light Redux",
-      "playtimeHours": 33.9,
-      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/287390/7139b7af2ad9d248d21e98302b964cd61474318c.jpg",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/287390/header.jpg?t=1725444535",
-      "genres": [
-        "Action"
-      ],
-      "playerModes": [
-        "Single-player"
-      ],
-      "hardwareSupport": [
-        "Full controller support",
-        "Remote Play on TV"
-      ],
-      "releaseDate": "Aug 25, 2014",
-      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/287390/library_600x900_2x.jpg",
-      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/287390/library_header.jpg",
-      "achievements": {
-        "total": 49,
-        "unlocked": 49,
-        "items": [
-          {
-            "apiName": "air",
-            "name": "Air!",
-            "description": "Spend 30 minutes' worth of Filters.",
-            "icon": "f093ae771a87ed18df7a15ecf6b41dae0de2a44e",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1552590023,
-            "globalPct": 61.4
-          },
-          {
-            "apiName": "antibiotic",
-            "name": "Antibiotic",
-            "description": "Kill 100 Mutants.",
-            "icon": "14af650943d49ca9ce964f58e70526d622fbfbe2",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1552590165,
-            "globalPct": 57.7
-          },
-          {
-            "apiName": "back_to_the_past",
-            "name": "Back to the Past",
-            "description": "See all Visions in the Dead City.",
-            "icon": "87e027d3aa7062536a5448c458a3ff92d32d49cb",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1725220042,
-            "globalPct": 16
-          },
-          {
-            "apiName": "big_momma",
-            "name": "Big Momma",
-            "description": "Kill the Rhino.",
-            "icon": "84affe9236e0db6c02e1e8c64685fb53826955ea",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1561156056,
-            "globalPct": 55
-          },
-          {
-            "apiName": "cest_la_vie",
-            "name": "C'est la vie",
-            "description": "",
-            "icon": "965ab39aed09da5db26c40ab25df3a4892ca69c2",
-            "hidden": true,
-            "unlocked": true,
-            "unlockTime": 1561401287,
-            "globalPct": 42.4
-          },
-          {
-            "apiName": "clean_jailbreak",
-            "name": "Clean Escape",
-            "description": "Escape the chasing Nazis on the REICH level without being caught once.",
-            "icon": "101bb01d90356cd5f8ca6ea4c54d8c97bf29c7ff",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1552222927,
-            "globalPct": 69
-          },
-          {
-            "apiName": "commando",
-            "name": "Commando",
-            "description": "Rescue the Women and Children on the BANDITS level without raising alarm.",
-            "icon": "c078b816399d9d3bc1e5b6ce8c85f06cbc32fb8c",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1725133475,
-            "globalPct": 28.3
-          },
-          {
-            "apiName": "derailed",
-            "name": "Derailed",
-            "description": "Kill all armed enemies on the REVOLUTION level, including all reinforcements.",
-            "icon": "269f58c9e9b442a335bd3684dcbbe0dbe3faeb69",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1725237453,
-            "globalPct": 12.3
-          },
-          {
-            "apiName": "edison",
-            "name": "Edison",
-            "description": "Turn off 40 Lights without breaking them.",
-            "icon": "a909ab4f19330f1676bb720794a511adef3d8c30",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1552504066,
-            "globalPct": 47.1
-          },
-          {
-            "apiName": "engineer",
-            "name": "Engineer",
-            "description": "Use 10 Lever Switches.",
-            "icon": "fa163f7c7baf1cbe5de9945ef1d68933b23bca3a",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1552249795,
-            "globalPct": 66
-          },
-          {
-            "apiName": "ever_vigilant",
-            "name": "Ever Vigilant",
-            "description": "Disarm 10 Traps.",
-            "icon": "484cbb6b52b57025efec8e82b98344de6826bde4",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1680534592,
-            "globalPct": 14.2
-          },
-          {
-            "apiName": "forest_guardian",
-            "name": "Forest Guardian",
-            "description": "Save the Bear from the Watchmen after the fight.",
-            "icon": "f0591fd4162f62abf0aa7f8836a3ede5825af6f7",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1561399045,
-            "globalPct": 39
-          },
-          {
-            "apiName": "freedom",
-            "name": "Freedom!",
-            "description": "Free the Prisoners.",
-            "icon": "eae37ab04fb266c296f9a83056b75a9a466e0b46",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1724960301,
-            "globalPct": 55.6
-          },
-          {
-            "apiName": "invisible_intruder",
-            "name": "Invisible Intruder",
-            "description": "Complete the SEPARATION level without killing or raising alarm.",
-            "icon": "a2c01e0709d04ddafb13a6fcec57134aa0c0d656",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1680614046,
-            "globalPct": 10.1
-          },
-          {
-            "apiName": "invisible_savior",
-            "name": "Invisible Savior",
-            "description": "Complete the FACILITY level without killing or raising alarm.",
-            "icon": "38589f44ee8ccbec5ade3dc716eda3b64d8e0b68",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1680614942,
-            "globalPct": 13.1
-          },
-          {
-            "apiName": "invisible_soldier",
-            "name": "Invisible Soldier",
-            "description": "Complete the REVOLUTION level without killing and raising an alarm.",
-            "icon": "343a92feec9e1f6740090ed09fc7b46f2817f5e5",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1725055660,
-            "globalPct": 11.3
-          },
-          {
-            "apiName": "max",
-            "name": "Cheers!",
-            "description": "Drink at every occasion.",
-            "icon": "3493207175fcf7befcd0ef5be77df4f599cd60ea",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1725134997,
-            "globalPct": 16.1
-          },
-          {
-            "apiName": "mouse",
-            "name": "Mouse",
-            "description": "Complete the ECHOES level undetected by the Watchmen.",
-            "icon": "f81fa92da6e93109a6c795891ad0a1972fad2fae",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1725034054,
-            "globalPct": 55.2
-          },
-          {
-            "apiName": "no_shooting_allowed",
-            "name": "No shooting allowed",
-            "description": "Kill 10 enemies in a row with Throwing Knives.",
-            "icon": "d8fd48d2e61467a6a86a5b6f91a49ef6c0210fc5",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1552594267,
-            "globalPct": 15.7
-          },
-          {
-            "apiName": "not_a_rabbit",
-            "name": "Not A Rabbit",
-            "description": "Finish the ASHES level without taking a hit.",
-            "icon": "71a94ed3ab9b3ae1ccd47a111db242d22923555f",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1724958466,
-            "globalPct": 29.4
-          },
-          {
-            "apiName": "patron_of_the_arts",
-            "name": "Patron of the Arts",
-            "description": "Watch the entire Theater Show.",
-            "icon": "855ab5c74dc8553381290a059ffdd5bd9d6d8da3",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1725037405,
-            "globalPct": 24.4
-          },
-          {
-            "apiName": "published",
-            "name": "Published",
-            "description": "Complete all 43 of Artyom's hidden Diary pages.",
-            "icon": "ae8f1b419e46ee21063003f8b057ad57828ce7e0",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1725224217,
-            "globalPct": 6.1
-          },
-          {
-            "apiName": "pyromaniac",
-            "name": "Pyromaniac",
-            "description": "Burn 50 Cobwebs.",
-            "icon": "72e9ba73a75f763ebc7746319d2fc92203d6782d",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1552250541,
-            "globalPct": 43
-          },
-          {
-            "apiName": "rabbit",
-            "name": "Rabbit",
-            "description": "Complete training sequence.",
-            "icon": "85503a93f75f2384bcecabc2cff9300fed7d41a9",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1552220608,
-            "globalPct": 83.3
-          },
-          {
-            "apiName": "rain_man",
-            "name": "Rain Man",
-            "description": "Complete the BRIDGE level without a kill.",
-            "icon": "fed8eb9bed1bec9b3ad8d7786501f547bfacd479",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1725235829,
-            "globalPct": 8.7
-          },
-          {
-            "apiName": "redemption",
-            "name": "Redemption",
-            "description": "",
-            "icon": "1424f9015d8daad8f50dbb02e99b0bb2a406d300",
-            "hidden": true,
-            "unlocked": true,
-            "unlockTime": 1725224514,
-            "globalPct": 14.9
-          },
-          {
-            "apiName": "reunion",
-            "name": "Reunion",
-            "description": "Find and return the crying child's Teddy Bear.",
-            "icon": "d87d48594760597ed31171e3e07c2c37b04e4eaa",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1725135417,
-            "globalPct": 34.5
-          },
-          {
-            "apiName": "revelation",
-            "name": "Revelation",
-            "description": "",
-            "icon": "e24eb80db8930b965e1bac6661c728a17c3d1930",
-            "hidden": true,
-            "unlocked": true,
-            "unlockTime": 1561399766,
-            "globalPct": 50.5
-          },
-          {
-            "apiName": "revenge",
-            "name": "Revenge",
-            "description": "",
-            "icon": "64ba62fe06a00678c2588c0dcafdd78daf7e0304",
-            "hidden": true,
-            "unlocked": true,
-            "unlockTime": 1725235441,
-            "globalPct": 21.5
-          },
-          {
-            "apiName": "savior",
-            "name": "Savior",
-            "description": "",
-            "icon": "f8bc2458c2647ff96e68914bb354dc23cc48e1fc",
-            "hidden": true,
-            "unlocked": true,
-            "unlockTime": 1725151753,
-            "globalPct": 16.9
-          },
-          {
-            "apiName": "scram",
-            "name": "Scram",
-            "description": "Kill the Watchmen attacking the Railcar without taking any damage.",
-            "icon": "acf3bc03a5be05b985c5f2a162d1c792efc61a23",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1552590009,
-            "globalPct": 23.2
-          },
-          {
-            "apiName": "secret",
-            "name": "Secret",
-            "description": "",
-            "icon": "0385bea6e1984f2bb69cd6950f4fe4cd68bb639f",
-            "hidden": true,
-            "unlocked": true,
-            "unlockTime": 1561204690,
-            "globalPct": 52.3
-          },
-          {
-            "apiName": "shadow",
-            "name": "Shadow",
-            "description": "Stealthily kill 15 Enemies.",
-            "icon": "1ba4cdfbb83656c5df5923c59aaaa8aa496b10bf",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1552501967,
-            "globalPct": 62.2
-          },
-          {
-            "apiName": "soldier",
-            "name": "Soldier",
-            "description": "Kill 100 Human Enemies.",
-            "icon": "22a66dc13d7ef9e8532cfba82f99f0d0ff754e00",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1552503133,
-            "globalPct": 63.7
-          },
-          {
-            "apiName": "tortoise",
-            "name": "Tortoise",
-            "description": "Make 10 Spiders flip belly-up.",
-            "icon": "4ec73e4cf6c3f53441e8fe5b60eefaec2570861d",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1552504458,
-            "globalPct": 32.1
-          },
-          {
-            "apiName": "veteran",
-            "name": "Veteran",
-            "description": "Choose three primary weapons that use different ammo.",
-            "icon": "03459f040462c9a4635bbfdbec66153cc9caedb1",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1680448192,
-            "globalPct": 73.9
-          },
-          {
-            "apiName": "within_a_hair_of_death",
-            "name": "Within a Hair of Death",
-            "description": "Escape from the Red Line.",
-            "icon": "a5a761ed85270215e5db3e7b5efe896a34ba0abc",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1552252853,
-            "globalPct": 66.9
-          },
-          {
-            "apiName": "survival",
-            "name": "Survivor 2034",
-            "description": "Complete the game in Survival Mode.",
-            "icon": "7d65a479163e6e2f7f3d11c9b2d624a6060fef6b",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1561401285,
-            "globalPct": 31.4
-          },
-          {
-            "apiName": "spartan",
-            "name": "Spartan 2034",
-            "description": "Complete the game in Spartan Mode.",
-            "icon": "627f58066a491121368ec96728da1dd54d1991fe",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1725224499,
-            "globalPct": 26.2
-          },
-          {
-            "apiName": "safecracker",
-            "name": "Master Thief",
-            "description": "Open 10 locked safe boxes.",
-            "icon": "e8a8e24a25850b2edcdbff3a5d37363a7176cddb",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1680548671,
-            "globalPct": 15.6
-          },
-          {
-            "apiName": "saboteur",
-            "name": "Saboteur",
-            "description": "Complete the SNIPER TEAM level.",
-            "icon": "6f2e73153123a35189fb52e677b0ad0074cc5706",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1680535330,
-            "globalPct": 9.7
-          },
-          {
-            "apiName": "kshatriya",
-            "name": "Kshatriya",
-            "description": "Complete the KSHATRIYA level.",
-            "icon": "1ccce297c2d72aac9af61075872e6f46fbaa4247",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1680529721,
-            "globalPct": 6.9
-          },
-          {
-            "apiName": "heil_reich",
-            "name": "Hail Reich!",
-            "description": "Complete the HEAVY SQUAD level.",
-            "icon": "66ab78ab38061a7c1ab03e5a231582af1b17d103",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1680448391,
-            "globalPct": 11.6
-          },
-          {
-            "apiName": "testcomplete",
-            "name": "Test Complete",
-            "description": "Complete the TOWER level.",
-            "icon": "bcc33bd6611b993dcbf454fadb5e7138ca6f1126",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1680539487,
-            "globalPct": 5.2
-          },
-          {
-            "apiName": "through_fire",
-            "name": "Through the Fire",
-            "description": "Complete the SPIDER LAIR level.",
-            "icon": "3a085a5b12e9dc0600e00cd886debdb8a584ad02",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1680547185,
-            "globalPct": 8.8
-          },
-          {
-            "apiName": "developer",
-            "name": "Developer",
-            "description": "Spend 1 hour on the DEVELOPER level.",
-            "icon": "01fe0ae6832a381cfd9518496f85252fe4f1f8b2",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1680606523,
-            "globalPct": 6
-          },
-          {
-            "apiName": "atas",
-            "name": "Heads Up!",
-            "description": "Complete the PAVEL level.",
-            "icon": "29b0c00ff38c756c5ab0986c374f6d81a76ffc18",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1680548775,
-            "globalPct": 10.4
-          },
-          {
-            "apiName": "nowayout",
-            "name": "No Way Out",
-            "description": "Complete the KHAN level.",
-            "icon": "cd5bc718dfa9ffed6896aff20be1e6fe971b2e37",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1680602067,
-            "globalPct": 10.2
-          },
-          {
-            "apiName": "sunsetofhope",
-            "name": "The Sunset of Hope",
-            "description": "Complete the ANNA level.",
-            "icon": "25d866ed7d7cdfc2b68a3cdc8623f99d8aa665c6",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1680602884,
-            "globalPct": 11.2
-          }
-        ]
-      }
-    },
-    {
       "appId": 224540,
       "name": "Ace of Spades",
-      "playtimeHours": 33.9,
+      "playtimeHours": 34.1,
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/224540/78082d2c84f67cfb7bd75e9b42c7c412259608bb.jpg",
       "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/224540/header.jpg?t=1636677126",
       "genres": [
@@ -109971,6 +109455,522 @@
             "unlocked": false,
             "unlockTime": 0,
             "globalPct": 1.3
+          }
+        ]
+      }
+    },
+    {
+      "appId": 287390,
+      "name": "Metro: Last Light Redux",
+      "playtimeHours": 33.9,
+      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/287390/7139b7af2ad9d248d21e98302b964cd61474318c.jpg",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/287390/header.jpg?t=1725444535",
+      "genres": [
+        "Action"
+      ],
+      "playerModes": [
+        "Single-player"
+      ],
+      "hardwareSupport": [
+        "Full controller support",
+        "Remote Play on TV"
+      ],
+      "releaseDate": "Aug 25, 2014",
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/287390/library_600x900_2x.jpg",
+      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/287390/library_header.jpg",
+      "achievements": {
+        "total": 49,
+        "unlocked": 49,
+        "items": [
+          {
+            "apiName": "air",
+            "name": "Air!",
+            "description": "Spend 30 minutes' worth of Filters.",
+            "icon": "f093ae771a87ed18df7a15ecf6b41dae0de2a44e",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1552590023,
+            "globalPct": 61.4
+          },
+          {
+            "apiName": "antibiotic",
+            "name": "Antibiotic",
+            "description": "Kill 100 Mutants.",
+            "icon": "14af650943d49ca9ce964f58e70526d622fbfbe2",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1552590165,
+            "globalPct": 57.7
+          },
+          {
+            "apiName": "back_to_the_past",
+            "name": "Back to the Past",
+            "description": "See all Visions in the Dead City.",
+            "icon": "87e027d3aa7062536a5448c458a3ff92d32d49cb",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1725220042,
+            "globalPct": 16
+          },
+          {
+            "apiName": "big_momma",
+            "name": "Big Momma",
+            "description": "Kill the Rhino.",
+            "icon": "84affe9236e0db6c02e1e8c64685fb53826955ea",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1561156056,
+            "globalPct": 55
+          },
+          {
+            "apiName": "cest_la_vie",
+            "name": "C'est la vie",
+            "description": "",
+            "icon": "965ab39aed09da5db26c40ab25df3a4892ca69c2",
+            "hidden": true,
+            "unlocked": true,
+            "unlockTime": 1561401287,
+            "globalPct": 42.4
+          },
+          {
+            "apiName": "clean_jailbreak",
+            "name": "Clean Escape",
+            "description": "Escape the chasing Nazis on the REICH level without being caught once.",
+            "icon": "101bb01d90356cd5f8ca6ea4c54d8c97bf29c7ff",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1552222927,
+            "globalPct": 69
+          },
+          {
+            "apiName": "commando",
+            "name": "Commando",
+            "description": "Rescue the Women and Children on the BANDITS level without raising alarm.",
+            "icon": "c078b816399d9d3bc1e5b6ce8c85f06cbc32fb8c",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1725133475,
+            "globalPct": 28.3
+          },
+          {
+            "apiName": "derailed",
+            "name": "Derailed",
+            "description": "Kill all armed enemies on the REVOLUTION level, including all reinforcements.",
+            "icon": "269f58c9e9b442a335bd3684dcbbe0dbe3faeb69",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1725237453,
+            "globalPct": 12.3
+          },
+          {
+            "apiName": "edison",
+            "name": "Edison",
+            "description": "Turn off 40 Lights without breaking them.",
+            "icon": "a909ab4f19330f1676bb720794a511adef3d8c30",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1552504066,
+            "globalPct": 47.1
+          },
+          {
+            "apiName": "engineer",
+            "name": "Engineer",
+            "description": "Use 10 Lever Switches.",
+            "icon": "fa163f7c7baf1cbe5de9945ef1d68933b23bca3a",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1552249795,
+            "globalPct": 66
+          },
+          {
+            "apiName": "ever_vigilant",
+            "name": "Ever Vigilant",
+            "description": "Disarm 10 Traps.",
+            "icon": "484cbb6b52b57025efec8e82b98344de6826bde4",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1680534592,
+            "globalPct": 14.2
+          },
+          {
+            "apiName": "forest_guardian",
+            "name": "Forest Guardian",
+            "description": "Save the Bear from the Watchmen after the fight.",
+            "icon": "f0591fd4162f62abf0aa7f8836a3ede5825af6f7",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1561399045,
+            "globalPct": 39
+          },
+          {
+            "apiName": "freedom",
+            "name": "Freedom!",
+            "description": "Free the Prisoners.",
+            "icon": "eae37ab04fb266c296f9a83056b75a9a466e0b46",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1724960301,
+            "globalPct": 55.6
+          },
+          {
+            "apiName": "invisible_intruder",
+            "name": "Invisible Intruder",
+            "description": "Complete the SEPARATION level without killing or raising alarm.",
+            "icon": "a2c01e0709d04ddafb13a6fcec57134aa0c0d656",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1680614046,
+            "globalPct": 10.1
+          },
+          {
+            "apiName": "invisible_savior",
+            "name": "Invisible Savior",
+            "description": "Complete the FACILITY level without killing or raising alarm.",
+            "icon": "38589f44ee8ccbec5ade3dc716eda3b64d8e0b68",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1680614942,
+            "globalPct": 13.1
+          },
+          {
+            "apiName": "invisible_soldier",
+            "name": "Invisible Soldier",
+            "description": "Complete the REVOLUTION level without killing and raising an alarm.",
+            "icon": "343a92feec9e1f6740090ed09fc7b46f2817f5e5",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1725055660,
+            "globalPct": 11.3
+          },
+          {
+            "apiName": "max",
+            "name": "Cheers!",
+            "description": "Drink at every occasion.",
+            "icon": "3493207175fcf7befcd0ef5be77df4f599cd60ea",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1725134997,
+            "globalPct": 16.1
+          },
+          {
+            "apiName": "mouse",
+            "name": "Mouse",
+            "description": "Complete the ECHOES level undetected by the Watchmen.",
+            "icon": "f81fa92da6e93109a6c795891ad0a1972fad2fae",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1725034054,
+            "globalPct": 55.2
+          },
+          {
+            "apiName": "no_shooting_allowed",
+            "name": "No shooting allowed",
+            "description": "Kill 10 enemies in a row with Throwing Knives.",
+            "icon": "d8fd48d2e61467a6a86a5b6f91a49ef6c0210fc5",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1552594267,
+            "globalPct": 15.7
+          },
+          {
+            "apiName": "not_a_rabbit",
+            "name": "Not A Rabbit",
+            "description": "Finish the ASHES level without taking a hit.",
+            "icon": "71a94ed3ab9b3ae1ccd47a111db242d22923555f",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1724958466,
+            "globalPct": 29.4
+          },
+          {
+            "apiName": "patron_of_the_arts",
+            "name": "Patron of the Arts",
+            "description": "Watch the entire Theater Show.",
+            "icon": "855ab5c74dc8553381290a059ffdd5bd9d6d8da3",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1725037405,
+            "globalPct": 24.4
+          },
+          {
+            "apiName": "published",
+            "name": "Published",
+            "description": "Complete all 43 of Artyom's hidden Diary pages.",
+            "icon": "ae8f1b419e46ee21063003f8b057ad57828ce7e0",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1725224217,
+            "globalPct": 6.1
+          },
+          {
+            "apiName": "pyromaniac",
+            "name": "Pyromaniac",
+            "description": "Burn 50 Cobwebs.",
+            "icon": "72e9ba73a75f763ebc7746319d2fc92203d6782d",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1552250541,
+            "globalPct": 43
+          },
+          {
+            "apiName": "rabbit",
+            "name": "Rabbit",
+            "description": "Complete training sequence.",
+            "icon": "85503a93f75f2384bcecabc2cff9300fed7d41a9",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1552220608,
+            "globalPct": 83.3
+          },
+          {
+            "apiName": "rain_man",
+            "name": "Rain Man",
+            "description": "Complete the BRIDGE level without a kill.",
+            "icon": "fed8eb9bed1bec9b3ad8d7786501f547bfacd479",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1725235829,
+            "globalPct": 8.7
+          },
+          {
+            "apiName": "redemption",
+            "name": "Redemption",
+            "description": "",
+            "icon": "1424f9015d8daad8f50dbb02e99b0bb2a406d300",
+            "hidden": true,
+            "unlocked": true,
+            "unlockTime": 1725224514,
+            "globalPct": 14.9
+          },
+          {
+            "apiName": "reunion",
+            "name": "Reunion",
+            "description": "Find and return the crying child's Teddy Bear.",
+            "icon": "d87d48594760597ed31171e3e07c2c37b04e4eaa",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1725135417,
+            "globalPct": 34.5
+          },
+          {
+            "apiName": "revelation",
+            "name": "Revelation",
+            "description": "",
+            "icon": "e24eb80db8930b965e1bac6661c728a17c3d1930",
+            "hidden": true,
+            "unlocked": true,
+            "unlockTime": 1561399766,
+            "globalPct": 50.5
+          },
+          {
+            "apiName": "revenge",
+            "name": "Revenge",
+            "description": "",
+            "icon": "64ba62fe06a00678c2588c0dcafdd78daf7e0304",
+            "hidden": true,
+            "unlocked": true,
+            "unlockTime": 1725235441,
+            "globalPct": 21.5
+          },
+          {
+            "apiName": "savior",
+            "name": "Savior",
+            "description": "",
+            "icon": "f8bc2458c2647ff96e68914bb354dc23cc48e1fc",
+            "hidden": true,
+            "unlocked": true,
+            "unlockTime": 1725151753,
+            "globalPct": 16.9
+          },
+          {
+            "apiName": "scram",
+            "name": "Scram",
+            "description": "Kill the Watchmen attacking the Railcar without taking any damage.",
+            "icon": "acf3bc03a5be05b985c5f2a162d1c792efc61a23",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1552590009,
+            "globalPct": 23.2
+          },
+          {
+            "apiName": "secret",
+            "name": "Secret",
+            "description": "",
+            "icon": "0385bea6e1984f2bb69cd6950f4fe4cd68bb639f",
+            "hidden": true,
+            "unlocked": true,
+            "unlockTime": 1561204690,
+            "globalPct": 52.3
+          },
+          {
+            "apiName": "shadow",
+            "name": "Shadow",
+            "description": "Stealthily kill 15 Enemies.",
+            "icon": "1ba4cdfbb83656c5df5923c59aaaa8aa496b10bf",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1552501967,
+            "globalPct": 62.2
+          },
+          {
+            "apiName": "soldier",
+            "name": "Soldier",
+            "description": "Kill 100 Human Enemies.",
+            "icon": "22a66dc13d7ef9e8532cfba82f99f0d0ff754e00",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1552503133,
+            "globalPct": 63.7
+          },
+          {
+            "apiName": "tortoise",
+            "name": "Tortoise",
+            "description": "Make 10 Spiders flip belly-up.",
+            "icon": "4ec73e4cf6c3f53441e8fe5b60eefaec2570861d",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1552504458,
+            "globalPct": 32.1
+          },
+          {
+            "apiName": "veteran",
+            "name": "Veteran",
+            "description": "Choose three primary weapons that use different ammo.",
+            "icon": "03459f040462c9a4635bbfdbec66153cc9caedb1",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1680448192,
+            "globalPct": 73.9
+          },
+          {
+            "apiName": "within_a_hair_of_death",
+            "name": "Within a Hair of Death",
+            "description": "Escape from the Red Line.",
+            "icon": "a5a761ed85270215e5db3e7b5efe896a34ba0abc",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1552252853,
+            "globalPct": 66.9
+          },
+          {
+            "apiName": "survival",
+            "name": "Survivor 2034",
+            "description": "Complete the game in Survival Mode.",
+            "icon": "7d65a479163e6e2f7f3d11c9b2d624a6060fef6b",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1561401285,
+            "globalPct": 31.4
+          },
+          {
+            "apiName": "spartan",
+            "name": "Spartan 2034",
+            "description": "Complete the game in Spartan Mode.",
+            "icon": "627f58066a491121368ec96728da1dd54d1991fe",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1725224499,
+            "globalPct": 26.2
+          },
+          {
+            "apiName": "safecracker",
+            "name": "Master Thief",
+            "description": "Open 10 locked safe boxes.",
+            "icon": "e8a8e24a25850b2edcdbff3a5d37363a7176cddb",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1680548671,
+            "globalPct": 15.6
+          },
+          {
+            "apiName": "saboteur",
+            "name": "Saboteur",
+            "description": "Complete the SNIPER TEAM level.",
+            "icon": "6f2e73153123a35189fb52e677b0ad0074cc5706",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1680535330,
+            "globalPct": 9.7
+          },
+          {
+            "apiName": "kshatriya",
+            "name": "Kshatriya",
+            "description": "Complete the KSHATRIYA level.",
+            "icon": "1ccce297c2d72aac9af61075872e6f46fbaa4247",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1680529721,
+            "globalPct": 6.9
+          },
+          {
+            "apiName": "heil_reich",
+            "name": "Hail Reich!",
+            "description": "Complete the HEAVY SQUAD level.",
+            "icon": "66ab78ab38061a7c1ab03e5a231582af1b17d103",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1680448391,
+            "globalPct": 11.6
+          },
+          {
+            "apiName": "testcomplete",
+            "name": "Test Complete",
+            "description": "Complete the TOWER level.",
+            "icon": "bcc33bd6611b993dcbf454fadb5e7138ca6f1126",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1680539487,
+            "globalPct": 5.2
+          },
+          {
+            "apiName": "through_fire",
+            "name": "Through the Fire",
+            "description": "Complete the SPIDER LAIR level.",
+            "icon": "3a085a5b12e9dc0600e00cd886debdb8a584ad02",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1680547185,
+            "globalPct": 8.8
+          },
+          {
+            "apiName": "developer",
+            "name": "Developer",
+            "description": "Spend 1 hour on the DEVELOPER level.",
+            "icon": "01fe0ae6832a381cfd9518496f85252fe4f1f8b2",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1680606523,
+            "globalPct": 6
+          },
+          {
+            "apiName": "atas",
+            "name": "Heads Up!",
+            "description": "Complete the PAVEL level.",
+            "icon": "29b0c00ff38c756c5ab0986c374f6d81a76ffc18",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1680548775,
+            "globalPct": 10.4
+          },
+          {
+            "apiName": "nowayout",
+            "name": "No Way Out",
+            "description": "Complete the KHAN level.",
+            "icon": "cd5bc718dfa9ffed6896aff20be1e6fe971b2e37",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1680602067,
+            "globalPct": 10.2
+          },
+          {
+            "apiName": "sunsetofhope",
+            "name": "The Sunset of Hope",
+            "description": "Complete the ANNA level.",
+            "icon": "25d866ed7d7cdfc2b68a3cdc8623f99d8aa665c6",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1680602884,
+            "globalPct": 11.2
           }
         ]
       }
@@ -115961,6 +115961,1023 @@
       }
     },
     {
+      "appId": 2766910,
+      "name": "PengPong",
+      "playtimeHours": 28.6,
+      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/2766910/10d6718b87ebc4212b195a4d63f1dee74ea0c9f0.jpg",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2766910/8f95b9be5cb5fa43ca802c35045eab30057533d5/header.jpg?t=1794386513",
+      "genres": [
+        "Action",
+        "Casual",
+        "Indie"
+      ],
+      "playerModes": [
+        "Single-player"
+      ],
+      "hardwareSupport": [
+        "Full controller support"
+      ],
+      "releaseDate": "Aug 20, 2026",
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2766910/cae46f7fb28752c42102b47cd33fbced3b49d723/library_capsule_2x.jpg",
+      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2766910/8f95b9be5cb5fa43ca802c35045eab30057533d5/library_header_2x.jpg",
+      "achievements": {
+        "total": 99,
+        "unlocked": 95,
+        "items": [
+          {
+            "apiName": "ACH_REROLL_7",
+            "name": "Next Item, Please",
+            "description": "You rerolled 7 or more times in a single run. Couldn't find anything you liked?",
+            "icon": "9eec92cc948d3ce643e98d270c1279405d4fba1a",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1794621822,
+            "globalPct": 51.9
+          },
+          {
+            "apiName": "ACH_SKIP_10",
+            "name": "Not My Taste",
+            "description": "You have skipped items 10 times in total.",
+            "icon": "ac337dc288000607dacc42a78a4afcde9ef5e515",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795866585,
+            "globalPct": 12.7
+          },
+          {
+            "apiName": "ACH_DODGE_50",
+            "name": "Fifty-Fifty",
+            "description": "Your evasion chance has reached 50%.",
+            "icon": "b8ea1d86c7122d5a63f375448be92a98277c4e1d",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795703270,
+            "globalPct": 41.8
+          },
+          {
+            "apiName": "ACH_MYSTERY_20",
+            "name": "Enter the Unknown",
+            "description": "You have entered the mystery room 20 times. Curiosity got the better of you!",
+            "icon": "272b0656e5f0e774fdcb51c0db730ca18bd75baf",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795777078,
+            "globalPct": 46.8
+          },
+          {
+            "apiName": "ACH_DIAGONAL_HIT",
+            "name": "The Moment We Waited For",
+            "description": "Were you really waiting for that diagonal hit?",
+            "icon": "c3c2e8954cd7712ad11ee17ee9100f06c5cab99d",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795877994,
+            "globalPct": 3.9
+          },
+          {
+            "apiName": "ACH_JACKPOT",
+            "name": "Jackshot Roulette",
+            "description": "You hit the jackpot at the gambling room. Beginner's luck is truly something else.",
+            "icon": "d34ee80196e2e1c215eaa2b933f70fd758581814",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795866891,
+            "globalPct": 18.6
+          },
+          {
+            "apiName": "ACH_ZERO_MAXHP_CLEAR",
+            "name": "Not Even Half-Life",
+            "description": "You've cleared a level with 0 maximum health. (Any stage/difficulty)",
+            "icon": "18de30d88d00f819b9450e6218e3d0724860284c",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795948384,
+            "globalPct": 2.9
+          },
+          {
+            "apiName": "ACH_DEVIL_SHOP",
+            "name": "Have a Nice Deal",
+            "description": "You purchased an item using HP at the devil's shop. Are you sure it was worth it?",
+            "icon": "5783f1cfdd82db0ceaffbe5798205ff80e3aa483",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1794618885,
+            "globalPct": 65.7
+          },
+          {
+            "apiName": "ACH_CONQUEROR_1",
+            "name": "Conqueror I",
+            "description": "You've defeated 500 monsters. Congratulations.",
+            "icon": "1950629b17b1785c008877cf3ceab168552ef92d",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1794616600,
+            "globalPct": 91.6
+          },
+          {
+            "apiName": "ACH_CONQUEROR_2",
+            "name": "Conqueror II",
+            "description": "You've defeated 1,000 monsters. Congratulations.",
+            "icon": "8fa64ffa0874a2bb72c548b0ba71f1e6e6f0eed9",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1794616899,
+            "globalPct": 88.5
+          },
+          {
+            "apiName": "ACH_CONQUEROR_3",
+            "name": "Conqueror III",
+            "description": "You've defeated 5,000 monsters. Congratulations.",
+            "icon": "4a055053102cc346c2d9134f948c11c5e3064bd7",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1794621172,
+            "globalPct": 68.6
+          },
+          {
+            "apiName": "ACH_CONQUEROR_4",
+            "name": "Conqueror IV",
+            "description": "You've defeated 20,000 monsters. Congratulations.",
+            "icon": "bffdce27c36b297ed5c7645f5551c285861d0f66",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795779517,
+            "globalPct": 35.8
+          },
+          {
+            "apiName": "ACH_CONQUEROR_5",
+            "name": "Conqueror V",
+            "description": "You've defeated 50,000 monsters. Congratulations.",
+            "icon": "5526ea4ede335c3a374624ea242d71e65d0ba8f3",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795866891,
+            "globalPct": 15.9
+          },
+          {
+            "apiName": "ACH_VETERAN_1",
+            "name": "Veteran I",
+            "description": "You've leveled up 10 times. Well done!",
+            "icon": "82e708708d6a018b376b0cf5df5fb6ae487ecc76",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1794616600,
+            "globalPct": 96.8
+          },
+          {
+            "apiName": "ACH_VETERAN_2",
+            "name": "Veteran II",
+            "description": "You've leveled up 30 times. Well done!",
+            "icon": "f9cf196bac40f56ba85a2c4fa70fcaa00dc98547",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1794618271,
+            "globalPct": 88.2
+          },
+          {
+            "apiName": "ACH_VETERAN_3",
+            "name": "Veteran III",
+            "description": "You've leveled up 100 times. Well done!",
+            "icon": "dcaa10cf5ceff9b7cfb6f7f04fe4965cc825b065",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1794622148,
+            "globalPct": 65.5
+          },
+          {
+            "apiName": "ACH_VETERAN_4",
+            "name": "Veteran IV",
+            "description": "You've leveled up 300 times. Well done!",
+            "icon": "48e005b8a9c5434554a83f2453144be46709c3f5",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795783452,
+            "globalPct": 32.4
+          },
+          {
+            "apiName": "ACH_VETERAN_5",
+            "name": "Veteran V",
+            "description": "You've leveled up 500 times. Well done!",
+            "icon": "c38c55fbcec5afbd81894a7394e70f4b8cf3ccfc",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795865438,
+            "globalPct": 16.1
+          },
+          {
+            "apiName": "ACH_RUNNER_1",
+            "name": "Runner I",
+            "description": "You've completed 1 run. Great job!",
+            "icon": "556a9c90902eae73a5cd756a57bfbac9d40c832b",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1794616899,
+            "globalPct": 95.1
+          },
+          {
+            "apiName": "ACH_RUNNER_2",
+            "name": "Runner II",
+            "description": "You've completed 5 runs. Great job!",
+            "icon": "0b4135c8c32cb3439ff5c0191ca1ee03b2eac45a",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795774055,
+            "globalPct": 54.1
+          },
+          {
+            "apiName": "ACH_RUNNER_3",
+            "name": "Runner III",
+            "description": "You've completed 10 runs. Great job!",
+            "icon": "5fdf12850eeb6f2a491f1d02520adfc31b5c4b85",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795865439,
+            "globalPct": 25.9
+          },
+          {
+            "apiName": "ACH_RUNNER_4",
+            "name": "Runner IV",
+            "description": "You've completed 25 runs. Great job!",
+            "icon": "7d666cc20ea5b51c79e90bf6dd5272a38b8eac3f",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796338723,
+            "globalPct": 3.8
+          },
+          {
+            "apiName": "ACH_RUNNER_5",
+            "name": "Runner V",
+            "description": "You've completed 50 runs. Great job!",
+            "icon": "57729c1ee4991799beed8ccb37d2a4c315bf0982",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 0.4
+          },
+          {
+            "apiName": "ACH_LOCKSMITH_1",
+            "name": "Locksmith I",
+            "description": "You've opened 10 chests. What was inside?",
+            "icon": "4210308f4aaa4c3d626a996d3595b2aeb5a1a966",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1794618271,
+            "globalPct": 86.2
+          },
+          {
+            "apiName": "ACH_LOCKSMITH_2",
+            "name": "Locksmith II",
+            "description": "You've opened 30 chests. What was inside?",
+            "icon": "104b4034f87aee518dd87bdf68c0411da5629515",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1794620793,
+            "globalPct": 70.3
+          },
+          {
+            "apiName": "ACH_LOCKSMITH_3",
+            "name": "Locksmith III",
+            "description": "You've opened 50 chests. What was inside?",
+            "icon": "fb2c0e82579c9d7d557e3e46e35d145f84097c42",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795700693,
+            "globalPct": 59.1
+          },
+          {
+            "apiName": "ACH_LOCKSMITH_4",
+            "name": "Locksmith IV",
+            "description": "You've opened 100 chests. What was inside?",
+            "icon": "48bc50e277ec27de31976a0217d798207e8b47d1",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795777078,
+            "globalPct": 39.7
+          },
+          {
+            "apiName": "ACH_LOCKSMITH_5",
+            "name": "Locksmith V",
+            "description": "You've opened 300 chests. What was inside?",
+            "icon": "1625423d37c3cdf3fb0b71d3401658696904a0d7",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795882133,
+            "globalPct": 9.3
+          },
+          {
+            "apiName": "ACH_SPECIALIST_1",
+            "name": "Specialist I",
+            "description": "You've successfully completed 5 contracts. Leave anything to me!",
+            "icon": "d6992b66a2bd8fc122dc1a99e8e189a091bf6daf",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1794618271,
+            "globalPct": 77.1
+          },
+          {
+            "apiName": "ACH_SPECIALIST_2",
+            "name": "Specialist II",
+            "description": "You've successfully completed 10 contracts. Leave anything to me!",
+            "icon": "b2f425a95a41461003a66da213a81eb9575edc50",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1794621172,
+            "globalPct": 61.4
+          },
+          {
+            "apiName": "ACH_SPECIALIST_3",
+            "name": "Specialist III",
+            "description": "You've successfully completed 25 contracts. Leave anything to me!",
+            "icon": "c3b921b3f65f6bd862adc867d61d4eb1ae82bf29",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795779152,
+            "globalPct": 32.8
+          },
+          {
+            "apiName": "ACH_SPECIALIST_4",
+            "name": "Specialist IV",
+            "description": "You've successfully completed 50 contracts. Leave anything to me!",
+            "icon": "02a5b7d137ddf13cd272547744b674e7c7394519",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795861571,
+            "globalPct": 11.7
+          },
+          {
+            "apiName": "ACH_SPECIALIST_5",
+            "name": "Specialist V",
+            "description": "You've successfully completed 100 contracts. Leave anything to me!",
+            "icon": "e66d73ffda79644c4fadce617c056f484e550910",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 2
+          },
+          {
+            "apiName": "ACH_DEVIL_MAY_HEART_1",
+            "name": "Devil May Heart I",
+            "description": "You've offered more than 10 Hearts to the devil at the Devil's Shop.",
+            "icon": "02ad52f30799a562c66917c2dd22eb493ea480a4",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795799304,
+            "globalPct": 41.5
+          },
+          {
+            "apiName": "ACH_DEVIL_MAY_HEART_2",
+            "name": "Devil May Heart II",
+            "description": "You've offered more than 20 Hearts to the devil at the Devil's Shop.",
+            "icon": "fa93acfedbbc1e0ca50e2e560410d1a4897fadcb",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795862954,
+            "globalPct": 24.7
+          },
+          {
+            "apiName": "ACH_DEVIL_MAY_HEART_3",
+            "name": "Devil May Heart III",
+            "description": "You've offered more than 30 Hearts to the devil at the Devil's Shop.",
+            "icon": "9b2880f6c0453e871e4ccca5cbf73dabd91f4c07",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795886044,
+            "globalPct": 15.8
+          },
+          {
+            "apiName": "ACH_DEVIL_MAY_HEART_4",
+            "name": "Devil May Heart IV",
+            "description": "You've offered more than 50 Hearts to the devil at the Devil's Shop.",
+            "icon": "ee79e171b5b5366a15424a3a3adf526f398c1e7d",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795997783,
+            "globalPct": 7.4
+          },
+          {
+            "apiName": "ACH_DEVIL_MAY_HEART_5",
+            "name": "Devil May Heart V",
+            "description": "You've offered more than 100 Hearts to the devil at the Devil's Shop.",
+            "icon": "358fe091d69180de81e123dac764c89583dd32e5",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796428166,
+            "globalPct": 1.7
+          },
+          {
+            "apiName": "ACH_VAST_UNIVERSE_1",
+            "name": "Vast Universe Trainee Cleaner",
+            "description": "You've cleared Level 1 of the Vast Universe stage. Congratulations!",
+            "icon": "5f94812c6bf9e6b77b117b6224028147a2c8453c",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1794615342,
+            "globalPct": 95.6
+          },
+          {
+            "apiName": "ACH_VAST_UNIVERSE_2",
+            "name": "Vast Universe Skilled Cleaner",
+            "description": "You've cleared Level 5 or higher of the Vast Universe stage. Perfect!",
+            "icon": "80561ce4107f9237525f91b1090c95e6ebc3e954",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795874070,
+            "globalPct": 26.6
+          },
+          {
+            "apiName": "ACH_NIGHT_THRILL_PARK_1",
+            "name": "Night Thrill Park Trainee Cleaner",
+            "description": "You've cleared Level 1 of the Night Thrill Park stage. Congratulations!",
+            "icon": "5048f856c596360ecb26bde9f780ce31f10ab247",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1794619742,
+            "globalPct": 74.9
+          },
+          {
+            "apiName": "ACH_NIGHT_THRILL_PARK_2",
+            "name": "Night Thrill Park Skilled Cleaner",
+            "description": "You've cleared Level 5 or higher of the Night Thrill Park stage. Perfect!",
+            "icon": "ec49dba6619aaea5cb2c7c8af7b57410299d4e87",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795879724,
+            "globalPct": 10.1
+          },
+          {
+            "apiName": "ACH_MISCHIEVOUS_ATTIC_1",
+            "name": "Mischievous Attic Trainee Cleaner",
+            "description": "You've cleared Level 1 of the Mischievous Attic stage. Congratulations!",
+            "icon": "9eec0a9797e88e8b66958279a59427475ebbc6ad",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1794622148,
+            "globalPct": 58.1
+          },
+          {
+            "apiName": "ACH_MISCHIEVOUS_ATTIC_2",
+            "name": "Mischievous Attic Skilled Cleaner",
+            "description": "You've cleared Level 5 or higher of the Mischievous Attic stage. Perfect!",
+            "icon": "5c5d93e158b6cb3722413720c5a75d08472fadc1",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795885107,
+            "globalPct": 8.1
+          },
+          {
+            "apiName": "ACH_PENGUIN_JOURNEY_1",
+            "name": "The Penguin's Journey",
+            "description": "You've cleared a stage as Peng.",
+            "icon": "a0ea9a3fe3609949edb410374da664fe03d05fef",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1794616899,
+            "globalPct": 92.3
+          },
+          {
+            "apiName": "ACH_PENGUIN_JOURNEY_2",
+            "name": "The Penguin's Great Journey",
+            "description": "You've cleared a stage at Level 5 or higher as Peng.",
+            "icon": "3d1ed51ba6784b54cceda66cd07625eb7cb36a0c",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795885107,
+            "globalPct": 12.9
+          },
+          {
+            "apiName": "ACH_CROCODILE_JOURNEY_1",
+            "name": "The Crocodile's Journey",
+            "description": "You've cleared a stage as Croco.",
+            "icon": "c34bd6837924762ce2d383ada6012da76e34ec9e",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1794619742,
+            "globalPct": 60.9
+          },
+          {
+            "apiName": "ACH_CROCODILE_JOURNEY_2",
+            "name": "The Crocodile's Great Journey",
+            "description": "You've cleared a stage at Level 5 or higher as Croco.",
+            "icon": "bb8eba600735db5f4be29897adf4575176f0efe5",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795954017,
+            "globalPct": 13
+          },
+          {
+            "apiName": "ACH_WALRUS_JOURNEY_1",
+            "name": "The Walrus's Journey",
+            "description": "You've cleared a stage as Wal.",
+            "icon": "33e2e23917153885da44de0252f0e939ad5312b6",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795796057,
+            "globalPct": 18.8
+          },
+          {
+            "apiName": "ACH_WALRUS_JOURNEY_2",
+            "name": "The Walrus's Great Journey",
+            "description": "You've cleared a stage at Level 5 or higher as Wal.",
+            "icon": "9385a0e224b76da03e5d4f55ba8c6cfdc0f3cc88",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796209502,
+            "globalPct": 7.2
+          },
+          {
+            "apiName": "ACH_POLAR_BEAR_JOURNEY_1",
+            "name": "The Polar Bear's Journey",
+            "description": "You've cleared a stage as Pola.",
+            "icon": "7de7cc1f482f4cccfe859071135143b15a9037e4",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795865438,
+            "globalPct": 30.6
+          },
+          {
+            "apiName": "ACH_POLAR_BEAR_JOURNEY_2",
+            "name": "The Polar Bear's Great Journey",
+            "description": "You've cleared a stage at Level 5 or higher as Pola.",
+            "icon": "01421b69165bdc977cb6d710486c83497b5ae6d7",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796077063,
+            "globalPct": 7.5
+          },
+          {
+            "apiName": "ACH_SEA_OTTER_JOURNEY_1",
+            "name": "The Sea Otter's Journey",
+            "description": "You've cleared a stage as Otter.",
+            "icon": "cd383fb1c1ef4e922206ae3e5172683ffec0702d",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795702690,
+            "globalPct": 45.8
+          },
+          {
+            "apiName": "ACH_SEA_OTTER_JOURNEY_2",
+            "name": "The Sea Otter's Great Journey",
+            "description": "You've cleared a stage at Level 5 or higher as Otter.",
+            "icon": "b4a94b26a7bc92ef4a07f9ab946535682558ef16",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795879724,
+            "globalPct": 15.2
+          },
+          {
+            "apiName": "ACH_MOOSE_JOURNEY_1",
+            "name": "The Moose's Journey",
+            "description": "You've cleared a stage as Mosi.",
+            "icon": "f98464ec26d8318c6b33ac6a5b65eb9a82785852",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795874070,
+            "globalPct": 17.3
+          },
+          {
+            "apiName": "ACH_MOOSE_JOURNEY_2",
+            "name": "The Moose's Great Journey",
+            "description": "You've cleared a stage at Level 5 or higher as Mosi.",
+            "icon": "a6e217e22c24f9e347c4e07846bb651042a8529d",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795874070,
+            "globalPct": 10.9
+          },
+          {
+            "apiName": "ACH_TURTLE_JOURNEY_1",
+            "name": "The Turtle's Journey",
+            "description": "You've cleared a stage as Tleto.",
+            "icon": "694a4bcff2bff6e0ee8a433a58ad218fdc202678",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795789364,
+            "globalPct": 15.3
+          },
+          {
+            "apiName": "ACH_TURTLE_JOURNEY_2",
+            "name": "The Turtle's Great Journey",
+            "description": "You've cleared a stage at Level 5 or higher as Tleto.",
+            "icon": "90f9b3ad8f3ebd26b8709f9d7afd070b65fae737",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796052844,
+            "globalPct": 7.8
+          },
+          {
+            "apiName": "ACH_PLATYPUS_JOURNEY_1",
+            "name": "The Platypus's Journey",
+            "description": "You've cleared a stage as Platy.",
+            "icon": "a640a726bfe345c54cc3224099ce6e9b23f89860",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795782014,
+            "globalPct": 20.5
+          },
+          {
+            "apiName": "ACH_PLATYPUS_JOURNEY_2",
+            "name": "The Platypus's Great Journey",
+            "description": "You've cleared a stage at Level 5 or higher as Platy.",
+            "icon": "e809159d4a223a2f39b16267a5cd00920acac0dd",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795997490,
+            "globalPct": 10.2
+          },
+          {
+            "apiName": "ACH_HOCKEY_PUCK_AMATEUR",
+            "name": "Hockey Puck Amateur",
+            "description": "You've cleared a stage using POWER PLAYER PUCK-12.",
+            "icon": "59358f42300e8412c0f14ef79c9a2f3e7b3d250a",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1794619742,
+            "globalPct": 86
+          },
+          {
+            "apiName": "ACH_HOCKEY_PUCK_PRO",
+            "name": "Hockey Puck Pro",
+            "description": "You've cleared a stage at Level 5 or higher using POWER PLAYER PUCK-12.",
+            "icon": "39719fc1a63595a0e57ce8214867b773d2271dcc",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795885106,
+            "globalPct": 13.6
+          },
+          {
+            "apiName": "ACH_REVOLVER_AMATEUR",
+            "name": "Revolver Amateur",
+            "description": "You've cleared a stage using RECOIL JONES.",
+            "icon": "84a865b41d5e2987fb3182ba4beff183fc32b6ba",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1794622149,
+            "globalPct": 64.4
+          },
+          {
+            "apiName": "ACH_REVOLVER_PRO",
+            "name": "Revolver Pro",
+            "description": "You've cleared a stage at Level 5 or higher using RECOIL JONES.",
+            "icon": "43f2325b9e630d0aa56ca5d582b90347e88ea4f4",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795879724,
+            "globalPct": 14.2
+          },
+          {
+            "apiName": "ACH_DAGGER_AMATEUR",
+            "name": "Dagger Amateur",
+            "description": "You've cleared a stage using SNAP-EDGE ALPHA.",
+            "icon": "993b7f5783daa1c347c05949af1f93f3e5ea0965",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795796057,
+            "globalPct": 36.1
+          },
+          {
+            "apiName": "ACH_DAGGER_PRO",
+            "name": "Dagger Pro",
+            "description": "You've cleared a stage at Level 5 or higher using SNAP-EDGE ALPHA.",
+            "icon": "ba07785c79300308d7ea3c8a6107bf0096c22983",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795997490,
+            "globalPct": 11.9
+          },
+          {
+            "apiName": "ACH_FUGU_CHEF_AMATEUR",
+            "name": "Amateur Fugu Chef",
+            "description": "You've cleared a stage using BLOW QUISH.",
+            "icon": "4898833fadea7ef1404216125cbd76ce71192e3d",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1794616899,
+            "globalPct": 59.9
+          },
+          {
+            "apiName": "ACH_FUGU_CHEF_PRO",
+            "name": "Pro Fugu Chef",
+            "description": "You've cleared a stage at Level 5 or higher using BLOW QUISH.",
+            "icon": "58629f1bdc2a070dada4320fbe536999b56bace2",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795954017,
+            "globalPct": 9.8
+          },
+          {
+            "apiName": "ACH_SPELL_BOOK_AMATEUR",
+            "name": "Spellbook Amateur",
+            "description": "You've cleared a stage using Understanding Magic 101.",
+            "icon": "b65a39fda5dafdc24ba3a1c0fb3c5f87294efa98",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795789364,
+            "globalPct": 41.9
+          },
+          {
+            "apiName": "ACH_SPELL_BOOK_PRO",
+            "name": "Spellbook Pro",
+            "description": "You've cleared a stage at Level 5 or higher using Understanding Magic 101.",
+            "icon": "bd79a17860830f221b8eab11016b22ba9ea2e71a",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796052844,
+            "globalPct": 11.2
+          },
+          {
+            "apiName": "ACH_CHERRY_BOMB_AMATEUR",
+            "name": "Cherry Bomb Amateur",
+            "description": "You've cleared a stage using Cherry Boom Deluxe.",
+            "icon": "8d110b62a8ce770286bf9da862cb6c800b431406",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795702690,
+            "globalPct": 36.1
+          },
+          {
+            "apiName": "ACH_CHERRY_BOMB_PRO",
+            "name": "Cherry Bomb Pro",
+            "description": "You've cleared a stage at Level 5 or higher using Cherry Boom Deluxe.",
+            "icon": "9efd49685e8a308b157defeb2b30eba849230bfb",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796077063,
+            "globalPct": 10.6
+          },
+          {
+            "apiName": "ACH_PAINT_BUCKET_AMATEUR",
+            "name": "Paint Bucket Amateur",
+            "description": "You've cleared a stage using ChromaTone-Matte.",
+            "icon": "4a40b1fb35b575e2dd0bffc912decd69d4bf8cf6",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795782014,
+            "globalPct": 22.3
+          },
+          {
+            "apiName": "ACH_PAINT_BUCKET_PRO",
+            "name": "Paint Bucket Pro",
+            "description": "You've cleared a stage at Level 5 or higher using ChromaTone-Matte.",
+            "icon": "9e00724ae5b12adeeb6915b22b8fe5b281e03121",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795874070,
+            "globalPct": 10.8
+          },
+          {
+            "apiName": "ACH_HEADSET_AMATEUR",
+            "name": "Headset Amateur",
+            "description": "You've cleared a stage using Howlin’ Hi-Fi-66.",
+            "icon": "c3ae0fceeea29d9d86691b1fa2298405abd60ca0",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795774055,
+            "globalPct": 32.5
+          },
+          {
+            "apiName": "ACH_HEADSET_PRO",
+            "name": "Headset Pro",
+            "description": "You've cleared a stage at Level 5 or higher using Howlin’ Hi-Fi-66.",
+            "icon": "d3b85eb15341972fe981ae55006e980a613193b7",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796209501,
+            "globalPct": 8.9
+          },
+          {
+            "apiName": "ACH_HYPER_CAPACITY",
+            "name": "Hyper Capacity",
+            "description": "You've experienced Hyper Capacity for the first time.",
+            "icon": "5c2ed519a85dfd4cb745c65012775e57fcd46571",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1794615798,
+            "globalPct": 97.8
+          },
+          {
+            "apiName": "ACH_FIRST_DECEASED",
+            "name": "The First Deceased",
+            "description": "You've died for the first time.",
+            "icon": "f19e7e23f2122d91eecd3f4317f108e6e950869d",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1794618271,
+            "globalPct": 87.1
+          },
+          {
+            "apiName": "ACH_PENGTAGON",
+            "name": "The Pengtagon",
+            "description": "You've unlocked 5 characters.",
+            "icon": "97bf109c1a9edfa0eeed2fb75a4060da27f073a7",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795779517,
+            "globalPct": 42.4
+          },
+          {
+            "apiName": "ACH_WEAPONTAGON",
+            "name": "The Weapontagon",
+            "description": "You've unlocked 5 weapons.",
+            "icon": "0080124c86821f879e9364db59d83bd6da22bc62",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1794621172,
+            "globalPct": 69.1
+          },
+          {
+            "apiName": "ACH_FINAL_FORM",
+            "name": "This Is My Final Form",
+            "description": "You've maxed out an upgrade.",
+            "icon": "7d1b610b2a2d920114a1c349e789e3301a4c87ba",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795783477,
+            "globalPct": 52.2
+          },
+          {
+            "apiName": "ACH_PENGUIN_REPLACED",
+            "name": "The Penguin Was Replaced",
+            "description": "You remained stationary for 10 seconds during combat on Wave 10 or later. (Any stage/difficulty)",
+            "icon": "9d98191ec7e47b83e40599831aa2d310dbb168ae",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795789555,
+            "globalPct": 36.4
+          },
+          {
+            "apiName": "ACH_ANIMAL_SPIRITS",
+            "name": "Animal Spirits",
+            "description": "You've survived 3 waves with 1 or less combined health.",
+            "icon": "8bb0dc4c4fb85c4f3fb877e97e4a4ba5d0a2d684",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795863141,
+            "globalPct": 9.5
+          },
+          {
+            "apiName": "ACH_TEN_LIVES",
+            "name": "Ten Lives",
+            "description": "You've reached 10 maximum health.",
+            "icon": "c1d79e615f5a4901245f24016002b180f73127bf",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795790016,
+            "globalPct": 40.2
+          },
+          {
+            "apiName": "ACH_CRITICAL_JUICE",
+            "name": "100% Critical Juice",
+            "description": "You've reached a 100% critical hit chance.",
+            "icon": "b043c2d28f637d50be9779d4dbbe6a4a8ccfbbff",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1794619622,
+            "globalPct": 41.3
+          },
+          {
+            "apiName": "ACH_NEED_MORE_SPEED",
+            "name": "Need for More Speed",
+            "description": "You've reached 60% bonus movement speed.",
+            "icon": "f42dae70820196bd8a1b1c7712737e4612600ea8",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795775268,
+            "globalPct": 53.5
+          },
+          {
+            "apiName": "ACH_ONE_SHOT",
+            "name": "OneShot",
+            "description": "You've reduced your maximum health to 1 without having any Glass Hearts.",
+            "icon": "4449d9e7087896572b1b6c25159296469f35d934",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795779349,
+            "globalPct": 7.8
+          },
+          {
+            "apiName": "ACH_MAGICIAN",
+            "name": "Magician",
+            "description": "Both items from the Four-Dimensional Pocket were Legendary. What kind of magic did you use?",
+            "icon": "653f5e695967408284c5b15e19846d64866ee816",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 2.4
+          },
+          {
+            "apiName": "ACH_EXPEDITION_PENGUIN",
+            "name": "Expedition Penguin",
+            "description": "You've obtained the French Mime costume. Tomorrow Comes!",
+            "icon": "45fa8e7d8218335e60fcac1938c60d1b5caa5939",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795862938,
+            "globalPct": 25.2
+          },
+          {
+            "apiName": "ACH_USUAL_SUSPECTS",
+            "name": "The Usual Suspects",
+            "description": "You've obtained 2 Suspicious Items in a single run.",
+            "icon": "ae6a2c64d43ed96f560bde9c11fe2eebc67fdf3c",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 0.2
+          },
+          {
+            "apiName": "ACH_ELITE_HUNTER",
+            "name": "Elite Hunter",
+            "description": "You've encountered a total of 3 Elite Monsters in a single run. I never back down from a fight!",
+            "icon": "d8687be01aa73e3c3d6d788dd3aabf5fb7a88070",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1794616600,
+            "globalPct": 40.9
+          },
+          {
+            "apiName": "ACH_MARATHON",
+            "name": "Marathon",
+            "description": "You've reached Wave 44 in Endless Mode. You can't go any further. Probably?",
+            "icon": "4486ae3cb8bb763b38e157859de8a8d895a31d15",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795703308,
+            "globalPct": 46.8
+          },
+          {
+            "apiName": "ACH_BUYING_A_ROUND",
+            "name": "Buying a Round",
+            "description": "You've obtained every existing item at least once. The mole is finally free from his job.",
+            "icon": "eef8747e25c57fc6a8d35e3c3eec6576a8666969",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796428162,
+            "globalPct": 0.4
+          },
+          {
+            "apiName": "ACH_PENNY_BLOOD",
+            "name": "Penny Blood",
+            "description": "During the blood donation event in an Unknown Room, your blood was valued at just 1 Chip. What a rip-off!",
+            "icon": "5d2a6196e557d90bb89e6790004e1c651f61fae7",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795772549,
+            "globalPct": 39.1
+          },
+          {
+            "apiName": "ACH_WHERE_DID_MY_COINS_GO",
+            "name": "Where Did My Chips Go?",
+            "description": "You lost all your Chips at once on the roulette wheel in the Gambling Room. It always ends with you going broke.",
+            "icon": "7bbd2a688ef8be754bec3c092bfc7c8ce0b7bb18",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795799521,
+            "globalPct": 22.9
+          },
+          {
+            "apiName": "ACH_BREAKING_FATE",
+            "name": "Breaking Fate",
+            "description": "You destroyed the roulette machine by striking it in the Gambling Room.",
+            "icon": "59f5d23724630830ba05d26eda885a34af05f15c",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795800324,
+            "globalPct": 16.9
+          },
+          {
+            "apiName": "ACH_SLAY_THE_MOLE",
+            "name": "Slay the Mole",
+            "description": "You defeated the mole in the Devil's Shop. So who's the devil now?",
+            "icon": "3407b3a221dafb8405b236556a17a44ed8371415",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795886063,
+            "globalPct": 4
+          },
+          {
+            "apiName": "ACH_TEN_SECONDS_TILL_BOSSLESS",
+            "name": "Ten Seconds Till Bossless",
+            "description": "You've defeated a boss monster within 10 seconds. (Any stage/difficulty)",
+            "icon": "2504846d3c760740d342767cb3d0944841b06436",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1794619031,
+            "globalPct": 40.8
+          },
+          {
+            "apiName": "ACH_UNTOUCHABLE",
+            "name": "Untouchable",
+            "description": "You've cleared the game without taking any damage from monsters. (Any stage/difficulty)",
+            "icon": "8fce5e4b76e7f602cc49d17e2cc105d8347093a3",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795950622,
+            "globalPct": 6.2
+          }
+        ]
+      }
+    },
+    {
       "appId": 1455840,
       "name": "Dorfromantik",
       "playtimeHours": 28.3,
@@ -120463,1023 +121480,6 @@
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1009850/library_600x900_2x.jpg",
       "libraryHeaderUrl": null,
       "achievements": null
-    },
-    {
-      "appId": 2766910,
-      "name": "PengPong",
-      "playtimeHours": 26.6,
-      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/2766910/10d6718b87ebc4212b195a4d63f1dee74ea0c9f0.jpg",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2766910/8f95b9be5cb5fa43ca802c35045eab30057533d5/header.jpg?t=1794386513",
-      "genres": [
-        "Action",
-        "Casual",
-        "Indie"
-      ],
-      "playerModes": [
-        "Single-player"
-      ],
-      "hardwareSupport": [
-        "Full controller support"
-      ],
-      "releaseDate": "Aug 20, 2026",
-      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2766910/cae46f7fb28752c42102b47cd33fbced3b49d723/library_capsule_2x.jpg",
-      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2766910/8f95b9be5cb5fa43ca802c35045eab30057533d5/library_header_2x.jpg",
-      "achievements": {
-        "total": 99,
-        "unlocked": 93,
-        "items": [
-          {
-            "apiName": "ACH_REROLL_7",
-            "name": "Next Item, Please",
-            "description": "You rerolled 7 or more times in a single run. Couldn't find anything you liked?",
-            "icon": "9eec92cc948d3ce643e98d270c1279405d4fba1a",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1794621822,
-            "globalPct": 51.9
-          },
-          {
-            "apiName": "ACH_SKIP_10",
-            "name": "Not My Taste",
-            "description": "You have skipped items 10 times in total.",
-            "icon": "ac337dc288000607dacc42a78a4afcde9ef5e515",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795866585,
-            "globalPct": 12.7
-          },
-          {
-            "apiName": "ACH_DODGE_50",
-            "name": "Fifty-Fifty",
-            "description": "Your evasion chance has reached 50%.",
-            "icon": "b8ea1d86c7122d5a63f375448be92a98277c4e1d",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795703270,
-            "globalPct": 41.8
-          },
-          {
-            "apiName": "ACH_MYSTERY_20",
-            "name": "Enter the Unknown",
-            "description": "You have entered the mystery room 20 times. Curiosity got the better of you!",
-            "icon": "272b0656e5f0e774fdcb51c0db730ca18bd75baf",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795777078,
-            "globalPct": 46.8
-          },
-          {
-            "apiName": "ACH_DIAGONAL_HIT",
-            "name": "The Moment We Waited For",
-            "description": "Were you really waiting for that diagonal hit?",
-            "icon": "c3c2e8954cd7712ad11ee17ee9100f06c5cab99d",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795877994,
-            "globalPct": 3.9
-          },
-          {
-            "apiName": "ACH_JACKPOT",
-            "name": "Jackshot Roulette",
-            "description": "You hit the jackpot at the gambling room. Beginner's luck is truly something else.",
-            "icon": "d34ee80196e2e1c215eaa2b933f70fd758581814",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795866891,
-            "globalPct": 18.6
-          },
-          {
-            "apiName": "ACH_ZERO_MAXHP_CLEAR",
-            "name": "Not Even Half-Life",
-            "description": "You've cleared a level with 0 maximum health. (Any stage/difficulty)",
-            "icon": "18de30d88d00f819b9450e6218e3d0724860284c",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795948384,
-            "globalPct": 2.9
-          },
-          {
-            "apiName": "ACH_DEVIL_SHOP",
-            "name": "Have a Nice Deal",
-            "description": "You purchased an item using HP at the devil's shop. Are you sure it was worth it?",
-            "icon": "5783f1cfdd82db0ceaffbe5798205ff80e3aa483",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1794618885,
-            "globalPct": 65.7
-          },
-          {
-            "apiName": "ACH_CONQUEROR_1",
-            "name": "Conqueror I",
-            "description": "You've defeated 500 monsters. Congratulations.",
-            "icon": "1950629b17b1785c008877cf3ceab168552ef92d",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1794616600,
-            "globalPct": 91.6
-          },
-          {
-            "apiName": "ACH_CONQUEROR_2",
-            "name": "Conqueror II",
-            "description": "You've defeated 1,000 monsters. Congratulations.",
-            "icon": "8fa64ffa0874a2bb72c548b0ba71f1e6e6f0eed9",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1794616899,
-            "globalPct": 88.5
-          },
-          {
-            "apiName": "ACH_CONQUEROR_3",
-            "name": "Conqueror III",
-            "description": "You've defeated 5,000 monsters. Congratulations.",
-            "icon": "4a055053102cc346c2d9134f948c11c5e3064bd7",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1794621172,
-            "globalPct": 68.6
-          },
-          {
-            "apiName": "ACH_CONQUEROR_4",
-            "name": "Conqueror IV",
-            "description": "You've defeated 20,000 monsters. Congratulations.",
-            "icon": "bffdce27c36b297ed5c7645f5551c285861d0f66",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795779517,
-            "globalPct": 35.8
-          },
-          {
-            "apiName": "ACH_CONQUEROR_5",
-            "name": "Conqueror V",
-            "description": "You've defeated 50,000 monsters. Congratulations.",
-            "icon": "5526ea4ede335c3a374624ea242d71e65d0ba8f3",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795866891,
-            "globalPct": 15.9
-          },
-          {
-            "apiName": "ACH_VETERAN_1",
-            "name": "Veteran I",
-            "description": "You've leveled up 10 times. Well done!",
-            "icon": "82e708708d6a018b376b0cf5df5fb6ae487ecc76",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1794616600,
-            "globalPct": 96.8
-          },
-          {
-            "apiName": "ACH_VETERAN_2",
-            "name": "Veteran II",
-            "description": "You've leveled up 30 times. Well done!",
-            "icon": "f9cf196bac40f56ba85a2c4fa70fcaa00dc98547",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1794618271,
-            "globalPct": 88.2
-          },
-          {
-            "apiName": "ACH_VETERAN_3",
-            "name": "Veteran III",
-            "description": "You've leveled up 100 times. Well done!",
-            "icon": "dcaa10cf5ceff9b7cfb6f7f04fe4965cc825b065",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1794622148,
-            "globalPct": 65.5
-          },
-          {
-            "apiName": "ACH_VETERAN_4",
-            "name": "Veteran IV",
-            "description": "You've leveled up 300 times. Well done!",
-            "icon": "48e005b8a9c5434554a83f2453144be46709c3f5",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795783452,
-            "globalPct": 32.4
-          },
-          {
-            "apiName": "ACH_VETERAN_5",
-            "name": "Veteran V",
-            "description": "You've leveled up 500 times. Well done!",
-            "icon": "c38c55fbcec5afbd81894a7394e70f4b8cf3ccfc",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795865438,
-            "globalPct": 16.1
-          },
-          {
-            "apiName": "ACH_RUNNER_1",
-            "name": "Runner I",
-            "description": "You've completed 1 run. Great job!",
-            "icon": "556a9c90902eae73a5cd756a57bfbac9d40c832b",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1794616899,
-            "globalPct": 95.1
-          },
-          {
-            "apiName": "ACH_RUNNER_2",
-            "name": "Runner II",
-            "description": "You've completed 5 runs. Great job!",
-            "icon": "0b4135c8c32cb3439ff5c0191ca1ee03b2eac45a",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795774055,
-            "globalPct": 54.1
-          },
-          {
-            "apiName": "ACH_RUNNER_3",
-            "name": "Runner III",
-            "description": "You've completed 10 runs. Great job!",
-            "icon": "5fdf12850eeb6f2a491f1d02520adfc31b5c4b85",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795865439,
-            "globalPct": 25.9
-          },
-          {
-            "apiName": "ACH_RUNNER_4",
-            "name": "Runner IV",
-            "description": "You've completed 25 runs. Great job!",
-            "icon": "7d666cc20ea5b51c79e90bf6dd5272a38b8eac3f",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796338723,
-            "globalPct": 3.8
-          },
-          {
-            "apiName": "ACH_RUNNER_5",
-            "name": "Runner V",
-            "description": "You've completed 50 runs. Great job!",
-            "icon": "57729c1ee4991799beed8ccb37d2a4c315bf0982",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 0.4
-          },
-          {
-            "apiName": "ACH_LOCKSMITH_1",
-            "name": "Locksmith I",
-            "description": "You've opened 10 chests. What was inside?",
-            "icon": "4210308f4aaa4c3d626a996d3595b2aeb5a1a966",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1794618271,
-            "globalPct": 86.2
-          },
-          {
-            "apiName": "ACH_LOCKSMITH_2",
-            "name": "Locksmith II",
-            "description": "You've opened 30 chests. What was inside?",
-            "icon": "104b4034f87aee518dd87bdf68c0411da5629515",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1794620793,
-            "globalPct": 70.3
-          },
-          {
-            "apiName": "ACH_LOCKSMITH_3",
-            "name": "Locksmith III",
-            "description": "You've opened 50 chests. What was inside?",
-            "icon": "fb2c0e82579c9d7d557e3e46e35d145f84097c42",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795700693,
-            "globalPct": 59.1
-          },
-          {
-            "apiName": "ACH_LOCKSMITH_4",
-            "name": "Locksmith IV",
-            "description": "You've opened 100 chests. What was inside?",
-            "icon": "48bc50e277ec27de31976a0217d798207e8b47d1",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795777078,
-            "globalPct": 39.7
-          },
-          {
-            "apiName": "ACH_LOCKSMITH_5",
-            "name": "Locksmith V",
-            "description": "You've opened 300 chests. What was inside?",
-            "icon": "1625423d37c3cdf3fb0b71d3401658696904a0d7",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795882133,
-            "globalPct": 9.3
-          },
-          {
-            "apiName": "ACH_SPECIALIST_1",
-            "name": "Specialist I",
-            "description": "You've successfully completed 5 contracts. Leave anything to me!",
-            "icon": "d6992b66a2bd8fc122dc1a99e8e189a091bf6daf",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1794618271,
-            "globalPct": 77.1
-          },
-          {
-            "apiName": "ACH_SPECIALIST_2",
-            "name": "Specialist II",
-            "description": "You've successfully completed 10 contracts. Leave anything to me!",
-            "icon": "b2f425a95a41461003a66da213a81eb9575edc50",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1794621172,
-            "globalPct": 61.4
-          },
-          {
-            "apiName": "ACH_SPECIALIST_3",
-            "name": "Specialist III",
-            "description": "You've successfully completed 25 contracts. Leave anything to me!",
-            "icon": "c3b921b3f65f6bd862adc867d61d4eb1ae82bf29",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795779152,
-            "globalPct": 32.8
-          },
-          {
-            "apiName": "ACH_SPECIALIST_4",
-            "name": "Specialist IV",
-            "description": "You've successfully completed 50 contracts. Leave anything to me!",
-            "icon": "02a5b7d137ddf13cd272547744b674e7c7394519",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795861571,
-            "globalPct": 11.7
-          },
-          {
-            "apiName": "ACH_SPECIALIST_5",
-            "name": "Specialist V",
-            "description": "You've successfully completed 100 contracts. Leave anything to me!",
-            "icon": "e66d73ffda79644c4fadce617c056f484e550910",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 2
-          },
-          {
-            "apiName": "ACH_DEVIL_MAY_HEART_1",
-            "name": "Devil May Heart I",
-            "description": "You've offered more than 10 Hearts to the devil at the Devil's Shop.",
-            "icon": "02ad52f30799a562c66917c2dd22eb493ea480a4",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795799304,
-            "globalPct": 41.5
-          },
-          {
-            "apiName": "ACH_DEVIL_MAY_HEART_2",
-            "name": "Devil May Heart II",
-            "description": "You've offered more than 20 Hearts to the devil at the Devil's Shop.",
-            "icon": "fa93acfedbbc1e0ca50e2e560410d1a4897fadcb",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795862954,
-            "globalPct": 24.7
-          },
-          {
-            "apiName": "ACH_DEVIL_MAY_HEART_3",
-            "name": "Devil May Heart III",
-            "description": "You've offered more than 30 Hearts to the devil at the Devil's Shop.",
-            "icon": "9b2880f6c0453e871e4ccca5cbf73dabd91f4c07",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795886044,
-            "globalPct": 15.8
-          },
-          {
-            "apiName": "ACH_DEVIL_MAY_HEART_4",
-            "name": "Devil May Heart IV",
-            "description": "You've offered more than 50 Hearts to the devil at the Devil's Shop.",
-            "icon": "ee79e171b5b5366a15424a3a3adf526f398c1e7d",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795997783,
-            "globalPct": 7.4
-          },
-          {
-            "apiName": "ACH_DEVIL_MAY_HEART_5",
-            "name": "Devil May Heart V",
-            "description": "You've offered more than 100 Hearts to the devil at the Devil's Shop.",
-            "icon": "358fe091d69180de81e123dac764c89583dd32e5",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 1.7
-          },
-          {
-            "apiName": "ACH_VAST_UNIVERSE_1",
-            "name": "Vast Universe Trainee Cleaner",
-            "description": "You've cleared Level 1 of the Vast Universe stage. Congratulations!",
-            "icon": "5f94812c6bf9e6b77b117b6224028147a2c8453c",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1794615342,
-            "globalPct": 95.6
-          },
-          {
-            "apiName": "ACH_VAST_UNIVERSE_2",
-            "name": "Vast Universe Skilled Cleaner",
-            "description": "You've cleared Level 5 or higher of the Vast Universe stage. Perfect!",
-            "icon": "80561ce4107f9237525f91b1090c95e6ebc3e954",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795874070,
-            "globalPct": 26.6
-          },
-          {
-            "apiName": "ACH_NIGHT_THRILL_PARK_1",
-            "name": "Night Thrill Park Trainee Cleaner",
-            "description": "You've cleared Level 1 of the Night Thrill Park stage. Congratulations!",
-            "icon": "5048f856c596360ecb26bde9f780ce31f10ab247",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1794619742,
-            "globalPct": 74.9
-          },
-          {
-            "apiName": "ACH_NIGHT_THRILL_PARK_2",
-            "name": "Night Thrill Park Skilled Cleaner",
-            "description": "You've cleared Level 5 or higher of the Night Thrill Park stage. Perfect!",
-            "icon": "ec49dba6619aaea5cb2c7c8af7b57410299d4e87",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795879724,
-            "globalPct": 10.1
-          },
-          {
-            "apiName": "ACH_MISCHIEVOUS_ATTIC_1",
-            "name": "Mischievous Attic Trainee Cleaner",
-            "description": "You've cleared Level 1 of the Mischievous Attic stage. Congratulations!",
-            "icon": "9eec0a9797e88e8b66958279a59427475ebbc6ad",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1794622148,
-            "globalPct": 58.1
-          },
-          {
-            "apiName": "ACH_MISCHIEVOUS_ATTIC_2",
-            "name": "Mischievous Attic Skilled Cleaner",
-            "description": "You've cleared Level 5 or higher of the Mischievous Attic stage. Perfect!",
-            "icon": "5c5d93e158b6cb3722413720c5a75d08472fadc1",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795885107,
-            "globalPct": 8.1
-          },
-          {
-            "apiName": "ACH_PENGUIN_JOURNEY_1",
-            "name": "The Penguin's Journey",
-            "description": "You've cleared a stage as Peng.",
-            "icon": "a0ea9a3fe3609949edb410374da664fe03d05fef",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1794616899,
-            "globalPct": 92.3
-          },
-          {
-            "apiName": "ACH_PENGUIN_JOURNEY_2",
-            "name": "The Penguin's Great Journey",
-            "description": "You've cleared a stage at Level 5 or higher as Peng.",
-            "icon": "3d1ed51ba6784b54cceda66cd07625eb7cb36a0c",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795885107,
-            "globalPct": 12.9
-          },
-          {
-            "apiName": "ACH_CROCODILE_JOURNEY_1",
-            "name": "The Crocodile's Journey",
-            "description": "You've cleared a stage as Croco.",
-            "icon": "c34bd6837924762ce2d383ada6012da76e34ec9e",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1794619742,
-            "globalPct": 60.9
-          },
-          {
-            "apiName": "ACH_CROCODILE_JOURNEY_2",
-            "name": "The Crocodile's Great Journey",
-            "description": "You've cleared a stage at Level 5 or higher as Croco.",
-            "icon": "bb8eba600735db5f4be29897adf4575176f0efe5",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795954017,
-            "globalPct": 13
-          },
-          {
-            "apiName": "ACH_WALRUS_JOURNEY_1",
-            "name": "The Walrus's Journey",
-            "description": "You've cleared a stage as Wal.",
-            "icon": "33e2e23917153885da44de0252f0e939ad5312b6",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795796057,
-            "globalPct": 18.8
-          },
-          {
-            "apiName": "ACH_WALRUS_JOURNEY_2",
-            "name": "The Walrus's Great Journey",
-            "description": "You've cleared a stage at Level 5 or higher as Wal.",
-            "icon": "9385a0e224b76da03e5d4f55ba8c6cfdc0f3cc88",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796209502,
-            "globalPct": 7.2
-          },
-          {
-            "apiName": "ACH_POLAR_BEAR_JOURNEY_1",
-            "name": "The Polar Bear's Journey",
-            "description": "You've cleared a stage as Pola.",
-            "icon": "7de7cc1f482f4cccfe859071135143b15a9037e4",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795865438,
-            "globalPct": 30.6
-          },
-          {
-            "apiName": "ACH_POLAR_BEAR_JOURNEY_2",
-            "name": "The Polar Bear's Great Journey",
-            "description": "You've cleared a stage at Level 5 or higher as Pola.",
-            "icon": "01421b69165bdc977cb6d710486c83497b5ae6d7",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796077063,
-            "globalPct": 7.5
-          },
-          {
-            "apiName": "ACH_SEA_OTTER_JOURNEY_1",
-            "name": "The Sea Otter's Journey",
-            "description": "You've cleared a stage as Otter.",
-            "icon": "cd383fb1c1ef4e922206ae3e5172683ffec0702d",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795702690,
-            "globalPct": 45.8
-          },
-          {
-            "apiName": "ACH_SEA_OTTER_JOURNEY_2",
-            "name": "The Sea Otter's Great Journey",
-            "description": "You've cleared a stage at Level 5 or higher as Otter.",
-            "icon": "b4a94b26a7bc92ef4a07f9ab946535682558ef16",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795879724,
-            "globalPct": 15.2
-          },
-          {
-            "apiName": "ACH_MOOSE_JOURNEY_1",
-            "name": "The Moose's Journey",
-            "description": "You've cleared a stage as Mosi.",
-            "icon": "f98464ec26d8318c6b33ac6a5b65eb9a82785852",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795874070,
-            "globalPct": 17.3
-          },
-          {
-            "apiName": "ACH_MOOSE_JOURNEY_2",
-            "name": "The Moose's Great Journey",
-            "description": "You've cleared a stage at Level 5 or higher as Mosi.",
-            "icon": "a6e217e22c24f9e347c4e07846bb651042a8529d",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795874070,
-            "globalPct": 10.9
-          },
-          {
-            "apiName": "ACH_TURTLE_JOURNEY_1",
-            "name": "The Turtle's Journey",
-            "description": "You've cleared a stage as Tleto.",
-            "icon": "694a4bcff2bff6e0ee8a433a58ad218fdc202678",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795789364,
-            "globalPct": 15.3
-          },
-          {
-            "apiName": "ACH_TURTLE_JOURNEY_2",
-            "name": "The Turtle's Great Journey",
-            "description": "You've cleared a stage at Level 5 or higher as Tleto.",
-            "icon": "90f9b3ad8f3ebd26b8709f9d7afd070b65fae737",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796052844,
-            "globalPct": 7.8
-          },
-          {
-            "apiName": "ACH_PLATYPUS_JOURNEY_1",
-            "name": "The Platypus's Journey",
-            "description": "You've cleared a stage as Platy.",
-            "icon": "a640a726bfe345c54cc3224099ce6e9b23f89860",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795782014,
-            "globalPct": 20.5
-          },
-          {
-            "apiName": "ACH_PLATYPUS_JOURNEY_2",
-            "name": "The Platypus's Great Journey",
-            "description": "You've cleared a stage at Level 5 or higher as Platy.",
-            "icon": "e809159d4a223a2f39b16267a5cd00920acac0dd",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795997490,
-            "globalPct": 10.2
-          },
-          {
-            "apiName": "ACH_HOCKEY_PUCK_AMATEUR",
-            "name": "Hockey Puck Amateur",
-            "description": "You've cleared a stage using POWER PLAYER PUCK-12.",
-            "icon": "59358f42300e8412c0f14ef79c9a2f3e7b3d250a",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1794619742,
-            "globalPct": 86
-          },
-          {
-            "apiName": "ACH_HOCKEY_PUCK_PRO",
-            "name": "Hockey Puck Pro",
-            "description": "You've cleared a stage at Level 5 or higher using POWER PLAYER PUCK-12.",
-            "icon": "39719fc1a63595a0e57ce8214867b773d2271dcc",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795885106,
-            "globalPct": 13.6
-          },
-          {
-            "apiName": "ACH_REVOLVER_AMATEUR",
-            "name": "Revolver Amateur",
-            "description": "You've cleared a stage using RECOIL JONES.",
-            "icon": "84a865b41d5e2987fb3182ba4beff183fc32b6ba",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1794622149,
-            "globalPct": 64.4
-          },
-          {
-            "apiName": "ACH_REVOLVER_PRO",
-            "name": "Revolver Pro",
-            "description": "You've cleared a stage at Level 5 or higher using RECOIL JONES.",
-            "icon": "43f2325b9e630d0aa56ca5d582b90347e88ea4f4",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795879724,
-            "globalPct": 14.2
-          },
-          {
-            "apiName": "ACH_DAGGER_AMATEUR",
-            "name": "Dagger Amateur",
-            "description": "You've cleared a stage using SNAP-EDGE ALPHA.",
-            "icon": "993b7f5783daa1c347c05949af1f93f3e5ea0965",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795796057,
-            "globalPct": 36.1
-          },
-          {
-            "apiName": "ACH_DAGGER_PRO",
-            "name": "Dagger Pro",
-            "description": "You've cleared a stage at Level 5 or higher using SNAP-EDGE ALPHA.",
-            "icon": "ba07785c79300308d7ea3c8a6107bf0096c22983",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795997490,
-            "globalPct": 11.9
-          },
-          {
-            "apiName": "ACH_FUGU_CHEF_AMATEUR",
-            "name": "Amateur Fugu Chef",
-            "description": "You've cleared a stage using BLOW QUISH.",
-            "icon": "4898833fadea7ef1404216125cbd76ce71192e3d",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1794616899,
-            "globalPct": 59.9
-          },
-          {
-            "apiName": "ACH_FUGU_CHEF_PRO",
-            "name": "Pro Fugu Chef",
-            "description": "You've cleared a stage at Level 5 or higher using BLOW QUISH.",
-            "icon": "58629f1bdc2a070dada4320fbe536999b56bace2",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795954017,
-            "globalPct": 9.8
-          },
-          {
-            "apiName": "ACH_SPELL_BOOK_AMATEUR",
-            "name": "Spellbook Amateur",
-            "description": "You've cleared a stage using Understanding Magic 101.",
-            "icon": "b65a39fda5dafdc24ba3a1c0fb3c5f87294efa98",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795789364,
-            "globalPct": 41.9
-          },
-          {
-            "apiName": "ACH_SPELL_BOOK_PRO",
-            "name": "Spellbook Pro",
-            "description": "You've cleared a stage at Level 5 or higher using Understanding Magic 101.",
-            "icon": "bd79a17860830f221b8eab11016b22ba9ea2e71a",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796052844,
-            "globalPct": 11.2
-          },
-          {
-            "apiName": "ACH_CHERRY_BOMB_AMATEUR",
-            "name": "Cherry Bomb Amateur",
-            "description": "You've cleared a stage using Cherry Boom Deluxe.",
-            "icon": "8d110b62a8ce770286bf9da862cb6c800b431406",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795702690,
-            "globalPct": 36.1
-          },
-          {
-            "apiName": "ACH_CHERRY_BOMB_PRO",
-            "name": "Cherry Bomb Pro",
-            "description": "You've cleared a stage at Level 5 or higher using Cherry Boom Deluxe.",
-            "icon": "9efd49685e8a308b157defeb2b30eba849230bfb",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796077063,
-            "globalPct": 10.6
-          },
-          {
-            "apiName": "ACH_PAINT_BUCKET_AMATEUR",
-            "name": "Paint Bucket Amateur",
-            "description": "You've cleared a stage using ChromaTone-Matte.",
-            "icon": "4a40b1fb35b575e2dd0bffc912decd69d4bf8cf6",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795782014,
-            "globalPct": 22.3
-          },
-          {
-            "apiName": "ACH_PAINT_BUCKET_PRO",
-            "name": "Paint Bucket Pro",
-            "description": "You've cleared a stage at Level 5 or higher using ChromaTone-Matte.",
-            "icon": "9e00724ae5b12adeeb6915b22b8fe5b281e03121",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795874070,
-            "globalPct": 10.8
-          },
-          {
-            "apiName": "ACH_HEADSET_AMATEUR",
-            "name": "Headset Amateur",
-            "description": "You've cleared a stage using Howlin’ Hi-Fi-66.",
-            "icon": "c3ae0fceeea29d9d86691b1fa2298405abd60ca0",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795774055,
-            "globalPct": 32.5
-          },
-          {
-            "apiName": "ACH_HEADSET_PRO",
-            "name": "Headset Pro",
-            "description": "You've cleared a stage at Level 5 or higher using Howlin’ Hi-Fi-66.",
-            "icon": "d3b85eb15341972fe981ae55006e980a613193b7",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796209501,
-            "globalPct": 8.9
-          },
-          {
-            "apiName": "ACH_HYPER_CAPACITY",
-            "name": "Hyper Capacity",
-            "description": "You've experienced Hyper Capacity for the first time.",
-            "icon": "5c2ed519a85dfd4cb745c65012775e57fcd46571",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1794615798,
-            "globalPct": 97.8
-          },
-          {
-            "apiName": "ACH_FIRST_DECEASED",
-            "name": "The First Deceased",
-            "description": "You've died for the first time.",
-            "icon": "f19e7e23f2122d91eecd3f4317f108e6e950869d",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1794618271,
-            "globalPct": 87.1
-          },
-          {
-            "apiName": "ACH_PENGTAGON",
-            "name": "The Pengtagon",
-            "description": "You've unlocked 5 characters.",
-            "icon": "97bf109c1a9edfa0eeed2fb75a4060da27f073a7",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795779517,
-            "globalPct": 42.4
-          },
-          {
-            "apiName": "ACH_WEAPONTAGON",
-            "name": "The Weapontagon",
-            "description": "You've unlocked 5 weapons.",
-            "icon": "0080124c86821f879e9364db59d83bd6da22bc62",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1794621172,
-            "globalPct": 69.1
-          },
-          {
-            "apiName": "ACH_FINAL_FORM",
-            "name": "This Is My Final Form",
-            "description": "You've maxed out an upgrade.",
-            "icon": "7d1b610b2a2d920114a1c349e789e3301a4c87ba",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795783477,
-            "globalPct": 52.2
-          },
-          {
-            "apiName": "ACH_PENGUIN_REPLACED",
-            "name": "The Penguin Was Replaced",
-            "description": "You remained stationary for 10 seconds during combat on Wave 10 or later. (Any stage/difficulty)",
-            "icon": "9d98191ec7e47b83e40599831aa2d310dbb168ae",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795789555,
-            "globalPct": 36.4
-          },
-          {
-            "apiName": "ACH_ANIMAL_SPIRITS",
-            "name": "Animal Spirits",
-            "description": "You've survived 3 waves with 1 or less combined health.",
-            "icon": "8bb0dc4c4fb85c4f3fb877e97e4a4ba5d0a2d684",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795863141,
-            "globalPct": 9.5
-          },
-          {
-            "apiName": "ACH_TEN_LIVES",
-            "name": "Ten Lives",
-            "description": "You've reached 10 maximum health.",
-            "icon": "c1d79e615f5a4901245f24016002b180f73127bf",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795790016,
-            "globalPct": 40.2
-          },
-          {
-            "apiName": "ACH_CRITICAL_JUICE",
-            "name": "100% Critical Juice",
-            "description": "You've reached a 100% critical hit chance.",
-            "icon": "b043c2d28f637d50be9779d4dbbe6a4a8ccfbbff",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1794619622,
-            "globalPct": 41.3
-          },
-          {
-            "apiName": "ACH_NEED_MORE_SPEED",
-            "name": "Need for More Speed",
-            "description": "You've reached 60% bonus movement speed.",
-            "icon": "f42dae70820196bd8a1b1c7712737e4612600ea8",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795775268,
-            "globalPct": 53.5
-          },
-          {
-            "apiName": "ACH_ONE_SHOT",
-            "name": "OneShot",
-            "description": "You've reduced your maximum health to 1 without having any Glass Hearts.",
-            "icon": "4449d9e7087896572b1b6c25159296469f35d934",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795779349,
-            "globalPct": 7.8
-          },
-          {
-            "apiName": "ACH_MAGICIAN",
-            "name": "Magician",
-            "description": "Both items from the Four-Dimensional Pocket were Legendary. What kind of magic did you use?",
-            "icon": "653f5e695967408284c5b15e19846d64866ee816",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 2.4
-          },
-          {
-            "apiName": "ACH_EXPEDITION_PENGUIN",
-            "name": "Expedition Penguin",
-            "description": "You've obtained the French Mime costume. Tomorrow Comes!",
-            "icon": "45fa8e7d8218335e60fcac1938c60d1b5caa5939",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795862938,
-            "globalPct": 25.2
-          },
-          {
-            "apiName": "ACH_USUAL_SUSPECTS",
-            "name": "The Usual Suspects",
-            "description": "You've obtained 2 Suspicious Items in a single run.",
-            "icon": "ae6a2c64d43ed96f560bde9c11fe2eebc67fdf3c",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 0.2
-          },
-          {
-            "apiName": "ACH_ELITE_HUNTER",
-            "name": "Elite Hunter",
-            "description": "You've encountered a total of 3 Elite Monsters in a single run. I never back down from a fight!",
-            "icon": "d8687be01aa73e3c3d6d788dd3aabf5fb7a88070",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1794616600,
-            "globalPct": 40.9
-          },
-          {
-            "apiName": "ACH_MARATHON",
-            "name": "Marathon",
-            "description": "You've reached Wave 44 in Endless Mode. You can't go any further. Probably?",
-            "icon": "4486ae3cb8bb763b38e157859de8a8d895a31d15",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795703308,
-            "globalPct": 46.8
-          },
-          {
-            "apiName": "ACH_BUYING_A_ROUND",
-            "name": "Buying a Round",
-            "description": "You've obtained every existing item at least once. The mole is finally free from his job.",
-            "icon": "eef8747e25c57fc6a8d35e3c3eec6576a8666969",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 0.4
-          },
-          {
-            "apiName": "ACH_PENNY_BLOOD",
-            "name": "Penny Blood",
-            "description": "During the blood donation event in an Unknown Room, your blood was valued at just 1 Chip. What a rip-off!",
-            "icon": "5d2a6196e557d90bb89e6790004e1c651f61fae7",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795772549,
-            "globalPct": 39.1
-          },
-          {
-            "apiName": "ACH_WHERE_DID_MY_COINS_GO",
-            "name": "Where Did My Chips Go?",
-            "description": "You lost all your Chips at once on the roulette wheel in the Gambling Room. It always ends with you going broke.",
-            "icon": "7bbd2a688ef8be754bec3c092bfc7c8ce0b7bb18",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795799521,
-            "globalPct": 22.9
-          },
-          {
-            "apiName": "ACH_BREAKING_FATE",
-            "name": "Breaking Fate",
-            "description": "You destroyed the roulette machine by striking it in the Gambling Room.",
-            "icon": "59f5d23724630830ba05d26eda885a34af05f15c",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795800324,
-            "globalPct": 16.9
-          },
-          {
-            "apiName": "ACH_SLAY_THE_MOLE",
-            "name": "Slay the Mole",
-            "description": "You defeated the mole in the Devil's Shop. So who's the devil now?",
-            "icon": "3407b3a221dafb8405b236556a17a44ed8371415",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795886063,
-            "globalPct": 4
-          },
-          {
-            "apiName": "ACH_TEN_SECONDS_TILL_BOSSLESS",
-            "name": "Ten Seconds Till Bossless",
-            "description": "You've defeated a boss monster within 10 seconds. (Any stage/difficulty)",
-            "icon": "2504846d3c760740d342767cb3d0944841b06436",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1794619031,
-            "globalPct": 40.8
-          },
-          {
-            "apiName": "ACH_UNTOUCHABLE",
-            "name": "Untouchable",
-            "description": "You've cleared the game without taking any damage from monsters. (Any stage/difficulty)",
-            "icon": "8fce5e4b76e7f602cc49d17e2cc105d8347093a3",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795950622,
-            "globalPct": 6.2
-          }
-        ]
-      }
     },
     {
       "appId": 352400,
@@ -205651,6 +205651,321 @@
       }
     },
     {
+      "appId": 421040,
+      "name": "Plantera",
+      "playtimeHours": 9,
+      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/421040/59e3b68f6dcfc375411d777393444ce91de783a6.jpg",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/421040/header.jpg?t=1792166165",
+      "genres": [
+        "Casual",
+        "Indie",
+        "Simulation"
+      ],
+      "playerModes": [
+        "Single-player"
+      ],
+      "hardwareSupport": [],
+      "releaseDate": "Jan 28, 2016",
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/421040/library_600x900_2x.jpg",
+      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/421040/library_header.jpg",
+      "achievements": {
+        "total": 29,
+        "unlocked": 29,
+        "items": [
+          {
+            "apiName": "01",
+            "name": "Scarecrow",
+            "description": "Scare away 500 birds",
+            "icon": "0299589605a78df240ee4a58a81e97acb235ead3",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796164381,
+            "globalPct": 38.5
+          },
+          {
+            "apiName": "02",
+            "name": "Fox Hunter",
+            "description": "Scare away 100 foxes",
+            "icon": "4e36f8049d688ce8f73e16e52d2bf91ce222b362",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796146101,
+            "globalPct": 45.2
+          },
+          {
+            "apiName": "03",
+            "name": "Wolf Hunter",
+            "description": "Scare away 100 wolves",
+            "icon": "4437510e717a78273f525554e11f6ba327178016",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796139156,
+            "globalPct": 41.9
+          },
+          {
+            "apiName": "04",
+            "name": "Bunny Hunter",
+            "description": "Scare away 100 bunnies",
+            "icon": "a2ef922ee6050eee1599ead8d34845b3a1280fd8",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796134442,
+            "globalPct": 54.2
+          },
+          {
+            "apiName": "05",
+            "name": "Expander",
+            "description": "Buy 5 garden expansions",
+            "icon": "cf3e8d7a1d95d9d2499aa7cee924526aac544221",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796134281,
+            "globalPct": 58
+          },
+          {
+            "apiName": "06",
+            "name": "Freeholder",
+            "description": "Buy 15 garden expansions",
+            "icon": "35530ad134d5353a2553986898bcea36d3b554ed",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796139203,
+            "globalPct": 41.3
+          },
+          {
+            "apiName": "07",
+            "name": "Land Owner",
+            "description": "Buy 25 garden expansions",
+            "icon": "e7058e4cf849e26e8536a7570fca19ca6d6ccad6",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796259065,
+            "globalPct": 26.2
+          },
+          {
+            "apiName": "08",
+            "name": "Planter",
+            "description": "Have planted a total of 50 plants",
+            "icon": "75f4b0730cc0abe307a58185c3e03714e2d1adf0",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796146112,
+            "globalPct": 22.9
+          },
+          {
+            "apiName": "09",
+            "name": "Grower",
+            "description": "Have planted a total of 50 bushes",
+            "icon": "4126a60446445b2038f0f17cb6cff1df9560d5ba",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796145507,
+            "globalPct": 22.1
+          },
+          {
+            "apiName": "10",
+            "name": "Landscaper",
+            "description": "Have planted a total of 50 trees",
+            "icon": "1295c995bbf61509c504fd4703f51f4b4b3706e3",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796164760,
+            "globalPct": 18.9
+          },
+          {
+            "apiName": "11",
+            "name": "Lots of friends",
+            "description": "Have bought a total of 50 animals",
+            "icon": "d08c48aae7069ab6f257a247ead19ba3695bc9f9",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796152915,
+            "globalPct": 23.6
+          },
+          {
+            "apiName": "12",
+            "name": "Taking out the trash",
+            "description": "Trash 10 items",
+            "icon": "1b2fbd0105809914c895ab3b686cfcbc92ccd04f",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796129479,
+            "globalPct": 50.6
+          },
+          {
+            "apiName": "13",
+            "name": "Rich",
+            "description": "Gather 10k Gold",
+            "icon": "9101b4538b9dc2c4d47a14b6e499fb596a12a34e",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796131129,
+            "globalPct": 60.6
+          },
+          {
+            "apiName": "14",
+            "name": "Wealthy",
+            "description": "Gather 100k Gold",
+            "icon": "4cbf33f5207ac7c44238d2f8c92973e6aeb968e7",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796137387,
+            "globalPct": 53.6
+          },
+          {
+            "apiName": "15",
+            "name": "Worth a million",
+            "description": "Gather 1M Gold",
+            "icon": "e69e28f174ed8ab9922d050dfce341a6397fe931",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796152856,
+            "globalPct": 46.7
+          },
+          {
+            "apiName": "16",
+            "name": "Starting out",
+            "description": "Reach level 10",
+            "icon": "1c90b77ed551168aca2c8cea0ee51b264501037a",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796129668,
+            "globalPct": 67.6
+          },
+          {
+            "apiName": "17",
+            "name": "Apprentice",
+            "description": "Reach level 50",
+            "icon": "196ab70901cf5d5cb2a2b46acd06085540e0d8d2",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796166692,
+            "globalPct": 33.2
+          },
+          {
+            "apiName": "18",
+            "name": "Journeyman",
+            "description": "Reach level 100",
+            "icon": "953615c00cc2da5ceb2086203c72d715a064b096",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796429256,
+            "globalPct": 23
+          },
+          {
+            "apiName": "19",
+            "name": "Whack a mole",
+            "description": "Bash 50 moles",
+            "icon": "bb92ca150538f2b95f914f3281449452df1dcbed",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796167083,
+            "globalPct": 31.1
+          },
+          {
+            "apiName": "20",
+            "name": "Entomologist",
+            "description": "Collect 500 butterflies",
+            "icon": "4da3de2e307a7c136624a7616140f5a7dec6f9cf",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796152944,
+            "globalPct": 29.5
+          },
+          {
+            "apiName": "21",
+            "name": "Cameo",
+            "description": "The Loot Hero has appeared!",
+            "icon": "e3ce85fa025e597e57c209c43ef6f9d3deab1671",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796129718,
+            "globalPct": 65.2
+          },
+          {
+            "apiName": "22",
+            "name": "A Real Hero",
+            "description": "The Loot Hero bashed a mean critter!",
+            "icon": "0051fd29bcbdea34a5978c86f2a9b79124fc625e",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796129722,
+            "globalPct": 63.5
+          },
+          {
+            "apiName": "23",
+            "name": "Familiar Face",
+            "description": "The Loot Hero have appeared 5 times",
+            "icon": "131e495928a5cf16034cab0f242d264bb9ae61c1",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796130829,
+            "globalPct": 56.6
+          },
+          {
+            "apiName": "24",
+            "name": "Clank Clank Clank",
+            "description": "The Loot Hero have appeared 25 times",
+            "icon": "f16eef34ab2df5fab4123a0421234c80fa4dd8da",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796145718,
+            "globalPct": 34.4
+          },
+          {
+            "apiName": "25",
+            "name": "Loot Farmer",
+            "description": "The Loot Hero have appeared 50 times",
+            "icon": "79c8bc24e36c4c37c539040e62ab09420b82676a",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796216088,
+            "globalPct": 25.1
+          },
+          {
+            "apiName": "26",
+            "name": "Looter",
+            "description": "Grab gold 100 times from the Loot Hero",
+            "icon": "d78236143c99d0b066df9781f38483b244af13ce",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796138529,
+            "globalPct": 51.8
+          },
+          {
+            "apiName": "27",
+            "name": "Loot Hero",
+            "description": "Grab gold 500 times from the Loot Hero",
+            "icon": "da2164b354b7bd0cd7a6abc264bc7a7ea2d51734",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796145136,
+            "globalPct": 36.9
+          },
+          {
+            "apiName": "28",
+            "name": "Master Looter",
+            "description": "Grab gold 1000 times from the Loot Hero",
+            "icon": "b3c1aa9558f8af9f06e46903a49dd18e44bbfe30",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796145740,
+            "globalPct": 29.3
+          },
+          {
+            "apiName": "29",
+            "name": "Ladybug",
+            "description": "Collect 10 ladybugs",
+            "icon": "6806a59a377373b9c9426832b15bfcc2feb09d88",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796131006,
+            "globalPct": 51.6
+          }
+        ]
+      }
+    },
+    {
       "appId": 504920,
       "name": "39 Days to Mars",
       "playtimeHours": 8.9,
@@ -222628,321 +222943,6 @@
             "unlocked": true,
             "unlockTime": 1786889034,
             "globalPct": 9.8
-          }
-        ]
-      }
-    },
-    {
-      "appId": 421040,
-      "name": "Plantera",
-      "playtimeHours": 7,
-      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/421040/59e3b68f6dcfc375411d777393444ce91de783a6.jpg",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/421040/header.jpg?t=1792166165",
-      "genres": [
-        "Casual",
-        "Indie",
-        "Simulation"
-      ],
-      "playerModes": [
-        "Single-player"
-      ],
-      "hardwareSupport": [],
-      "releaseDate": "Jan 28, 2016",
-      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/421040/library_600x900_2x.jpg",
-      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/421040/library_header.jpg",
-      "achievements": {
-        "total": 29,
-        "unlocked": 28,
-        "items": [
-          {
-            "apiName": "01",
-            "name": "Scarecrow",
-            "description": "Scare away 500 birds",
-            "icon": "0299589605a78df240ee4a58a81e97acb235ead3",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796164381,
-            "globalPct": 38.5
-          },
-          {
-            "apiName": "02",
-            "name": "Fox Hunter",
-            "description": "Scare away 100 foxes",
-            "icon": "4e36f8049d688ce8f73e16e52d2bf91ce222b362",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796146101,
-            "globalPct": 45.2
-          },
-          {
-            "apiName": "03",
-            "name": "Wolf Hunter",
-            "description": "Scare away 100 wolves",
-            "icon": "4437510e717a78273f525554e11f6ba327178016",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796139156,
-            "globalPct": 41.9
-          },
-          {
-            "apiName": "04",
-            "name": "Bunny Hunter",
-            "description": "Scare away 100 bunnies",
-            "icon": "a2ef922ee6050eee1599ead8d34845b3a1280fd8",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796134442,
-            "globalPct": 54.2
-          },
-          {
-            "apiName": "05",
-            "name": "Expander",
-            "description": "Buy 5 garden expansions",
-            "icon": "cf3e8d7a1d95d9d2499aa7cee924526aac544221",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796134281,
-            "globalPct": 58
-          },
-          {
-            "apiName": "06",
-            "name": "Freeholder",
-            "description": "Buy 15 garden expansions",
-            "icon": "35530ad134d5353a2553986898bcea36d3b554ed",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796139203,
-            "globalPct": 41.3
-          },
-          {
-            "apiName": "07",
-            "name": "Land Owner",
-            "description": "Buy 25 garden expansions",
-            "icon": "e7058e4cf849e26e8536a7570fca19ca6d6ccad6",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796259065,
-            "globalPct": 26.2
-          },
-          {
-            "apiName": "08",
-            "name": "Planter",
-            "description": "Have planted a total of 50 plants",
-            "icon": "75f4b0730cc0abe307a58185c3e03714e2d1adf0",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796146112,
-            "globalPct": 22.9
-          },
-          {
-            "apiName": "09",
-            "name": "Grower",
-            "description": "Have planted a total of 50 bushes",
-            "icon": "4126a60446445b2038f0f17cb6cff1df9560d5ba",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796145507,
-            "globalPct": 22.1
-          },
-          {
-            "apiName": "10",
-            "name": "Landscaper",
-            "description": "Have planted a total of 50 trees",
-            "icon": "1295c995bbf61509c504fd4703f51f4b4b3706e3",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796164760,
-            "globalPct": 18.9
-          },
-          {
-            "apiName": "11",
-            "name": "Lots of friends",
-            "description": "Have bought a total of 50 animals",
-            "icon": "d08c48aae7069ab6f257a247ead19ba3695bc9f9",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796152915,
-            "globalPct": 23.6
-          },
-          {
-            "apiName": "12",
-            "name": "Taking out the trash",
-            "description": "Trash 10 items",
-            "icon": "1b2fbd0105809914c895ab3b686cfcbc92ccd04f",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796129479,
-            "globalPct": 50.6
-          },
-          {
-            "apiName": "13",
-            "name": "Rich",
-            "description": "Gather 10k Gold",
-            "icon": "9101b4538b9dc2c4d47a14b6e499fb596a12a34e",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796131129,
-            "globalPct": 60.6
-          },
-          {
-            "apiName": "14",
-            "name": "Wealthy",
-            "description": "Gather 100k Gold",
-            "icon": "4cbf33f5207ac7c44238d2f8c92973e6aeb968e7",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796137387,
-            "globalPct": 53.6
-          },
-          {
-            "apiName": "15",
-            "name": "Worth a million",
-            "description": "Gather 1M Gold",
-            "icon": "e69e28f174ed8ab9922d050dfce341a6397fe931",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796152856,
-            "globalPct": 46.7
-          },
-          {
-            "apiName": "16",
-            "name": "Starting out",
-            "description": "Reach level 10",
-            "icon": "1c90b77ed551168aca2c8cea0ee51b264501037a",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796129668,
-            "globalPct": 67.6
-          },
-          {
-            "apiName": "17",
-            "name": "Apprentice",
-            "description": "Reach level 50",
-            "icon": "196ab70901cf5d5cb2a2b46acd06085540e0d8d2",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796166692,
-            "globalPct": 33.2
-          },
-          {
-            "apiName": "18",
-            "name": "Journeyman",
-            "description": "Reach level 100",
-            "icon": "953615c00cc2da5ceb2086203c72d715a064b096",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 23
-          },
-          {
-            "apiName": "19",
-            "name": "Whack a mole",
-            "description": "Bash 50 moles",
-            "icon": "bb92ca150538f2b95f914f3281449452df1dcbed",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796167083,
-            "globalPct": 31.1
-          },
-          {
-            "apiName": "20",
-            "name": "Entomologist",
-            "description": "Collect 500 butterflies",
-            "icon": "4da3de2e307a7c136624a7616140f5a7dec6f9cf",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796152944,
-            "globalPct": 29.5
-          },
-          {
-            "apiName": "21",
-            "name": "Cameo",
-            "description": "The Loot Hero has appeared!",
-            "icon": "e3ce85fa025e597e57c209c43ef6f9d3deab1671",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796129718,
-            "globalPct": 65.2
-          },
-          {
-            "apiName": "22",
-            "name": "A Real Hero",
-            "description": "The Loot Hero bashed a mean critter!",
-            "icon": "0051fd29bcbdea34a5978c86f2a9b79124fc625e",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796129722,
-            "globalPct": 63.5
-          },
-          {
-            "apiName": "23",
-            "name": "Familiar Face",
-            "description": "The Loot Hero have appeared 5 times",
-            "icon": "131e495928a5cf16034cab0f242d264bb9ae61c1",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796130829,
-            "globalPct": 56.6
-          },
-          {
-            "apiName": "24",
-            "name": "Clank Clank Clank",
-            "description": "The Loot Hero have appeared 25 times",
-            "icon": "f16eef34ab2df5fab4123a0421234c80fa4dd8da",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796145718,
-            "globalPct": 34.4
-          },
-          {
-            "apiName": "25",
-            "name": "Loot Farmer",
-            "description": "The Loot Hero have appeared 50 times",
-            "icon": "79c8bc24e36c4c37c539040e62ab09420b82676a",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796216088,
-            "globalPct": 25.1
-          },
-          {
-            "apiName": "26",
-            "name": "Looter",
-            "description": "Grab gold 100 times from the Loot Hero",
-            "icon": "d78236143c99d0b066df9781f38483b244af13ce",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796138529,
-            "globalPct": 51.8
-          },
-          {
-            "apiName": "27",
-            "name": "Loot Hero",
-            "description": "Grab gold 500 times from the Loot Hero",
-            "icon": "da2164b354b7bd0cd7a6abc264bc7a7ea2d51734",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796145136,
-            "globalPct": 36.9
-          },
-          {
-            "apiName": "28",
-            "name": "Master Looter",
-            "description": "Grab gold 1000 times from the Loot Hero",
-            "icon": "b3c1aa9558f8af9f06e46903a49dd18e44bbfe30",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796145740,
-            "globalPct": 29.3
-          },
-          {
-            "apiName": "29",
-            "name": "Ladybug",
-            "description": "Collect 10 ladybugs",
-            "icon": "6806a59a377373b9c9426832b15bfcc2feb09d88",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796131006,
-            "globalPct": 51.6
           }
         ]
       }
@@ -254395,6 +254395,431 @@
       }
     },
     {
+      "appId": 1091920,
+      "name": "Plantera 2: Golden Acorn",
+      "playtimeHours": 4.9,
+      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/1091920/3db9e663adeec17611e19a87636ebe63f8bd994b.jpg",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091920/header.jpg?t=1778784922",
+      "genres": [
+        "Casual",
+        "Indie",
+        "Simulation"
+      ],
+      "playerModes": [
+        "Single-player"
+      ],
+      "hardwareSupport": [],
+      "releaseDate": "Apr 12, 2023",
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091920/library_600x900_2x.jpg",
+      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091920/library_header.jpg",
+      "achievements": {
+        "total": 40,
+        "unlocked": 40,
+        "items": [
+          {
+            "apiName": "01",
+            "name": "Happy Helper",
+            "description": "Equip a Mellow with a Mask",
+            "icon": "ed608960b1ad353d0df2e5e3e4df071e492f121a",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796339547,
+            "globalPct": 51.9
+          },
+          {
+            "apiName": "02",
+            "name": "Stinger",
+            "description": "Bee stings a mean critter",
+            "icon": "728b70a4a3dd5e15fdc81e144bc149049ac5adde",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796306414,
+            "globalPct": 59
+          },
+          {
+            "apiName": "03",
+            "name": "Fisher",
+            "description": "Catch 10 fish",
+            "icon": "c3709e20d9988cfd6eb414fe7f2ef7fa7b3d23dc",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796302260,
+            "globalPct": 88.1
+          },
+          {
+            "apiName": "04",
+            "name": "Flipper",
+            "description": "Dolphins bump 100 fish",
+            "icon": "b1ecd960366acb703f4c90225cc11affd3a013b8",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796331832,
+            "globalPct": 53.7
+          },
+          {
+            "apiName": "05",
+            "name": "Frogger",
+            "description": "Frogs catch 100 butterflies",
+            "icon": "85e8092b688f03d2aa50c8a7f86bdd9ccf7ae0fd",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796306322,
+            "globalPct": 59
+          },
+          {
+            "apiName": "06",
+            "name": "Honeypot",
+            "description": "Bees produce 10 jars of honey",
+            "icon": "63ec390e445f65a534642ca3e70d52b453386fe9",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796306569,
+            "globalPct": 58.5
+          },
+          {
+            "apiName": "07",
+            "name": "Ajabaja",
+            "description": "Make a magpie drop something",
+            "icon": "d69b80ef2ebf74ed182c3f69f2c41e987da58781",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796302538,
+            "globalPct": 89.5
+          },
+          {
+            "apiName": "08",
+            "name": "VaragtP",
+            "description": "Meet VaragtP",
+            "icon": "341cc0298b957cebfd5e1de403d0e6616ab9f7af",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796323837,
+            "globalPct": 55
+          },
+          {
+            "apiName": "09",
+            "name": "Feed the Thieves",
+            "description": "Feed a bunny",
+            "icon": "96844619577dd476308bfd1daf215fec9cc4dd9e",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796302164,
+            "globalPct": 90
+          },
+          {
+            "apiName": "10",
+            "name": "Full Deck",
+            "description": "Unlock all cards",
+            "icon": "5a4fce87728fe7e7a9d7e63bd617b8ca4133a663",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796340144,
+            "globalPct": 53.5
+          },
+          {
+            "apiName": "11",
+            "name": "Flora",
+            "description": "Have at least one of each plant",
+            "icon": "b95e1a2bd3acd3c5ab2496c7a7cf6e08d17d9f17",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796339466,
+            "globalPct": 47
+          },
+          {
+            "apiName": "12",
+            "name": "Bushy",
+            "description": "Have at least one of each bush",
+            "icon": "fa65a06cb99c2672e36b19ebe75d2f9d7223a21e",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796339433,
+            "globalPct": 47.2
+          },
+          {
+            "apiName": "13",
+            "name": "Timber",
+            "description": "Have at least one of each tree",
+            "icon": "4a17e3e7d80b5a98f55372a9809ac1fb38ad6172",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796340661,
+            "globalPct": 46.2
+          },
+          {
+            "apiName": "14",
+            "name": "All the friends",
+            "description": "Have at least one of each item in the animal category",
+            "icon": "81291563f72dfa9f1b2bc8e3cf633353e93c045c",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796339395,
+            "globalPct": 50.2
+          },
+          {
+            "apiName": "15",
+            "name": "Decorative",
+            "description": "Have at least one of each decoration",
+            "icon": "2f86c1abce2adb19266edb6e479c826ad019d848",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796339490,
+            "globalPct": 50.8
+          },
+          {
+            "apiName": "16",
+            "name": "Hat party",
+            "description": "Have at least one of each hat equipped",
+            "icon": "43bdf3a0b51beddd0c806c3fa94ca4e84af66542",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796339547,
+            "globalPct": 48.1
+          },
+          {
+            "apiName": "17",
+            "name": "Special",
+            "description": "Have at least one of each item in the special category",
+            "icon": "0f6004d5d9ced3ea07366f57a5b019e4fa9d88a6",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796339562,
+            "globalPct": 52.2
+          },
+          {
+            "apiName": "18",
+            "name": "Plantera",
+            "description": "Have at least one of each item in your garden",
+            "icon": "605b4697b4f25c70e02c90f0fc500ca9484c9114",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796340662,
+            "globalPct": 44.7
+          },
+          {
+            "apiName": "19",
+            "name": "Birdhouse",
+            "description": "Minibirds produce 10 eggs",
+            "icon": "c0ec3aa8fb8a36628788a7c0cf3b95ed9931041a",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796305034,
+            "globalPct": 62.9
+          },
+          {
+            "apiName": "20",
+            "name": "Deco Points",
+            "description": "Have a Deco Point of at least 10000",
+            "icon": "08bff588bfa59a5d22ac3969d77531d057d88a01",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796306716,
+            "globalPct": 58.1
+          },
+          {
+            "apiName": "21",
+            "name": "Deco Bonanza",
+            "description": "Have a Deco Point of at least 25000",
+            "icon": "a69d72f710d86b6bcd8004b2ab7db44e2c159ab2",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796332589,
+            "globalPct": 53.4
+          },
+          {
+            "apiName": "22",
+            "name": "Deco Mania",
+            "description": "Have a Deco Point of at least 50000",
+            "icon": "3906be7992df4245414b47e179a8597b4d8e5826",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796339956,
+            "globalPct": 52.4
+          },
+          {
+            "apiName": "23",
+            "name": "Golden Acorn",
+            "description": "Gather or generate a total of 10 Golden Acorns",
+            "icon": "cfdae8e0067b151d48ed5261091bb52c4323e77f",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796304408,
+            "globalPct": 66.7
+          },
+          {
+            "apiName": "24",
+            "name": "Falling Gold",
+            "description": "Gather or generate a total of 50 Golden Acorns",
+            "icon": "e00bd1944b5c121360e582163a671e5502c06753",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796323020,
+            "globalPct": 57.2
+          },
+          {
+            "apiName": "25",
+            "name": "Gold Growing on Tree",
+            "description": "Gather or generate a total of 100 Golden Acorns",
+            "icon": "ef9e5a155b71aab34a2f1003e9d0b9f05f4490d7",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796324051,
+            "globalPct": 55.6
+          },
+          {
+            "apiName": "26",
+            "name": "Tea the Voice Actor",
+            "description": "Pet Tea the cat in the credits screen",
+            "icon": "11059ef7b6f32a50d1d02c2f6ecb9a2e9d4c84a2",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796342079,
+            "globalPct": 43.3
+          },
+          {
+            "apiName": "27",
+            "name": "Oak Tree",
+            "description": "Reach Oak Tree LVL 5",
+            "icon": "52fbf272dda0e4956aaccfbf3b803b14b28a80f4",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796305125,
+            "globalPct": 63
+          },
+          {
+            "apiName": "28",
+            "name": "Big Oak Tree",
+            "description": "Reach Oak Tree LVL 10",
+            "icon": "1540ebdb8114bf0e9ea130851e365d55c4fdce0c",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796323807,
+            "globalPct": 55.5
+          },
+          {
+            "apiName": "29",
+            "name": "Giant Oak Tree",
+            "description": "Reach Oak Tree LVL 15",
+            "icon": "c58910878f2d3c85949c089fa883bd00311860fe",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796332588,
+            "globalPct": 53.1
+          },
+          {
+            "apiName": "30",
+            "name": "Oak Oak Oak",
+            "description": "Reach Oak Tree LVL 20",
+            "icon": "008abe66060ab990894614186772caebeec03776",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796341673,
+            "globalPct": 50.1
+          },
+          {
+            "apiName": "31",
+            "name": "Expander",
+            "description": "Buy 5 garden expansions",
+            "icon": "98e580f24150e5e01be2cd3ac60dbd1994ec7aaf",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796304317,
+            "globalPct": 63.1
+          },
+          {
+            "apiName": "32",
+            "name": "Freeholder",
+            "description": "Buy 15 garden expansions",
+            "icon": "fd0c2d01d27e9e4f54e2fa41b1f2c1d4e3e65513",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796331080,
+            "globalPct": 49.5
+          },
+          {
+            "apiName": "33",
+            "name": "Land Owner",
+            "description": "Buy 25 garden expansions",
+            "icon": "dd4b5239c31ccedba2fd869bd35d2208951d6cef",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796383980,
+            "globalPct": 43
+          },
+          {
+            "apiName": "34",
+            "name": "Starting out",
+            "description": "Reach level 10",
+            "icon": "60d293b2d862a32c7dd621b2bed3e57e50763ae6",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796302849,
+            "globalPct": 72.2
+          },
+          {
+            "apiName": "35",
+            "name": "Apprentice",
+            "description": "Reach level 50",
+            "icon": "9ebb9afc5f45a957207327db6f056dde6d3e3456",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796341193,
+            "globalPct": 49.1
+          },
+          {
+            "apiName": "36",
+            "name": "Journeyman",
+            "description": "Reach level 100",
+            "icon": "5c3cb6461fcdd9b954e99a0d01d6dab98b1597aa",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796403206,
+            "globalPct": 42.9
+          },
+          {
+            "apiName": "37",
+            "name": "Rich",
+            "description": "Gather 10k Gold",
+            "icon": "8cbf54a7441f6874b88c1926d418821edd0db99a",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796306252,
+            "globalPct": 60.9
+          },
+          {
+            "apiName": "38",
+            "name": "Wealthy",
+            "description": "Gather 100k Gold",
+            "icon": "bc45ab428688ca943186716bd7244c17e3a61a05",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796331060,
+            "globalPct": 52.8
+          },
+          {
+            "apiName": "39",
+            "name": "Worth a million",
+            "description": "Gather 1M Gold",
+            "icon": "f444adb91aa2ff46ae8a0a2dac776919e88e4f10",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796341599,
+            "globalPct": 49.2
+          },
+          {
+            "apiName": "40",
+            "name": "Whack a mole",
+            "description": "Bash 10 moles",
+            "icon": "58549b52f394ab849616690357619558be952ecb",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796302474,
+            "globalPct": 63.1
+          }
+        ]
+      }
+    },
+    {
       "appId": 2052970,
       "name": "STRIDEN",
       "playtimeHours": 4.9,
@@ -260789,6 +261214,250 @@
       }
     },
     {
+      "appId": 3505770,
+      "name": "Kin and Quarry",
+      "playtimeHours": 4,
+      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/3505770/79acff94fc9879f956a67bafc8ad33ce251a2878.jpg",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3505770/5fa548c9e231409c4f18ba5ff83348ab2b217e80/header.jpg?t=1785816021",
+      "genres": [
+        "Casual",
+        "Indie"
+      ],
+      "playerModes": [
+        "Single-player"
+      ],
+      "hardwareSupport": [],
+      "releaseDate": "Jan 16, 2026",
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3505770/c2e58d6e7b047414271df58995face75aa254e06/library_600x900_2x.jpg",
+      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3505770/5fa548c9e231409c4f18ba5ff83348ab2b217e80/library_header_2x.jpg",
+      "achievements": {
+        "total": 22,
+        "unlocked": 22,
+        "items": [
+          {
+            "apiName": "ach_artifact_hunter1",
+            "name": "Artifact Hunter I",
+            "description": "Acquire 50 Artifacts.",
+            "icon": "35466258134a9bf1e7cc08d6efc13c4c1e73f612",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795299045,
+            "globalPct": 78.5
+          },
+          {
+            "apiName": "ach_artifact_hunter2",
+            "name": "Artifact Hunter II",
+            "description": "Acquire 100 Artifacts.",
+            "icon": "a21b21f78669afc750103e96ceb502b12c4cae4f",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795304115,
+            "globalPct": 64.7
+          },
+          {
+            "apiName": "ach_artifact_hunter3",
+            "name": "Artifact Hunter III",
+            "description": "Acquire 150 Artifacts.",
+            "icon": "5572e838e25e0110980e7750707ba7a91900f83d",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795307828,
+            "globalPct": 50
+          },
+          {
+            "apiName": "ach_artifact_hunter4",
+            "name": "Artifact Hunter IV",
+            "description": "Acquire all Artifacts.",
+            "icon": "f3bb14869ec51ae44eb146f638fd57a27bbb940d",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795341230,
+            "globalPct": 34.1
+          },
+          {
+            "apiName": "ach_common_collector",
+            "name": "Common Collector",
+            "description": "Acquire all Common Artifacts.",
+            "icon": "43eeb8a65678c54dcfd083a83b7008ff97bf127b",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795308231,
+            "globalPct": 45.4
+          },
+          {
+            "apiName": "ach_uncommon_collector",
+            "name": "Uncommon Collector",
+            "description": "Acquire all Uncommon Artifacts.",
+            "icon": "e9ffbf454954b3e1fb419ec57582c44c86cef79d",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795308755,
+            "globalPct": 41.8
+          },
+          {
+            "apiName": "ach_rare_collector",
+            "name": "Rare Collector",
+            "description": "Acquire all Rare Artifacts.",
+            "icon": "5a724bd6486b73223a233eb0d05cc445a4845c6a",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795308755,
+            "globalPct": 37.6
+          },
+          {
+            "apiName": "ach_extraordinary_collector",
+            "name": "Extraordinary Collector",
+            "description": "Acquire all Extraordinary Artifacts.",
+            "icon": "a9044b2e4cfb6d3d5c9f92a2dd5891d6c70ea553",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795341231,
+            "globalPct": 34.6
+          },
+          {
+            "apiName": "ach_excavator1",
+            "name": "Excavator I",
+            "description": "Clear all blocks in Layer 1.",
+            "icon": "c05bac75195448166e5c5834e620cb024e2b9514",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795297237,
+            "globalPct": 89.3
+          },
+          {
+            "apiName": "ach_excavator2",
+            "name": "Excavator II",
+            "description": "Clear all blocks in Layer 2.",
+            "icon": "f58d2a65a57d3a888a40a832a74f6150886c48b4",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795298395,
+            "globalPct": 81.9
+          },
+          {
+            "apiName": "ach_excavator3",
+            "name": "Excavator III",
+            "description": "Clear all blocks in Layer 3.",
+            "icon": "02fcb16c0ec91f7efa5e873a9cd79ab48bdea9f6",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795300740,
+            "globalPct": 75.5
+          },
+          {
+            "apiName": "ach_excavator4",
+            "name": "Excavator IV",
+            "description": "Clear all blocks in Layer 4.",
+            "icon": "35f39c08f5aceb1ebfd1e0262aa4f6217abb230f",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795301275,
+            "globalPct": 69.6
+          },
+          {
+            "apiName": "ach_excavator5",
+            "name": "Excavator V",
+            "description": "Clear all blocks in Layer 5.",
+            "icon": "0b70c1d2ba2250e3511cf1176ea30cec3aa747cd",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795301526,
+            "globalPct": 67.7
+          },
+          {
+            "apiName": "ach_excavator6",
+            "name": "Excavator VI",
+            "description": "Clear all blocks in Layer 6.",
+            "icon": "e033369975fcf95773c6b6b18967672a8c18db7a",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795302588,
+            "globalPct": 65.5
+          },
+          {
+            "apiName": "ach_excavator7",
+            "name": "Excavator VII",
+            "description": "Clear all blocks in Layer 7.",
+            "icon": "dc9578aa6ddf938b9c7a8522da08d7b83ef4a4cb",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795303108,
+            "globalPct": 64.5
+          },
+          {
+            "apiName": "ach_excavator8",
+            "name": "Excavator VIII",
+            "description": "Clear all blocks in Layer 8.",
+            "icon": "5b5d13478985016f5532ef920a10a2db4a8214c4",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795305717,
+            "globalPct": 57.9
+          },
+          {
+            "apiName": "ach_excavator9",
+            "name": "Excavator IX",
+            "description": "Clear all blocks in Layer 9.",
+            "icon": "6af53bfd1a1b95a7c9f52376da50f78430131b85",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795305884,
+            "globalPct": 52.3
+          },
+          {
+            "apiName": "ach_excavator10",
+            "name": "Excavator X",
+            "description": "Clear all blocks in Layer 10.",
+            "icon": "5b8d8ae3b1b335c0bd921a445557d9084986da21",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795307412,
+            "globalPct": 49.2
+          },
+          {
+            "apiName": "ach_excavator11",
+            "name": "Excavator XI",
+            "description": "Clear all blocks in Layer 11.",
+            "icon": "a7dcb080478cf66bd10c6e6d90a60a4981375800",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795307600,
+            "globalPct": 48.7
+          },
+          {
+            "apiName": "ach_excavator12",
+            "name": "Excavator XII",
+            "description": "Clear all blocks in Layer 12.",
+            "icon": "76354a881e5ad77d69a06ee2f0675bc9cd2e7909",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795307784,
+            "globalPct": 47.8
+          },
+          {
+            "apiName": "ach_excavator13",
+            "name": "Excavator XIII",
+            "description": "Clear all blocks in Layer 13.",
+            "icon": "25da3532c3a0086526cf4760a752e354802d84bf",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795308077,
+            "globalPct": 47.5
+          },
+          {
+            "apiName": "ach_excavator14",
+            "name": "Excavator XIV",
+            "description": "Clear all blocks in Layer 14.",
+            "icon": "c6fb577f6d5aece033b613773cdbf438c5c1fb1b",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795308483,
+            "globalPct": 46.8
+          }
+        ]
+      }
+    },
+    {
       "appId": 447800,
       "name": "LostWinds 2: Winter of the Melodias",
       "playtimeHours": 4,
@@ -264612,250 +265281,6 @@
       "achievements": null
     },
     {
-      "appId": 3505770,
-      "name": "Kin and Quarry",
-      "playtimeHours": 3.8,
-      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/3505770/79acff94fc9879f956a67bafc8ad33ce251a2878.jpg",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3505770/5fa548c9e231409c4f18ba5ff83348ab2b217e80/header.jpg?t=1785816021",
-      "genres": [
-        "Casual",
-        "Indie"
-      ],
-      "playerModes": [
-        "Single-player"
-      ],
-      "hardwareSupport": [],
-      "releaseDate": "Jan 16, 2026",
-      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3505770/c2e58d6e7b047414271df58995face75aa254e06/library_600x900_2x.jpg",
-      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3505770/5fa548c9e231409c4f18ba5ff83348ab2b217e80/library_header_2x.jpg",
-      "achievements": {
-        "total": 22,
-        "unlocked": 22,
-        "items": [
-          {
-            "apiName": "ach_artifact_hunter1",
-            "name": "Artifact Hunter I",
-            "description": "Acquire 50 Artifacts.",
-            "icon": "35466258134a9bf1e7cc08d6efc13c4c1e73f612",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795299045,
-            "globalPct": 78.5
-          },
-          {
-            "apiName": "ach_artifact_hunter2",
-            "name": "Artifact Hunter II",
-            "description": "Acquire 100 Artifacts.",
-            "icon": "a21b21f78669afc750103e96ceb502b12c4cae4f",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795304115,
-            "globalPct": 64.7
-          },
-          {
-            "apiName": "ach_artifact_hunter3",
-            "name": "Artifact Hunter III",
-            "description": "Acquire 150 Artifacts.",
-            "icon": "5572e838e25e0110980e7750707ba7a91900f83d",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795307828,
-            "globalPct": 50
-          },
-          {
-            "apiName": "ach_artifact_hunter4",
-            "name": "Artifact Hunter IV",
-            "description": "Acquire all Artifacts.",
-            "icon": "f3bb14869ec51ae44eb146f638fd57a27bbb940d",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795341230,
-            "globalPct": 34.1
-          },
-          {
-            "apiName": "ach_common_collector",
-            "name": "Common Collector",
-            "description": "Acquire all Common Artifacts.",
-            "icon": "43eeb8a65678c54dcfd083a83b7008ff97bf127b",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795308231,
-            "globalPct": 45.4
-          },
-          {
-            "apiName": "ach_uncommon_collector",
-            "name": "Uncommon Collector",
-            "description": "Acquire all Uncommon Artifacts.",
-            "icon": "e9ffbf454954b3e1fb419ec57582c44c86cef79d",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795308755,
-            "globalPct": 41.8
-          },
-          {
-            "apiName": "ach_rare_collector",
-            "name": "Rare Collector",
-            "description": "Acquire all Rare Artifacts.",
-            "icon": "5a724bd6486b73223a233eb0d05cc445a4845c6a",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795308755,
-            "globalPct": 37.6
-          },
-          {
-            "apiName": "ach_extraordinary_collector",
-            "name": "Extraordinary Collector",
-            "description": "Acquire all Extraordinary Artifacts.",
-            "icon": "a9044b2e4cfb6d3d5c9f92a2dd5891d6c70ea553",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795341231,
-            "globalPct": 34.6
-          },
-          {
-            "apiName": "ach_excavator1",
-            "name": "Excavator I",
-            "description": "Clear all blocks in Layer 1.",
-            "icon": "c05bac75195448166e5c5834e620cb024e2b9514",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795297237,
-            "globalPct": 89.3
-          },
-          {
-            "apiName": "ach_excavator2",
-            "name": "Excavator II",
-            "description": "Clear all blocks in Layer 2.",
-            "icon": "f58d2a65a57d3a888a40a832a74f6150886c48b4",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795298395,
-            "globalPct": 81.9
-          },
-          {
-            "apiName": "ach_excavator3",
-            "name": "Excavator III",
-            "description": "Clear all blocks in Layer 3.",
-            "icon": "02fcb16c0ec91f7efa5e873a9cd79ab48bdea9f6",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795300740,
-            "globalPct": 75.5
-          },
-          {
-            "apiName": "ach_excavator4",
-            "name": "Excavator IV",
-            "description": "Clear all blocks in Layer 4.",
-            "icon": "35f39c08f5aceb1ebfd1e0262aa4f6217abb230f",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795301275,
-            "globalPct": 69.6
-          },
-          {
-            "apiName": "ach_excavator5",
-            "name": "Excavator V",
-            "description": "Clear all blocks in Layer 5.",
-            "icon": "0b70c1d2ba2250e3511cf1176ea30cec3aa747cd",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795301526,
-            "globalPct": 67.7
-          },
-          {
-            "apiName": "ach_excavator6",
-            "name": "Excavator VI",
-            "description": "Clear all blocks in Layer 6.",
-            "icon": "e033369975fcf95773c6b6b18967672a8c18db7a",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795302588,
-            "globalPct": 65.5
-          },
-          {
-            "apiName": "ach_excavator7",
-            "name": "Excavator VII",
-            "description": "Clear all blocks in Layer 7.",
-            "icon": "dc9578aa6ddf938b9c7a8522da08d7b83ef4a4cb",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795303108,
-            "globalPct": 64.5
-          },
-          {
-            "apiName": "ach_excavator8",
-            "name": "Excavator VIII",
-            "description": "Clear all blocks in Layer 8.",
-            "icon": "5b5d13478985016f5532ef920a10a2db4a8214c4",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795305717,
-            "globalPct": 57.9
-          },
-          {
-            "apiName": "ach_excavator9",
-            "name": "Excavator IX",
-            "description": "Clear all blocks in Layer 9.",
-            "icon": "6af53bfd1a1b95a7c9f52376da50f78430131b85",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795305884,
-            "globalPct": 52.3
-          },
-          {
-            "apiName": "ach_excavator10",
-            "name": "Excavator X",
-            "description": "Clear all blocks in Layer 10.",
-            "icon": "5b8d8ae3b1b335c0bd921a445557d9084986da21",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795307412,
-            "globalPct": 49.2
-          },
-          {
-            "apiName": "ach_excavator11",
-            "name": "Excavator XI",
-            "description": "Clear all blocks in Layer 11.",
-            "icon": "a7dcb080478cf66bd10c6e6d90a60a4981375800",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795307600,
-            "globalPct": 48.7
-          },
-          {
-            "apiName": "ach_excavator12",
-            "name": "Excavator XII",
-            "description": "Clear all blocks in Layer 12.",
-            "icon": "76354a881e5ad77d69a06ee2f0675bc9cd2e7909",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795307784,
-            "globalPct": 47.8
-          },
-          {
-            "apiName": "ach_excavator13",
-            "name": "Excavator XIII",
-            "description": "Clear all blocks in Layer 13.",
-            "icon": "25da3532c3a0086526cf4760a752e354802d84bf",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795308077,
-            "globalPct": 47.5
-          },
-          {
-            "apiName": "ach_excavator14",
-            "name": "Excavator XIV",
-            "description": "Clear all blocks in Layer 14.",
-            "icon": "c6fb577f6d5aece033b613773cdbf438c5c1fb1b",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795308483,
-            "globalPct": 46.8
-          }
-        ]
-      }
-    },
-    {
       "appId": 469610,
       "name": "Rick and Morty: Virtual Rick-ality",
       "playtimeHours": 3.7,
@@ -265309,431 +265734,6 @@
             "unlocked": true,
             "unlockTime": 1706667348,
             "globalPct": 42.2
-          }
-        ]
-      }
-    },
-    {
-      "appId": 1091920,
-      "name": "Plantera 2: Golden Acorn",
-      "playtimeHours": 3.7,
-      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/1091920/3db9e663adeec17611e19a87636ebe63f8bd994b.jpg",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091920/header.jpg?t=1778784922",
-      "genres": [
-        "Casual",
-        "Indie",
-        "Simulation"
-      ],
-      "playerModes": [
-        "Single-player"
-      ],
-      "hardwareSupport": [],
-      "releaseDate": "Apr 12, 2023",
-      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091920/library_600x900_2x.jpg",
-      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091920/library_header.jpg",
-      "achievements": {
-        "total": 40,
-        "unlocked": 38,
-        "items": [
-          {
-            "apiName": "01",
-            "name": "Happy Helper",
-            "description": "Equip a Mellow with a Mask",
-            "icon": "ed608960b1ad353d0df2e5e3e4df071e492f121a",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796339547,
-            "globalPct": 51.9
-          },
-          {
-            "apiName": "02",
-            "name": "Stinger",
-            "description": "Bee stings a mean critter",
-            "icon": "728b70a4a3dd5e15fdc81e144bc149049ac5adde",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796306414,
-            "globalPct": 59
-          },
-          {
-            "apiName": "03",
-            "name": "Fisher",
-            "description": "Catch 10 fish",
-            "icon": "c3709e20d9988cfd6eb414fe7f2ef7fa7b3d23dc",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796302260,
-            "globalPct": 88.1
-          },
-          {
-            "apiName": "04",
-            "name": "Flipper",
-            "description": "Dolphins bump 100 fish",
-            "icon": "b1ecd960366acb703f4c90225cc11affd3a013b8",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796331832,
-            "globalPct": 53.7
-          },
-          {
-            "apiName": "05",
-            "name": "Frogger",
-            "description": "Frogs catch 100 butterflies",
-            "icon": "85e8092b688f03d2aa50c8a7f86bdd9ccf7ae0fd",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796306322,
-            "globalPct": 59
-          },
-          {
-            "apiName": "06",
-            "name": "Honeypot",
-            "description": "Bees produce 10 jars of honey",
-            "icon": "63ec390e445f65a534642ca3e70d52b453386fe9",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796306569,
-            "globalPct": 58.5
-          },
-          {
-            "apiName": "07",
-            "name": "Ajabaja",
-            "description": "Make a magpie drop something",
-            "icon": "d69b80ef2ebf74ed182c3f69f2c41e987da58781",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796302538,
-            "globalPct": 89.5
-          },
-          {
-            "apiName": "08",
-            "name": "VaragtP",
-            "description": "Meet VaragtP",
-            "icon": "341cc0298b957cebfd5e1de403d0e6616ab9f7af",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796323837,
-            "globalPct": 55
-          },
-          {
-            "apiName": "09",
-            "name": "Feed the Thieves",
-            "description": "Feed a bunny",
-            "icon": "96844619577dd476308bfd1daf215fec9cc4dd9e",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796302164,
-            "globalPct": 90
-          },
-          {
-            "apiName": "10",
-            "name": "Full Deck",
-            "description": "Unlock all cards",
-            "icon": "5a4fce87728fe7e7a9d7e63bd617b8ca4133a663",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796340144,
-            "globalPct": 53.5
-          },
-          {
-            "apiName": "11",
-            "name": "Flora",
-            "description": "Have at least one of each plant",
-            "icon": "b95e1a2bd3acd3c5ab2496c7a7cf6e08d17d9f17",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796339466,
-            "globalPct": 47
-          },
-          {
-            "apiName": "12",
-            "name": "Bushy",
-            "description": "Have at least one of each bush",
-            "icon": "fa65a06cb99c2672e36b19ebe75d2f9d7223a21e",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796339433,
-            "globalPct": 47.2
-          },
-          {
-            "apiName": "13",
-            "name": "Timber",
-            "description": "Have at least one of each tree",
-            "icon": "4a17e3e7d80b5a98f55372a9809ac1fb38ad6172",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796340661,
-            "globalPct": 46.2
-          },
-          {
-            "apiName": "14",
-            "name": "All the friends",
-            "description": "Have at least one of each item in the animal category",
-            "icon": "81291563f72dfa9f1b2bc8e3cf633353e93c045c",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796339395,
-            "globalPct": 50.2
-          },
-          {
-            "apiName": "15",
-            "name": "Decorative",
-            "description": "Have at least one of each decoration",
-            "icon": "2f86c1abce2adb19266edb6e479c826ad019d848",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796339490,
-            "globalPct": 50.8
-          },
-          {
-            "apiName": "16",
-            "name": "Hat party",
-            "description": "Have at least one of each hat equipped",
-            "icon": "43bdf3a0b51beddd0c806c3fa94ca4e84af66542",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796339547,
-            "globalPct": 48.1
-          },
-          {
-            "apiName": "17",
-            "name": "Special",
-            "description": "Have at least one of each item in the special category",
-            "icon": "0f6004d5d9ced3ea07366f57a5b019e4fa9d88a6",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796339562,
-            "globalPct": 52.2
-          },
-          {
-            "apiName": "18",
-            "name": "Plantera",
-            "description": "Have at least one of each item in your garden",
-            "icon": "605b4697b4f25c70e02c90f0fc500ca9484c9114",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796340662,
-            "globalPct": 44.7
-          },
-          {
-            "apiName": "19",
-            "name": "Birdhouse",
-            "description": "Minibirds produce 10 eggs",
-            "icon": "c0ec3aa8fb8a36628788a7c0cf3b95ed9931041a",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796305034,
-            "globalPct": 62.9
-          },
-          {
-            "apiName": "20",
-            "name": "Deco Points",
-            "description": "Have a Deco Point of at least 10000",
-            "icon": "08bff588bfa59a5d22ac3969d77531d057d88a01",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796306716,
-            "globalPct": 58.1
-          },
-          {
-            "apiName": "21",
-            "name": "Deco Bonanza",
-            "description": "Have a Deco Point of at least 25000",
-            "icon": "a69d72f710d86b6bcd8004b2ab7db44e2c159ab2",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796332589,
-            "globalPct": 53.4
-          },
-          {
-            "apiName": "22",
-            "name": "Deco Mania",
-            "description": "Have a Deco Point of at least 50000",
-            "icon": "3906be7992df4245414b47e179a8597b4d8e5826",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796339956,
-            "globalPct": 52.4
-          },
-          {
-            "apiName": "23",
-            "name": "Golden Acorn",
-            "description": "Gather or generate a total of 10 Golden Acorns",
-            "icon": "cfdae8e0067b151d48ed5261091bb52c4323e77f",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796304408,
-            "globalPct": 66.7
-          },
-          {
-            "apiName": "24",
-            "name": "Falling Gold",
-            "description": "Gather or generate a total of 50 Golden Acorns",
-            "icon": "e00bd1944b5c121360e582163a671e5502c06753",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796323020,
-            "globalPct": 57.2
-          },
-          {
-            "apiName": "25",
-            "name": "Gold Growing on Tree",
-            "description": "Gather or generate a total of 100 Golden Acorns",
-            "icon": "ef9e5a155b71aab34a2f1003e9d0b9f05f4490d7",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796324051,
-            "globalPct": 55.6
-          },
-          {
-            "apiName": "26",
-            "name": "Tea the Voice Actor",
-            "description": "Pet Tea the cat in the credits screen",
-            "icon": "11059ef7b6f32a50d1d02c2f6ecb9a2e9d4c84a2",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796342079,
-            "globalPct": 43.3
-          },
-          {
-            "apiName": "27",
-            "name": "Oak Tree",
-            "description": "Reach Oak Tree LVL 5",
-            "icon": "52fbf272dda0e4956aaccfbf3b803b14b28a80f4",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796305125,
-            "globalPct": 63
-          },
-          {
-            "apiName": "28",
-            "name": "Big Oak Tree",
-            "description": "Reach Oak Tree LVL 10",
-            "icon": "1540ebdb8114bf0e9ea130851e365d55c4fdce0c",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796323807,
-            "globalPct": 55.5
-          },
-          {
-            "apiName": "29",
-            "name": "Giant Oak Tree",
-            "description": "Reach Oak Tree LVL 15",
-            "icon": "c58910878f2d3c85949c089fa883bd00311860fe",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796332588,
-            "globalPct": 53.1
-          },
-          {
-            "apiName": "30",
-            "name": "Oak Oak Oak",
-            "description": "Reach Oak Tree LVL 20",
-            "icon": "008abe66060ab990894614186772caebeec03776",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796341673,
-            "globalPct": 50.1
-          },
-          {
-            "apiName": "31",
-            "name": "Expander",
-            "description": "Buy 5 garden expansions",
-            "icon": "98e580f24150e5e01be2cd3ac60dbd1994ec7aaf",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796304317,
-            "globalPct": 63.1
-          },
-          {
-            "apiName": "32",
-            "name": "Freeholder",
-            "description": "Buy 15 garden expansions",
-            "icon": "fd0c2d01d27e9e4f54e2fa41b1f2c1d4e3e65513",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796331080,
-            "globalPct": 49.5
-          },
-          {
-            "apiName": "33",
-            "name": "Land Owner",
-            "description": "Buy 25 garden expansions",
-            "icon": "dd4b5239c31ccedba2fd869bd35d2208951d6cef",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 43
-          },
-          {
-            "apiName": "34",
-            "name": "Starting out",
-            "description": "Reach level 10",
-            "icon": "60d293b2d862a32c7dd621b2bed3e57e50763ae6",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796302849,
-            "globalPct": 72.2
-          },
-          {
-            "apiName": "35",
-            "name": "Apprentice",
-            "description": "Reach level 50",
-            "icon": "9ebb9afc5f45a957207327db6f056dde6d3e3456",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796341193,
-            "globalPct": 49.1
-          },
-          {
-            "apiName": "36",
-            "name": "Journeyman",
-            "description": "Reach level 100",
-            "icon": "5c3cb6461fcdd9b954e99a0d01d6dab98b1597aa",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 42.9
-          },
-          {
-            "apiName": "37",
-            "name": "Rich",
-            "description": "Gather 10k Gold",
-            "icon": "8cbf54a7441f6874b88c1926d418821edd0db99a",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796306252,
-            "globalPct": 60.9
-          },
-          {
-            "apiName": "38",
-            "name": "Wealthy",
-            "description": "Gather 100k Gold",
-            "icon": "bc45ab428688ca943186716bd7244c17e3a61a05",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796331060,
-            "globalPct": 52.8
-          },
-          {
-            "apiName": "39",
-            "name": "Worth a million",
-            "description": "Gather 1M Gold",
-            "icon": "f444adb91aa2ff46ae8a0a2dac776919e88e4f10",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796341599,
-            "globalPct": 49.2
-          },
-          {
-            "apiName": "40",
-            "name": "Whack a mole",
-            "description": "Bash 10 moles",
-            "icon": "58549b52f394ab849616690357619558be952ecb",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796302474,
-            "globalPct": 63.1
           }
         ]
       }
@@ -392084,7 +392084,7 @@
       "dateAdded": 1630055890,
       "priority": 0,
       "name": "City Game Studio: Your Game Dev Adventure Begins",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/726840/87c8f6901c5fc151b8b9bbb452cfcc21aee211c8/header.jpg?t=1795510915",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/726840/d0d8ecec10628e5e78f1b96971a4f2ec4e5667bc/header_alt_assets_19.jpg?t=1795510915",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/726840/967c9748ab92537731b85e06302b3586a4e0a0e4/library_capsule_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/726840/f0bc98220b4dbb35d505112bf2a15b99ecd9c9cd/library_header_2x.jpg"
     },
@@ -392244,7 +392244,7 @@
       "dateAdded": 1603497577,
       "priority": 0,
       "name": "Afterparty",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/762220/header.jpg",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/762220/header.jpg?t=1726593200",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/762220/library_600x900_2x.jpg"
     },
     {
@@ -392458,7 +392458,7 @@
       "dateAdded": 1522365771,
       "priority": 439,
       "name": "Golfing Over It with Alva Majo",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/817510/header.jpg",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/817510/header.jpg?t=1726860852",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/817510/library_600x900_2x.jpg"
     },
     {
@@ -392532,7 +392532,7 @@
       "dateAdded": 1548886736,
       "priority": 447,
       "name": "Subnautica: Below Zero",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/848450/header.jpg",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/848450/header.jpg?t=1777456254",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/848450/library_600x900_2x.jpg"
     },
     {
@@ -392581,7 +392581,7 @@
       "dateAdded": 1551463061,
       "priority": 454,
       "name": "Dawn of Man",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/858810/header.jpg",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/858810/header.jpg?t=1762552523",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/858810/library_600x900_2x.jpg"
     },
     {
@@ -407269,7 +407269,7 @@
       "dateAdded": 1762208081,
       "priority": 0,
       "name": "Leaf it Alone",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/3981100/header.jpg",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3981100/94390c667f6fd8448b843bf6021deb9a622bdf2c/header.jpg?t=1795024782",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3981100/48a09efaf9d873e621fdec14055b5dd252ab324c/library_capsule_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3981100/94390c667f6fd8448b843bf6021deb9a622bdf2c/library_header_2x.jpg"
     },
@@ -408184,8 +408184,8 @@
       "priority": 0,
       "name": "App 4210060",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/4210060/header.jpg",
-      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4210060/9fdd8729a79103de640e1ed3629d08e1160e2283/library_capsule_2x.jpg",
-      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4210060/d455a982566362f2fd935dc9296aa6580136ab84/library_header_2x.jpg"
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4210060/9047d10e6fe177b0797282383e36419b9b0550a5/library_capsule_2x.jpg",
+      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4210060/820d081d9efd14ac3cb0ddfbf1c2010da3c4dd93/library_header_2x.jpg"
     },
     {
       "appId": 4210390,
@@ -409063,7 +409063,7 @@
       "name": "App 4508420",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/4508420/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4508420/c2d25c23717a8e73725f5d1b59425c882afbf0a0/library_capsule_2x.jpg",
-      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4508420/afd3a4d803ff2c6861d76242738582c8f0133ada/library_header_2x.jpg"
+      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4508420/de4045bec0e6eb70d70830d71f44e417928a6575/library_header_2x.jpg"
     },
     {
       "appId": 4512570,
