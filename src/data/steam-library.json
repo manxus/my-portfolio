@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-12-06T03:49:05.773Z",
+  "fetchedAt": "2026-12-08T08:10:00.108Z",
   "profile": {
     "steamId": "76561198063836659",
     "personaName": "Manxus",
     "avatarUrl": "https://avatars.steamstatic.com/f2ae06c1a578e40f3ebaa08c64d69c726a6026f0_full.jpg",
     "profileUrl": "https://steamcommunity.com/id/manxuss/",
-    "lastLogoff": 1796523712
+    "lastLogoff": 1796712443
   },
   "games": [
     {
@@ -50,7 +50,7 @@
     {
       "appId": 1454400,
       "name": "Cookie Clicker",
-      "playtimeHours": 3027,
+      "playtimeHours": 3027.1,
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/1454400/e0c68bbdb2813528f0802ef6751655e33a42c9bb.jpg",
       "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1454400/header.jpg?t=1775781221",
       "genres": [
@@ -6446,7 +6446,7 @@
     {
       "appId": 1343400,
       "name": "RuneScape",
-      "playtimeHours": 1586,
+      "playtimeHours": 1588.2,
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/1343400/55a774ff8df98442993a6290f0f0153d32b638a8.jpg",
       "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1343400/164e54273831e76f820378b4c6e0c21e0a4834e2/header.jpg?t=1771947591",
       "genres": [
@@ -34792,7 +34792,7 @@
     {
       "appId": 1267910,
       "name": "Melvor Idle",
-      "playtimeHours": 228.8,
+      "playtimeHours": 229.3,
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/1267910/88eca64c662c128de095b4e452881398ac71969c.jpg",
       "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1267910/header.jpg?t=1718290779",
       "genres": [
@@ -34810,7 +34810,7 @@
       "libraryHeaderUrl": null,
       "achievements": {
         "total": 86,
-        "unlocked": 35,
+        "unlocked": 37,
         "items": [
           {
             "apiName": "NEW_ACHIEVEMENT_1_0",
@@ -35338,8 +35338,8 @@
             "description": "Acquire a Lemon",
             "icon": "ff66439c5c65b03965b5f1ee0aeecfbaebe37c41",
             "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
+            "unlocked": true,
+            "unlockTime": 1796561567,
             "globalPct": 15.2
           },
           {
@@ -35438,8 +35438,8 @@
             "description": "8",
             "icon": "0830f387f17312c235ccc1c00cf6d19c1efe129e",
             "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
+            "unlocked": true,
+            "unlockTime": 1796561567,
             "globalPct": 8.3
           },
           {
@@ -38349,7 +38349,7 @@
       "appId": 4000,
       "name": "Garry's Mod",
       "playtimeHours": 162.9,
-      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/4000/4a6f25cfa2426445d0d9d6e233408de4d371ce8b.jpg",
+      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/4000/68078a0db9730232d72798ff40edda3fa38c512c.jpg",
       "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4000/header.jpg?t=1764757984",
       "genres": [
         "Casual",
@@ -51664,7 +51664,7 @@
     {
       "appId": 346900,
       "name": "AdVenture Capitalist",
-      "playtimeHours": 133.4,
+      "playtimeHours": 133.9,
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/346900/b4dd5ca1582ed52335b31960e05766fd22fa7cc4.jpg",
       "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/346900/header.jpg?t=1769198593",
       "genres": [
@@ -51680,8 +51680,8 @@
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/346900/library_600x900_2x.jpg",
       "libraryHeaderUrl": null,
       "achievements": {
-        "total": 31,
-        "unlocked": 31,
+        "total": 32,
+        "unlocked": 32,
         "items": [
           {
             "apiName": "LEMON_STANDS_100",
@@ -71797,7 +71797,7 @@
     {
       "appId": 306020,
       "name": "Bloons TD5",
-      "playtimeHours": 90.2,
+      "playtimeHours": 90.4,
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/306020/b584e669fff85196944f692bebce56200d52bd92.jpg",
       "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/306020/header.jpg?t=1770223235",
       "genres": [
@@ -73071,6 +73071,20 @@
           }
         ]
       }
+    },
+    {
+      "appId": 3809900,
+      "name": "Habbo Hotel: Origins",
+      "playtimeHours": 86.1,
+      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/3809900/711460e96508785cefae53b05debeff63f4ad930.jpg",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/3809900/header.jpg",
+      "genres": [],
+      "playerModes": [],
+      "hardwareSupport": [],
+      "releaseDate": null,
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3809900/75bbbb3348f27099951079822249bd4bda81966d/library_capsule_2x.jpg",
+      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3809900/e04036cdb75e1da7a3c158b72edb029dffdd8644/library_header_2x.jpg",
+      "achievements": null
     },
     {
       "appId": 990080,
@@ -82755,20 +82769,6 @@
           }
         ]
       }
-    },
-    {
-      "appId": 3809900,
-      "name": "Habbo Hotel: Origins",
-      "playtimeHours": 67.4,
-      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/3809900/711460e96508785cefae53b05debeff63f4ad930.jpg",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/3809900/header.jpg",
-      "genres": [],
-      "playerModes": [],
-      "hardwareSupport": [],
-      "releaseDate": null,
-      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3809900/75bbbb3348f27099951079822249bd4bda81966d/library_capsule_2x.jpg",
-      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3809900/e04036cdb75e1da7a3c158b72edb029dffdd8644/library_header_2x.jpg",
-      "achievements": null
     },
     {
       "appId": 578330,
@@ -148995,6 +148995,229 @@
       }
     },
     {
+      "appId": 4224500,
+      "name": "Pupple Pop",
+      "playtimeHours": 17.9,
+      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/4224500/f6fcbf79775db5d8856dd99162b7efd6699ea386.jpg",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4224500/ff1a31a0111f2ea37250df414403aa883b7dde6a/header.jpg?t=1786797640",
+      "genres": [
+        "Casual"
+      ],
+      "playerModes": [
+        "Single-player"
+      ],
+      "hardwareSupport": [],
+      "releaseDate": "Apr 7, 2026",
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4224500/c97a053ef6d32763afda19193bac44233927b604/library_capsule_2x.jpg",
+      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4224500/f353b24c121b74b01166598bd180156e3d5c7699/library_header_2x.jpg",
+      "achievements": {
+        "total": 46,
+        "unlocked": 46,
+        "items": [
+          {
+            "apiName": "ACH_FIRST_POP",
+            "name": "PUP!",
+            "description": "Pup your first bubble.",
+            "icon": "1b71ba0ef61b3721a2c356d95d4c5a98e5043244",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1793020689,
+            "globalPct": 92.9
+          },
+          {
+            "apiName": "ACH_GUPPY",
+            "name": "Guppy Love",
+            "description": "Tiny fins, mighty unlock.",
+            "icon": "5860e35578160b35f98f433d3593c3e0343392c2",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1793020991,
+            "globalPct": 88.7
+          },
+          {
+            "apiName": "ACH_PUFFER",
+            "name": "Uegh...",
+            "description": "Any carrots left?",
+            "icon": "8906e8729d16d8d6dd1b08461926b7956273df59",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1793022338,
+            "globalPct": 81
+          },
+          {
+            "apiName": "ACH_URCHIN",
+            "name": "Prickly Situation",
+            "description": "Unlock the urchin and feel the sting of achievement.",
+            "icon": "a138891f951395e9f88c8154f6e170d4ccd53037",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1793023285,
+            "globalPct": 76.4
+          },
+          {
+            "apiName": "ACH_SWORD",
+            "name": "Swordfish & Sorcery",
+            "description": "Pierce the depths and claim the swordfish!",
+            "icon": "92e6a16ee14d66fb559344618c57ac5217c9dc37",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1793023262,
+            "globalPct": 76.6
+          },
+          {
+            "apiName": "ACH_KOI",
+            "name": "Dragon's Ascent",
+            "description": "The path of the dragon begins here.",
+            "icon": "df90a984e0000146f7739fd1cb111b6e8c5e8e48",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1793027451,
+            "globalPct": 55
+          },
+          {
+            "apiName": "ACH_JELLY",
+            "name": "Peanut Butter Jelly Time",
+            "description": "Jelly, jiggle, and unlock!",
+            "icon": "e89c846ebdf592777196caf22c143e01ca61e5c5",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1793028567,
+            "globalPct": 52.8
+          },
+          {
+            "apiName": "ACH_EEL",
+            "name": "The Moray, The Merrier",
+            "description": "More morays, more merriment... unlock the eel.",
+            "icon": "b138db85477c87b7ce069752a70fcb9437565a9b",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1793028840,
+            "globalPct": 52.8
+          },
+          {
+            "apiName": "ACH_PRESTIGE",
+            "name": "What is Dead May Never Pop...",
+            "description": "Prestige achieved: a new era starts.",
+            "icon": "8bd483a11c1f612d6a1f40abb4e89e99bd9c1d80",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1793033904,
+            "globalPct": 52.6
+          },
+          {
+            "apiName": "ACH_A",
+            "name": "A!",
+            "description": "",
+            "icon": "19309f612e100917c753f234c2f2d4e3b385e11c",
+            "hidden": true,
+            "unlocked": true,
+            "unlockTime": 1793031756,
+            "globalPct": 66.1
+          },
+          {
+            "apiName": "ACH_BULLET",
+            "name": "Say Hello to My Little Friend!",
+            "description": "The fastest bubble in the pond is yours!",
+            "icon": "eb37dbea1bf641a8b58f27f5a5875d87a1129bdf",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1793021548,
+            "globalPct": 83.9
+          },
+          {
+            "apiName": "ACH_BOMB",
+            "name": "Pop... Pop Never Changes",
+            "description": "When things go boom, you rise victorious.",
+            "icon": "8aafc0fb28c38370418946d9bbbb6fbecc36767e",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1793025592,
+            "globalPct": 63.6
+          },
+          {
+            "apiName": "ACH_BEAM",
+            "name": "Shoop Da Whoop!",
+            "description": "BLLLARRRRGGG!",
+            "icon": "d6347f60cb54782894c13aa7b92a3e9c9c51f278",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1793028908,
+            "globalPct": 51.7
+          },
+          {
+            "apiName": "ACH_BLACKHOLE",
+            "name": "Into the Void",
+            "description": "All that enters… pops? Achievement unlocked!",
+            "icon": "e8399ce2dab7b6e7ada6c79984b9b46e2f20ef5d",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1793029417,
+            "globalPct": 50.5
+          },
+          {
+            "apiName": "ACH_ATLANTIS",
+            "name": "Veni Vici Pop",
+            "description": "",
+            "icon": "4695d190e6c8b75b56eca8b532aed7cdb09fffc7",
+            "hidden": true,
+            "unlocked": true,
+            "unlockTime": 1793033904,
+            "globalPct": 52.4
+          },
+          {
+            "apiName": "ACH_CHAINED",
+            "name": "Pop-up Blocker",
+            "description": "",
+            "icon": "97ad72ebe840cdcc680bbe8b8dd78dd043bb7d8d",
+            "hidden": true,
+            "unlocked": true,
+            "unlockTime": 1793025592,
+            "globalPct": 73.1
+          },
+          {
+            "apiName": "ACH_ARMORED",
+            "name": "Full Metal Pop",
+            "description": "",
+            "icon": "181950c524dfb9bef968ff7fc2a2501571a1b93e",
+            "hidden": true,
+            "unlocked": true,
+            "unlockTime": 1793026798,
+            "globalPct": 55.6
+          },
+          {
+            "apiName": "ACH_REINFORCED",
+            "name": "Harder, Better, Faster, Stronger",
+            "description": "",
+            "icon": "e76383272c2d4045149808d39bb8a3a931a77bc5",
+            "hidden": true,
+            "unlocked": true,
+            "unlockTime": 1793029119,
+            "globalPct": 50.5
+          },
+          {
+            "apiName": "ACH_ASSEMBLE",
+            "name": "Bubbles Assemble!",
+            "description": "",
+            "icon": "85cf67e40380caeb8eaf491aa58cd4a5eb65d56b",
+            "hidden": true,
+            "unlocked": true,
+            "unlockTime": 1793031376,
+            "globalPct": 48
+          },
+          {
+            "apiName": "ACH_FINAL",
+            "name": "The Unstoppupple",
+            "description": "The pond, the ocean, the very depths acknowledge your supremacy.",
+            "icon": "b33a1997946aec02c61f2cb439bdc939e773f254",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1793030762,
+            "globalPct": 47.8
+          }
+        ]
+      }
+    },
+    {
       "appId": 750520,
       "name": "Arcade Tycoon",
       "playtimeHours": 17.7,
@@ -153612,8 +153835,8 @@
             "description": "Collect all the Deamon minion related Necromancy items in the Grimoire Compendium!",
             "icon": "db694cbbb6f778c80a07821d02ce4f587d5ee596",
             "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1713636121,
+            "unlocked": false,
+            "unlockTime": 0,
             "globalPct": 15
           },
           {
@@ -205572,88 +205795,9 @@
       }
     },
     {
-      "appId": 221640,
-      "name": "Super Hexagon",
-      "playtimeHours": 9.1,
-      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/221640/ab2678a5d7768394e7482f89f613c0cf678f13d8.jpg",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/221640/header.jpg",
-      "genres": [],
-      "playerModes": [],
-      "hardwareSupport": [],
-      "releaseDate": null,
-      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221640/library_600x900_2x.jpg",
-      "libraryHeaderUrl": null,
-      "achievements": {
-        "total": 6,
-        "unlocked": 6,
-        "items": [
-          {
-            "apiName": "ACHIEVEMENT_POINT",
-            "name": "Point",
-            "description": "Complete the Hexagon stage",
-            "icon": "7b6f8d9d17c6d05d99a037191be6b60678493a0e",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1487327072,
-            "globalPct": 45.3
-          },
-          {
-            "apiName": "ACHIEVEMENT_LINE",
-            "name": "Line",
-            "description": "Complete the Hexagoner stage",
-            "icon": "31441aba2aa29375cd2e1c9e2390f95dc9e268c0",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1487327420,
-            "globalPct": 25.3
-          },
-          {
-            "apiName": "ACHIEVEMENT_TRIANGLE",
-            "name": "Triangle",
-            "description": "Complete the Hexagonest stage",
-            "icon": "d320ccbf78d931c8a5f250b31d2c5f6b7d0338a7",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1489808881,
-            "globalPct": 11.6
-          },
-          {
-            "apiName": "ACHIEVEMENT_SQUARE",
-            "name": "Square",
-            "description": "Complete the Hyper Hexagon stage",
-            "icon": "f7f5e10ae41f516b9b823fff6973822d3c608c19",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1489840108,
-            "globalPct": 10.6
-          },
-          {
-            "apiName": "ACHIEVEMENT_PENTAGON",
-            "name": "Pentagon",
-            "description": "Complete the Hyper Hexagoner stage",
-            "icon": "4a7aa0bfb5b4025b18f0ef5e098c36a7a2e1d4d0",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1489850983,
-            "globalPct": 9.6
-          },
-          {
-            "apiName": "ACHIEVEMENT_HEXAGON",
-            "name": "Hexagon",
-            "description": "Complete the Hyper Hexagonest stage, and witness the end",
-            "icon": "3381965e9b2b07819d53ad5c634ba37158c5f9c1",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1562343675,
-            "globalPct": 6
-          }
-        ]
-      }
-    },
-    {
       "appId": 421040,
       "name": "Plantera",
-      "playtimeHours": 9,
+      "playtimeHours": 9.2,
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/421040/59e3b68f6dcfc375411d777393444ce91de783a6.jpg",
       "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/421040/header.jpg?t=1792166165",
       "genres": [
@@ -205961,6 +206105,85 @@
             "unlocked": true,
             "unlockTime": 1796131006,
             "globalPct": 51.6
+          }
+        ]
+      }
+    },
+    {
+      "appId": 221640,
+      "name": "Super Hexagon",
+      "playtimeHours": 9.1,
+      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/221640/ab2678a5d7768394e7482f89f613c0cf678f13d8.jpg",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/221640/header.jpg",
+      "genres": [],
+      "playerModes": [],
+      "hardwareSupport": [],
+      "releaseDate": null,
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221640/library_600x900_2x.jpg",
+      "libraryHeaderUrl": null,
+      "achievements": {
+        "total": 6,
+        "unlocked": 6,
+        "items": [
+          {
+            "apiName": "ACHIEVEMENT_POINT",
+            "name": "Point",
+            "description": "Complete the Hexagon stage",
+            "icon": "7b6f8d9d17c6d05d99a037191be6b60678493a0e",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1487327072,
+            "globalPct": 45.3
+          },
+          {
+            "apiName": "ACHIEVEMENT_LINE",
+            "name": "Line",
+            "description": "Complete the Hexagoner stage",
+            "icon": "31441aba2aa29375cd2e1c9e2390f95dc9e268c0",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1487327420,
+            "globalPct": 25.3
+          },
+          {
+            "apiName": "ACHIEVEMENT_TRIANGLE",
+            "name": "Triangle",
+            "description": "Complete the Hexagonest stage",
+            "icon": "d320ccbf78d931c8a5f250b31d2c5f6b7d0338a7",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1489808881,
+            "globalPct": 11.6
+          },
+          {
+            "apiName": "ACHIEVEMENT_SQUARE",
+            "name": "Square",
+            "description": "Complete the Hyper Hexagon stage",
+            "icon": "f7f5e10ae41f516b9b823fff6973822d3c608c19",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1489840108,
+            "globalPct": 10.6
+          },
+          {
+            "apiName": "ACHIEVEMENT_PENTAGON",
+            "name": "Pentagon",
+            "description": "Complete the Hyper Hexagoner stage",
+            "icon": "4a7aa0bfb5b4025b18f0ef5e098c36a7a2e1d4d0",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1489850983,
+            "globalPct": 9.6
+          },
+          {
+            "apiName": "ACHIEVEMENT_HEXAGON",
+            "name": "Hexagon",
+            "description": "Complete the Hyper Hexagonest stage, and witness the end",
+            "icon": "3381965e9b2b07819d53ad5c634ba37158c5f9c1",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1562343675,
+            "globalPct": 6
           }
         ]
       }
@@ -238243,7 +238466,7 @@
       "libraryHeaderUrl": null,
       "achievements": {
         "total": 53,
-        "unlocked": 30,
+        "unlocked": 32,
         "items": [
           {
             "apiName": "MEDIBOT_UNLOCKER",
@@ -238531,8 +238754,8 @@
             "description": "Reach Wave 6 in LockZone mission.",
             "icon": "46deded520e8dae6fdfd9d1e199212206441e5a2",
             "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
+            "unlocked": true,
+            "unlockTime": 1796716676,
             "globalPct": 3.3
           },
           {
@@ -267533,229 +267756,6 @@
             "unlocked": true,
             "unlockTime": 1759954494,
             "globalPct": 33.3
-          }
-        ]
-      }
-    },
-    {
-      "appId": 4224500,
-      "name": "Pupple Pop",
-      "playtimeHours": 3.6,
-      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/4224500/f6fcbf79775db5d8856dd99162b7efd6699ea386.jpg",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4224500/ff1a31a0111f2ea37250df414403aa883b7dde6a/header.jpg?t=1786797640",
-      "genres": [
-        "Casual"
-      ],
-      "playerModes": [
-        "Single-player"
-      ],
-      "hardwareSupport": [],
-      "releaseDate": "Apr 7, 2026",
-      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4224500/c97a053ef6d32763afda19193bac44233927b604/library_capsule_2x.jpg",
-      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4224500/f353b24c121b74b01166598bd180156e3d5c7699/library_header_2x.jpg",
-      "achievements": {
-        "total": 20,
-        "unlocked": 20,
-        "items": [
-          {
-            "apiName": "ACH_FIRST_POP",
-            "name": "PUP!",
-            "description": "Pup your first bubble.",
-            "icon": "1b71ba0ef61b3721a2c356d95d4c5a98e5043244",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1793020689,
-            "globalPct": 92.9
-          },
-          {
-            "apiName": "ACH_GUPPY",
-            "name": "Guppy Love",
-            "description": "Tiny fins, mighty unlock.",
-            "icon": "5860e35578160b35f98f433d3593c3e0343392c2",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1793020991,
-            "globalPct": 88.7
-          },
-          {
-            "apiName": "ACH_PUFFER",
-            "name": "Uegh...",
-            "description": "Any carrots left?",
-            "icon": "8906e8729d16d8d6dd1b08461926b7956273df59",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1793022338,
-            "globalPct": 81
-          },
-          {
-            "apiName": "ACH_URCHIN",
-            "name": "Prickly Situation",
-            "description": "Unlock the urchin and feel the sting of achievement.",
-            "icon": "a138891f951395e9f88c8154f6e170d4ccd53037",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1793023285,
-            "globalPct": 76.4
-          },
-          {
-            "apiName": "ACH_SWORD",
-            "name": "Swordfish & Sorcery",
-            "description": "Pierce the depths and claim the swordfish!",
-            "icon": "92e6a16ee14d66fb559344618c57ac5217c9dc37",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1793023262,
-            "globalPct": 76.6
-          },
-          {
-            "apiName": "ACH_KOI",
-            "name": "Dragon's Ascent",
-            "description": "The path of the dragon begins here.",
-            "icon": "df90a984e0000146f7739fd1cb111b6e8c5e8e48",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1793027451,
-            "globalPct": 55
-          },
-          {
-            "apiName": "ACH_JELLY",
-            "name": "Peanut Butter Jelly Time",
-            "description": "Jelly, jiggle, and unlock!",
-            "icon": "e89c846ebdf592777196caf22c143e01ca61e5c5",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1793028567,
-            "globalPct": 52.8
-          },
-          {
-            "apiName": "ACH_EEL",
-            "name": "The Moray, The Merrier",
-            "description": "More morays, more merriment... unlock the eel.",
-            "icon": "b138db85477c87b7ce069752a70fcb9437565a9b",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1793028840,
-            "globalPct": 52.8
-          },
-          {
-            "apiName": "ACH_PRESTIGE",
-            "name": "What is Dead May Never Pop...",
-            "description": "Prestige achieved: a new era starts.",
-            "icon": "8bd483a11c1f612d6a1f40abb4e89e99bd9c1d80",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1793033904,
-            "globalPct": 52.6
-          },
-          {
-            "apiName": "ACH_A",
-            "name": "A!",
-            "description": "",
-            "icon": "19309f612e100917c753f234c2f2d4e3b385e11c",
-            "hidden": true,
-            "unlocked": true,
-            "unlockTime": 1793031756,
-            "globalPct": 66.1
-          },
-          {
-            "apiName": "ACH_BULLET",
-            "name": "Say Hello to My Little Friend!",
-            "description": "The fastest bubble in the pond is yours!",
-            "icon": "eb37dbea1bf641a8b58f27f5a5875d87a1129bdf",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1793021548,
-            "globalPct": 83.9
-          },
-          {
-            "apiName": "ACH_BOMB",
-            "name": "Pop... Pop Never Changes",
-            "description": "When things go boom, you rise victorious.",
-            "icon": "8aafc0fb28c38370418946d9bbbb6fbecc36767e",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1793025592,
-            "globalPct": 63.6
-          },
-          {
-            "apiName": "ACH_BEAM",
-            "name": "Shoop Da Whoop!",
-            "description": "BLLLARRRRGGG!",
-            "icon": "d6347f60cb54782894c13aa7b92a3e9c9c51f278",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1793028908,
-            "globalPct": 51.7
-          },
-          {
-            "apiName": "ACH_BLACKHOLE",
-            "name": "Into the Void",
-            "description": "All that enters… pops? Achievement unlocked!",
-            "icon": "e8399ce2dab7b6e7ada6c79984b9b46e2f20ef5d",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1793029417,
-            "globalPct": 50.5
-          },
-          {
-            "apiName": "ACH_ATLANTIS",
-            "name": "Veni Vici Pop",
-            "description": "",
-            "icon": "4695d190e6c8b75b56eca8b532aed7cdb09fffc7",
-            "hidden": true,
-            "unlocked": true,
-            "unlockTime": 1793033904,
-            "globalPct": 52.4
-          },
-          {
-            "apiName": "ACH_CHAINED",
-            "name": "Pop-up Blocker",
-            "description": "",
-            "icon": "97ad72ebe840cdcc680bbe8b8dd78dd043bb7d8d",
-            "hidden": true,
-            "unlocked": true,
-            "unlockTime": 1793025592,
-            "globalPct": 73.1
-          },
-          {
-            "apiName": "ACH_ARMORED",
-            "name": "Full Metal Pop",
-            "description": "",
-            "icon": "181950c524dfb9bef968ff7fc2a2501571a1b93e",
-            "hidden": true,
-            "unlocked": true,
-            "unlockTime": 1793026798,
-            "globalPct": 55.6
-          },
-          {
-            "apiName": "ACH_REINFORCED",
-            "name": "Harder, Better, Faster, Stronger",
-            "description": "",
-            "icon": "e76383272c2d4045149808d39bb8a3a931a77bc5",
-            "hidden": true,
-            "unlocked": true,
-            "unlockTime": 1793029119,
-            "globalPct": 50.5
-          },
-          {
-            "apiName": "ACH_ASSEMBLE",
-            "name": "Bubbles Assemble!",
-            "description": "",
-            "icon": "85cf67e40380caeb8eaf491aa58cd4a5eb65d56b",
-            "hidden": true,
-            "unlocked": true,
-            "unlockTime": 1793031376,
-            "globalPct": 48
-          },
-          {
-            "apiName": "ACH_FINAL",
-            "name": "The Unstoppupple",
-            "description": "The pond, the ocean, the very depths acknowledge your supremacy.",
-            "icon": "b33a1997946aec02c61f2cb439bdc939e773f254",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1793030762,
-            "globalPct": 47.8
           }
         ]
       }
@@ -387917,7 +387917,7 @@
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2348540/9ccf127c98c05716600d5e961a98ebe1df0db504/library_600x900_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2348540/5fa5d39874e66a09791ca3bf3becf36c5c4cba10/library_header_2x.jpg",
       "achievements": {
-        "total": 73,
+        "total": 76,
         "unlocked": 0
       }
     },
@@ -390955,7 +390955,7 @@
       "dateAdded": 1705368455,
       "priority": 0,
       "name": "Abiotic Factor",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427410/0bccdb269cdbb25c701cd00c3179cc29647e1fb8/header_alt_assets_7.jpg?t=1794854076",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427410/0bccdb269cdbb25c701cd00c3179cc29647e1fb8/header_alt_assets_7.jpg?t=1796668335",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427410/f61d6b5cb1fa77ee0ee552b3c56a75ba0ce220ae/library_capsule_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427410/afe0e6c04aaa67d511a7fffe630aa8a54788c3b3/library_header_2x.jpg"
     },
@@ -391013,7 +391013,7 @@
       "dateAdded": 1543505841,
       "priority": 184,
       "name": "Parkitect",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/453090/c87df8de5758e3c88aa882736f9d6adfec4e12df/header_alt_assets_8.jpg?t=1795777224",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/453090/header.jpg?t=1795777224",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/453090/library_600x900_2x.jpg"
     },
     {
@@ -391097,7 +391097,7 @@
       "dateAdded": 1635423098,
       "priority": 0,
       "name": "App 498310",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/498310/0f89b3d06f0561d6d9dd69490e3a7e3d8ec8144c/header.jpg?t=1796526212",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/498310/0f89b3d06f0561d6d9dd69490e3a7e3d8ec8144c/header.jpg?t=1796536963",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/498310/9dc11dd75f05b8769d4eb8ff35fe9fab1ea5a514/library_capsule_2x.jpg"
     },
     {
@@ -391279,7 +391279,7 @@
       "dateAdded": 1560418467,
       "priority": 224,
       "name": "Dying Light 2 Stay Human: Reloaded Edition",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/534380/header.jpg?t=1795608834",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/534380/header.jpg?t=1796660655",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/534380/5b75126ece6e937bda12bf5f802647c30d7a2801/library_600x900_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/534380/361f974102857da0d3ad6e6d5a85b7b52be59b6e/library_header_2x.jpg"
     },
@@ -391683,6 +391683,14 @@
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/636320/821ccc410bba5a861363cbe1d11fa5efbb081295/library_header_2x.jpg"
     },
     {
+      "appId": 638470,
+      "dateAdded": 1796162851,
+      "priority": 0,
+      "name": "Eggggg",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/638470/header.jpg?t=1778246781",
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/638470/library_600x900_2x.jpg"
+    },
+    {
       "appId": 638510,
       "dateAdded": 1691173825,
       "priority": 0,
@@ -391916,7 +391924,7 @@
       "dateAdded": 1549145377,
       "priority": 350,
       "name": "Foundation",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/690830/a4dcfb5b8a252b9763dd2e5d06dd0e59e0a995c6/header.jpg?t=1796152824",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/690830/a4dcfb5b8a252b9763dd2e5d06dd0e59e0a995c6/header.jpg?t=1796681991",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/690830/ce78d0949d018967dd80da34826f153cd7a084d7/library_capsule_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/690830/8ffd32f3730aeaa49b6176717421ed4d226f628f/library_header_2x.jpg"
     },
@@ -392165,7 +392173,7 @@
       "dateAdded": 1640607398,
       "priority": 0,
       "name": "Slice of Sea",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/750290/header.jpg?t=1748509146",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/750290/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/750290/library_600x900_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/750290/library_header.jpg"
     },
@@ -392174,7 +392182,7 @@
       "dateAdded": 1784476827,
       "priority": 0,
       "name": "Scientific project: Optic",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/752290/15a499844e1f0eb4671c936382529e34f2b5da89/header.jpg?t=1786957747",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/752290/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/752290/cd373376f2fd6f4acfe2ecb02fdf265bfbd39151/library_capsule_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/752290/15a499844e1f0eb4671c936382529e34f2b5da89/library_header_2x.jpg"
     },
@@ -392183,7 +392191,7 @@
       "dateAdded": 1607460004,
       "priority": 0,
       "name": "Sniper Elite VR",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/752480/header.jpg?t=1795622049",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/752480/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/752480/library_600x900_2x.jpg"
     },
     {
@@ -392191,7 +392199,7 @@
       "dateAdded": 1592340823,
       "priority": 0,
       "name": "Outer Wilds",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/753640/079ae4a7ff4b5875adc5c63c4c0b84e5a3e6966b/header.jpg?t=1785424341",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/753640/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/753640/library_600x900_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/753640/cf6845ca2d307ea8da4af903f3596f521346839e/library_header_2x.jpg"
     },
@@ -392200,7 +392208,7 @@
       "dateAdded": 1684137115,
       "priority": 0,
       "name": "Firmament",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/754890/header.jpg?t=1773702134",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/754890/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/754890/library_600x900_2x.jpg"
     },
     {
@@ -392217,7 +392225,7 @@
       "dateAdded": 1555280884,
       "priority": 404,
       "name": "Football Story",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/757550/53cf861d8c0e6abcb60fc0b0ce6b2985bd0b2944/header.jpg?t=1796396792",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/757550/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/757550/95956d9ee8420a363a26f5e9f4bf124ca2899523/library_capsule_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/757550/53cf861d8c0e6abcb60fc0b0ce6b2985bd0b2944/library_header_2x.jpg"
     },
@@ -392261,7 +392269,7 @@
       "dateAdded": 1623871846,
       "priority": 0,
       "name": "Wildermyth",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/763890/header.jpg?t=1740520937",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/763890/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/763890/library_600x900_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/763890/ceb9b0dfbddce5744b25142c7227bedb65d6db19/library_header_2x.jpg"
     },
@@ -392500,7 +392508,7 @@
       "dateAdded": 1569686898,
       "priority": 0,
       "name": "Untitled Goose Game",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/837470/header.jpg?t=1699052664",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/837470/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/837470/library_600x900_2x.jpg"
     },
     {
@@ -392532,7 +392540,7 @@
       "dateAdded": 1548886736,
       "priority": 447,
       "name": "Subnautica: Below Zero",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/848450/header.jpg?t=1777456254",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/848450/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/848450/library_600x900_2x.jpg"
     },
     {
@@ -392672,7 +392680,7 @@
       "dateAdded": 1541007839,
       "priority": 463,
       "name": "Project Hospital",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/868360/header.jpg?t=1782218252",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/868360/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/868360/library_600x900_2x.jpg"
     },
     {
@@ -392706,7 +392714,7 @@
       "dateAdded": 1537978161,
       "priority": 468,
       "name": "Pummel Party",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/880940/header.jpg?t=1725311353",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/880940/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/880940/library_600x900_2x.jpg"
     },
     {
@@ -392740,7 +392748,7 @@
       "dateAdded": 1721932047,
       "priority": 0,
       "name": "Adapt",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/888780/d8458e94b6d5ad3ab42c416f19ff04e49d505015/header.jpg?t=1789999146",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/888780/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/888780/library_600x900_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/888780/d8458e94b6d5ad3ab42c416f19ff04e49d505015/library_header_2x.jpg"
     },
@@ -393273,8 +393281,8 @@
       "priority": 0,
       "name": "Going Medieval",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1029780/header.jpg",
-      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1029780/5734ed387598780444bf0a955532aeed33b355b6/library_capsule_2x.jpg",
-      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1029780/e2cae122ca4663db2108808148d2793eef2f3e0f/library_header_2x.jpg"
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1029780/972171d862b5b59ce1d067239be723c8e4e6bb79/library_capsule_2x.jpg",
+      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1029780/96c479b65feabf010fb5632597c88f4eb43dca73/library_header_2x.jpg"
     },
     {
       "appId": 1030060,
@@ -394148,6 +394156,15 @@
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1162750/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1162750/7290f4777c24c07554cf0c52d198aedd39300276/library_600x900_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1162750/1777ff33c3176f578a5ac1967624f3e75587d7c8/library_header_2x.jpg"
+    },
+    {
+      "appId": 1162860,
+      "dateAdded": 1795616163,
+      "priority": 0,
+      "name": "Keepsake County",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1162860/header.jpg",
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1162860/library_600x900_2x.jpg",
+      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1162860/5074576ede9740b502dc67f615e91712173ba95b/library_header_2x.jpg"
     },
     {
       "appId": 1163350,
@@ -395427,8 +395444,8 @@
       "priority": 0,
       "name": "Bravers",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1349460/header.jpg",
-      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1349460/library_600x900_2x.jpg",
-      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1349460/c00ca8598b00e036a1a37ee042297a7b0f967964/library_header_2x.jpg"
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1349460/1106cc6382586b691c01db373aeadd81ce3e483d/library_capsule_2x.jpg",
+      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1349460/3b1628931681d017a55af9a2e781e283ac35e1c6/library_header_2x.jpg"
     },
     {
       "appId": 1351280,
@@ -397195,7 +397212,7 @@
       "dateAdded": 1647558594,
       "priority": 0,
       "name": "Palworld",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/3b8e3d031e8e660378eaf91fa5c0f6722c5ea8a8/header.jpg?t=1796374668",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1623730/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/f85c38b444047c686d44eea5f649c9ae761fd06a/library_capsule_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/6912f19c43a95ff5fe514eedd35e68bf12335459/library_header_2x.jpg"
     },
@@ -397231,7 +397248,7 @@
       "dateAdded": 1645481151,
       "priority": 0,
       "name": "A Little to the Left",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1629520/2eead6e35fd825e0c5107bdbdd546742a0db1e9a/header.jpg?t=1794218420",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1629520/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1629520/library_600x900_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1629520/2eead6e35fd825e0c5107bdbdd546742a0db1e9a/library_header_2x.jpg"
     },
@@ -397818,7 +397835,7 @@
       "name": "Craftomation 101: Programming & Craft",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1724140/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1724140/70ec1b1ad6e636eb10be74311b35fed111c0c186/library_capsule_2x.jpg",
-      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1724140/96f5797b7c11c4a8a769f186620032547e03145c/library_header_2x.jpg"
+      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1724140/3d1530e1203c694edb80321b268e3dc82c456f1d/library_header_2x.jpg"
     },
     {
       "appId": 1728620,
@@ -397870,6 +397887,14 @@
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1731290/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1731290/34a3b1fbfe5dffdcac4eee27748d8bd7cf715dba/library_capsule_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1731290/c0b2356cff39a427cd398a832e6f34f7db0d4ae1/library_header_2x.jpg"
+    },
+    {
+      "appId": 1731460,
+      "dateAdded": 1795635920,
+      "priority": 0,
+      "name": "LEGO® Brawls",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1731460/header.jpg",
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1731460/library_600x900_2x.jpg"
     },
     {
       "appId": 1733890,
@@ -398955,6 +398980,15 @@
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1968630/library_600x900_2x.jpg"
     },
     {
+      "appId": 1969370,
+      "dateAdded": 1795635905,
+      "priority": 0,
+      "name": "LEGO® Party!",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1969370/header.jpg",
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1969370/c63c47363a0624867ba5ffcea865b449911b5cad/library_600x900_2x.jpg",
+      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1969370/bdd135d96ca368b1e1cb4f221052adcd0cfbff61/library_header_2x.jpg"
+    },
+    {
       "appId": 1970580,
       "dateAdded": 1660243487,
       "priority": 0,
@@ -399122,7 +399156,7 @@
       "dateAdded": 1783969965,
       "priority": 0,
       "name": "Into The Unwell",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2024600/d08b7b6166af9867fb65aae0b06794fc6e2e78b6/header.jpg?t=1791189403",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/2024600/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2024600/2d5444c75bea2839f864a0305901bf7422d3dc61/library_600x900_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2024600/875c2b77a2c1bd5ad1aad439a880ebe17040dc8a/library_header_2x.jpg"
     },
@@ -399219,7 +399253,7 @@
       "dateAdded": 1768929033,
       "priority": 0,
       "name": "The Farmer Was Replaced",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2060160/ac43238b310211b52d11438edab9ba4cd6affced/header_alt_assets_2.jpg?t=1793711051",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/2060160/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2060160/38c93c24063cd8e547b3f0449730da2c73601ffe/library_capsule_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2060160/a93cdbf3f795ca7736dca7fde208c5cd5fcf2a9e/library_header_2x.jpg"
     },
@@ -399228,7 +399262,7 @@
       "dateAdded": 1759865613,
       "priority": 0,
       "name": "BALL x PIT",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2062430/a157aa8de4bd9070194ddffb27c31636355dca05/header.jpg?t=1794503272",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/2062430/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2062430/b6cabe1940c55119820eee4ed2d0b604bd5b3af4/library_600x900_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2062430/a157aa8de4bd9070194ddffb27c31636355dca05/library_header_2x.jpg"
     },
@@ -399290,7 +399324,7 @@
       "dateAdded": 1680211957,
       "priority": 0,
       "name": "Sunkenland",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2080690/header.jpg?t=1748457033",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/2080690/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2080690/library_600x900_2x.jpg"
     },
     {
@@ -400224,7 +400258,7 @@
       "dateAdded": 1730746141,
       "priority": 0,
       "name": "We Were Here Tomorrow",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/2315050/header.jpg",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2315050/1e74865089e86e73fe7abefec0f5b59c1ce48305/header_alt_assets_3.jpg?t=1792695687",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2315050/5170fa89f16330acbda072a73c210ca9c2c7acfd/library_capsule_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2315050/e830873ea7863ca3fff4c7d660492ae0ee8cb7b7/library_header_2x.jpg"
     },
@@ -400927,7 +400961,7 @@
       "priority": 0,
       "name": "Diecast",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/2443590/header.jpg",
-      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2443590/1483a284c8ff38741c875febe84ef38bcc3ad997/library_capsule_2x.jpg",
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2443590/572c5ab73f479bdd72789f4fab2e744b08295e29/library_capsule_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2443590/88edf6e41eb337aff21dd748346e77251cf36039/library_header_2x.jpg"
     },
     {
@@ -401090,6 +401124,15 @@
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/2472940/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2472940/08bb9f236301c941ea12572694c93f25d739f3fa/library_600x900_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2472940/58e2ac05fbcf561556d3a2fbcb2b4891ca09ba03/library_header_2x.jpg"
+    },
+    {
+      "appId": 2473350,
+      "dateAdded": 1796350499,
+      "priority": 0,
+      "name": "HUNTDOWN: OVERTIME",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/2473350/header.jpg",
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2473350/611664928ded2016b44c2b81993ffdcd15c1edb2/library_capsule_2x.jpg",
+      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2473350/cd8841d07365f359b992de1129f91139608b6b4a/library_header_2x.jpg"
     },
     {
       "appId": 2473480,
@@ -401393,6 +401436,15 @@
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/2551570/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2551570/478b14cfcf3ac0d81e00b060556aa17a9870f0f7/library_capsule_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2551570/f3090e5ac9498d620202a4686fd286edfa97b727/library_header_2x.jpg"
+    },
+    {
+      "appId": 2553420,
+      "dateAdded": 1796350113,
+      "priority": 0,
+      "name": "Outta Hand",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/2553420/header.jpg",
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2553420/library_600x900_2x.jpg",
+      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2553420/library_header.jpg"
     },
     {
       "appId": 2560240,
@@ -402797,7 +402849,7 @@
       "dateAdded": 1712782560,
       "priority": 0,
       "name": "Slay the Spire 2",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/b0958d387dc366211e0f353443710cfcf9fdb020/header.jpg?t=1787169309",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/2868840/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/4bf4dad2c9c82b1989eee4a664ca7ce7bf3cc4a7/library_600x900_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/45a4d134f6c9c0c882c620e228396ad43b4f71be/library_header_2x.jpg"
     },
@@ -402894,7 +402946,7 @@
       "dateAdded": 1729291175,
       "priority": 0,
       "name": "Arizona Sunshine® Remake",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2897700/header.jpg?t=1795083619",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/2897700/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2897700/library_600x900_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2897700/library_header_2x.jpg"
     },
@@ -402933,6 +402985,15 @@
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/2904000/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2904000/8512057b4cbd245737d74bf0bbcc478ff10c6cef/library_capsule_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2904000/c0d486d416483141406331bd9831794693860115/library_header_2x.jpg"
+    },
+    {
+      "appId": 2914820,
+      "dateAdded": 1795972304,
+      "priority": 0,
+      "name": "M.I.N.S.K.",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/2914820/header.jpg",
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2914820/a441282967e46a6e4f0c0826691729402f5b6c9d/library_600x900_2x.jpg",
+      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2914820/665c15bbed5b0b3387f7f9feaec9ef19fd863dfa/library_header_2x.jpg"
     },
     {
       "appId": 2917940,
@@ -405031,8 +405092,8 @@
       "priority": 0,
       "name": "I Have No Change",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/3426150/header.jpg",
-      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3426150/eac813b4864296d38927889d830e2d42674d3f2b/library_600x900_2x.jpg",
-      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3426150/9118ab0912d47ece0b598684b41ce5418dfc1cd5/library_header_2x.jpg"
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3426150/7a064459d3dd47b5e0d69de687c55a58774dd938/library_capsule_2x.jpg",
+      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3426150/90b4672ab1da936ba6c39d21b54e40fd68fb7513/library_header_2x.jpg"
     },
     {
       "appId": 3430280,
@@ -407022,6 +407083,15 @@
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3915840/6a0ccfac2bc0386f6bc29bcffd9ce5c9585f2002/library_header_2x.jpg"
     },
     {
+      "appId": 3922000,
+      "dateAdded": 1795972510,
+      "priority": 0,
+      "name": "App 3922000",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/3922000/header.jpg",
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3922000/78b63c5fe1fc2bab1833730183fee7aec20f34fa/library_capsule_2x.jpg",
+      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3922000/7833b7842e44aeaa8d2deaaad071f1886d1c0b1e/library_header_2x.jpg"
+    },
+    {
       "appId": 3923750,
       "dateAdded": 1783551200,
       "priority": 0,
@@ -407045,8 +407115,8 @@
       "priority": 0,
       "name": "Escape from Tarkov",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/3932890/header.jpg",
-      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3932890/df4e504f2a0aa246750265c44bc2578895ff043e/library_capsule_2x.jpg",
-      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3932890/7d3065240f7a19ab80686d9ec8b2fb8a125fe46e/library_header_2x.jpg"
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3932890/d3ff274de21621dfe881c18dcaae94ff2c5be2d7/library_capsule_2x.jpg",
+      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3932890/78747e8d9cae09b3d9c8d6f98b8cb9a1dbedc877/library_header_2x.jpg"
     },
     {
       "appId": 3933120,
@@ -407328,6 +407398,15 @@
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3989650/13194f48eed5454924e73fb319416d2368c110df/library_header_2x.jpg"
     },
     {
+      "appId": 3989790,
+      "dateAdded": 1795878361,
+      "priority": 0,
+      "name": "Cranked",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/3989790/header.jpg",
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3989790/bcc2179829137939200173b9027943fa54891997/library_capsule_2x.jpg",
+      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3989790/620d3255203d836ee7e77fe1811bd49a8e6bbc0e/library_header_2x.jpg"
+    },
+    {
       "appId": 3989960,
       "dateAdded": 1772553829,
       "priority": 0,
@@ -407533,6 +407612,15 @@
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/4051290/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4051290/11aa143d0f3ff199da67c1ae7e316d54840dc815/library_capsule_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4051290/846768f57bc93d110d0f1a35a800d704514ae8f0/library_header_2x.jpg"
+    },
+    {
+      "appId": 4059160,
+      "dateAdded": 1795878465,
+      "priority": 0,
+      "name": "App 4059160",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/4059160/header.jpg",
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4059160/4cb9740f3e2b93445eef197aa252e2bad9f377d0/library_capsule_2x.jpg",
+      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4059160/9306bb5feda8b7c5bde96ea176f82706e21fb5eb/library_header_2x.jpg"
     },
     {
       "appId": 4060780,
@@ -408017,6 +408105,15 @@
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/4165910/header.jpg"
     },
     {
+      "appId": 4167640,
+      "dateAdded": 1795645969,
+      "priority": 0,
+      "name": "Horde of Distraction",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/4167640/header.jpg",
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4167640/cad4fceba6209c59b64c241638884f348b552f43/library_capsule_2x.jpg",
+      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4167640/03f1a98ad6225cde45e250b4aae71f1807aec609/library_header_2x.jpg"
+    },
+    {
       "appId": 4168290,
       "dateAdded": 1768062403,
       "priority": 0,
@@ -408096,6 +408193,15 @@
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/4187140/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4187140/a20ed2b90d2fe060506e96f36a4f16cbba657643/library_capsule_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4187140/c4a129e4e5c32ab8933eec6045b92d550754da40/library_header_2x.jpg"
+    },
+    {
+      "appId": 4193300,
+      "dateAdded": 1795955083,
+      "priority": 0,
+      "name": "Fleshborn",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/4193300/header.jpg",
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4193300/bd4f26b031b28dd1179f4b732ce3e54d4d8f23f2/library_capsule_2x.jpg",
+      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4193300/38ac507537cd5e787a48bd54e81005b8b795c273/library_header_2x.jpg"
     },
     {
       "appId": 4193590,
@@ -408413,6 +408519,15 @@
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4276980/f15d588f381ece7fc28c740cec216a8c52f07e6c/library_header_2x.jpg"
     },
     {
+      "appId": 4278970,
+      "dateAdded": 1795972335,
+      "priority": 0,
+      "name": "App 4278970",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/4278970/header.jpg",
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4278970/69bc0717cf723530e3c6e563bdbbe7e01ae9d317/library_capsule_2x.jpg",
+      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4278970/e0d0beab7b4f0b9df63c47bb460f4e5a6bda7774/library_header_2x.jpg"
+    },
+    {
       "appId": 4279210,
       "dateAdded": 1772154517,
       "priority": 0,
@@ -408699,6 +408814,15 @@
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/4369620/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4369620/89dac333e3b6ae06cf7726dd97600ff46c0342fe/library_capsule_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4369620/32581bfdcf797ba870a38eb52ad5a1d82683d520/library_header_2x.jpg"
+    },
+    {
+      "appId": 4370210,
+      "dateAdded": 1795734898,
+      "priority": 0,
+      "name": "App 4370210",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/4370210/header.jpg",
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4370210/b24af8e4f62f3c8c20b7102952eafff4df1e645c/library_capsule_2x.jpg",
+      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4370210/e50aa4e8bbe598a9f5b8d9c8890dbf4ddbb5e078/library_header_2x.jpg"
     },
     {
       "appId": 4374530,
@@ -409579,6 +409703,15 @@
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4687500/62e2cb50da1c1305a3fac2bc1a1115748a8aca19/library_header_2x.jpg"
     },
     {
+      "appId": 4691990,
+      "dateAdded": 1795680009,
+      "priority": 0,
+      "name": "App 4691990",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/4691990/header.jpg",
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4691990/9fe97a9d95646c93ba3c02ee551c82d61cb2acf0/library_capsule_2x.jpg",
+      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4691990/a10d5b4bf38851f840b82b4ecf6ce87a15d42b28/library_header_2x.jpg"
+    },
+    {
       "appId": 4704690,
       "dateAdded": 1779627584,
       "priority": 0,
@@ -409660,6 +409793,14 @@
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4739500/277e381de9e54a69696e3aa6c2d80035302777fc/library_header_2x.jpg"
     },
     {
+      "appId": 4742120,
+      "dateAdded": 1795878366,
+      "priority": 0,
+      "name": "App 4742120",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/4742120/header.jpg",
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4742120/ee7ae6a5599edad448e8a6d93dd684dd49849292/library_capsule_2x.jpg"
+    },
+    {
       "appId": 4747490,
       "dateAdded": 1791568658,
       "priority": 0,
@@ -409719,8 +409860,8 @@
       "priority": 0,
       "name": "App 4824030",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/4824030/header.jpg",
-      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4824030/580eb1cb004d7c5229e54afd5fbffe319a1ae578/library_capsule_2x.jpg",
-      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4824030/2f382dd139b22fa5045303f928c033fc4cb72a62/library_header_2x.jpg"
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4824030/f9fd26d81e9e21bedebefc88681614fca38bd3a9/library_capsule_2x.jpg",
+      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4824030/a5c62cbb14588070c28c2695b2efbe6bb4407671/library_header_2x.jpg"
     },
     {
       "appId": 4824610,
@@ -409813,6 +409954,15 @@
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4909780/7425947eca9ffaa47993c4de15478c94cbef7130/library_header_2x.jpg"
     },
     {
+      "appId": 4910490,
+      "dateAdded": 1795971938,
+      "priority": 0,
+      "name": "App 4910490",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/4910490/header.jpg",
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4910490/8d0e0b0666de3743fd6420bf2f7e2499187b7896/library_capsule_2x.jpg",
+      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4910490/80f363a5fa07e8edf3be2939773bea91f7520399/library_header_2x.jpg"
+    },
+    {
       "appId": 4918810,
       "dateAdded": 1792628696,
       "priority": 0,
@@ -409822,6 +409972,15 @@
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4918810/bc2e8e1d1899cbe7f199ab7b300945d9ca78f8e5/library_header_2x.jpg"
     },
     {
+      "appId": 4921760,
+      "dateAdded": 1795679767,
+      "priority": 0,
+      "name": "App 4921760",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/4921760/header.jpg",
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4921760/b2e1ea51b208661858d58e45fee3444935a88721/library_capsule_2x.jpg",
+      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4921760/54b7d427668c3d073853251d990ec3d6c195171d/library_header_2x.jpg"
+    },
+    {
       "appId": 4930070,
       "dateAdded": 1784631381,
       "priority": 0,
@@ -409829,6 +409988,15 @@
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/4930070/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4930070/0c66b4407ba114ed2d90e1c495b2bec866b2a942/library_capsule_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4930070/c097e5ed27df4cf2a81c6a0ff8d2942f1e9ad1b2/library_header_2x.jpg"
+    },
+    {
+      "appId": 4933500,
+      "dateAdded": 1795878308,
+      "priority": 0,
+      "name": "App 4933500",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/4933500/header.jpg",
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4933500/d898e5c3ca22b991d83adbac27a2e382ca3fea09/library_capsule_2x.jpg",
+      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4933500/31fbf2a60a4bacd4061e64c06ff3cd6b108a4ba8/library_header_2x.jpg"
     },
     {
       "appId": 4936660,
@@ -409939,6 +410107,15 @@
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5051080/bada1115e0e3b6f50258b033ac2f6588899a3ded/library_header_2x.jpg"
     },
     {
+      "appId": 5061200,
+      "dateAdded": 1795680395,
+      "priority": 0,
+      "name": "App 5061200",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/5061200/header.jpg",
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5061200/961430113242b6572bfcd4a420b7190d08f3b927/library_capsule_2x.jpg",
+      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5061200/b6bf35011461b5519f090fd5df65ddfb1b0591cc/library_header_2x.jpg"
+    },
+    {
       "appId": 5064170,
       "dateAdded": 1794013062,
       "priority": 0,
@@ -410011,6 +410188,15 @@
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5159870/26df90dc41b0945ed57f778671c9506ca09c1611/library_header_2x.jpg"
     },
     {
+      "appId": 5165390,
+      "dateAdded": 1795791152,
+      "priority": 0,
+      "name": "App 5165390",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/5165390/header.jpg",
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5165390/1f6a5fc5b1b14d227db4301de8bb64dfab77b4f4/library_capsule_2x.jpg",
+      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5165390/ac1f9debaf1a4f744e0aaaf7b64d5f48e1c94395/library_header_2x.jpg"
+    },
+    {
       "appId": 5181520,
       "dateAdded": 1793802168,
       "priority": 0,
@@ -410081,6 +410267,15 @@
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/5276140/header.jpg"
     },
     {
+      "appId": 5308490,
+      "dateAdded": 1796523581,
+      "priority": 0,
+      "name": "App 5308490",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/5308490/header.jpg",
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5308490/d59fc86800656639cc697f23beafd4e5c0fc0751/library_capsule_2x.jpg",
+      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5308490/e01475040a12124265204a2eafdb0bc54099beb5/library_header_2x.jpg"
+    },
+    {
       "appId": 5335510,
       "dateAdded": 1794166601,
       "priority": 0,
@@ -410088,6 +410283,15 @@
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/5335510/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335510/b11598a928ea1ac19bfa83eec2ab071a93ec7313/library_capsule_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335510/41e1e802dfc069cc245b91043e451a2f9ffa80e3/library_header_2x.jpg"
+    },
+    {
+      "appId": 5348660,
+      "dateAdded": 1795725119,
+      "priority": 0,
+      "name": "App 5348660",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/5348660/header.jpg",
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5348660/aec0193ea055bb38b7fe894a43c1128befff3a72/library_capsule_2x.jpg",
+      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5348660/2249fe49173b782703692c025998085abd298d38/library_header_2x.jpg"
     },
     {
       "appId": 5355280,
@@ -410106,6 +410310,15 @@
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/5362020/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5362020/0c96d4e16f7d679933e9121ee5f83d088c0cec88/library_capsule_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5362020/fdafac6a97129e0bc04895c981b135022f167f90/library_header_2x.jpg"
+    },
+    {
+      "appId": 5406740,
+      "dateAdded": 1796350176,
+      "priority": 0,
+      "name": "App 5406740",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/5406740/header.jpg",
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5406740/8a13e6d05fe1c4b484875b52420a864f6e405f81/library_capsule_2x.jpg",
+      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5406740/41135c46b287c55d57db5de2ba3fd754faeb05bf/library_header_2x.jpg"
     },
     {
       "appId": 5501560,
@@ -410133,219 +410346,6 @@
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/5534570/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5534570/b734632f5449c5e14ccd7cbec4850e16ac628d04/library_capsule_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5534570/f37eaed5e2e4c64d723d6448a7f9f5b1a0afeac0/library_header_2x.jpg"
-    },
-    {
-      "appId": 1162860,
-      "dateAdded": 1795616163,
-      "priority": 0,
-      "name": "Keepsake County",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1162860/header.jpg",
-      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1162860/library_600x900_2x.jpg",
-      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1162860/5074576ede9740b502dc67f615e91712173ba95b/library_header_2x.jpg"
-    },
-    {
-      "appId": 1969370,
-      "dateAdded": 1795635905,
-      "priority": 0,
-      "name": "LEGO® Party!",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1969370/header.jpg",
-      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1969370/c63c47363a0624867ba5ffcea865b449911b5cad/library_600x900_2x.jpg",
-      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1969370/bdd135d96ca368b1e1cb4f221052adcd0cfbff61/library_header_2x.jpg"
-    },
-    {
-      "appId": 1731460,
-      "dateAdded": 1795635920,
-      "priority": 0,
-      "name": "LEGO® Brawls",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1731460/header.jpg",
-      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1731460/library_600x900_2x.jpg"
-    },
-    {
-      "appId": 4167640,
-      "dateAdded": 1795645969,
-      "priority": 0,
-      "name": "Horde of Distraction",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/4167640/header.jpg",
-      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4167640/cad4fceba6209c59b64c241638884f348b552f43/library_capsule_2x.jpg",
-      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4167640/03f1a98ad6225cde45e250b4aae71f1807aec609/library_header_2x.jpg"
-    },
-    {
-      "appId": 4921760,
-      "dateAdded": 1795679767,
-      "priority": 0,
-      "name": "App 4921760",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/4921760/header.jpg",
-      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4921760/b2e1ea51b208661858d58e45fee3444935a88721/library_capsule_2x.jpg",
-      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4921760/54b7d427668c3d073853251d990ec3d6c195171d/library_header_2x.jpg"
-    },
-    {
-      "appId": 4691990,
-      "dateAdded": 1795680009,
-      "priority": 0,
-      "name": "App 4691990",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/4691990/header.jpg",
-      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4691990/9fe97a9d95646c93ba3c02ee551c82d61cb2acf0/library_capsule_2x.jpg",
-      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4691990/a10d5b4bf38851f840b82b4ecf6ce87a15d42b28/library_header_2x.jpg"
-    },
-    {
-      "appId": 5061200,
-      "dateAdded": 1795680395,
-      "priority": 0,
-      "name": "App 5061200",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/5061200/header.jpg",
-      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5061200/961430113242b6572bfcd4a420b7190d08f3b927/library_capsule_2x.jpg",
-      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5061200/b6bf35011461b5519f090fd5df65ddfb1b0591cc/library_header_2x.jpg"
-    },
-    {
-      "appId": 5348660,
-      "dateAdded": 1795725119,
-      "priority": 0,
-      "name": "App 5348660",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/5348660/header.jpg",
-      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5348660/aec0193ea055bb38b7fe894a43c1128befff3a72/library_capsule_2x.jpg",
-      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5348660/2249fe49173b782703692c025998085abd298d38/library_header_2x.jpg"
-    },
-    {
-      "appId": 4370210,
-      "dateAdded": 1795734898,
-      "priority": 0,
-      "name": "App 4370210",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/4370210/header.jpg",
-      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4370210/b24af8e4f62f3c8c20b7102952eafff4df1e645c/library_capsule_2x.jpg",
-      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4370210/e50aa4e8bbe598a9f5b8d9c8890dbf4ddbb5e078/library_header_2x.jpg"
-    },
-    {
-      "appId": 5165390,
-      "dateAdded": 1795791152,
-      "priority": 0,
-      "name": "App 5165390",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/5165390/header.jpg",
-      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5165390/1f6a5fc5b1b14d227db4301de8bb64dfab77b4f4/library_capsule_2x.jpg",
-      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5165390/ac1f9debaf1a4f744e0aaaf7b64d5f48e1c94395/library_header_2x.jpg"
-    },
-    {
-      "appId": 4933500,
-      "dateAdded": 1795878308,
-      "priority": 0,
-      "name": "App 4933500",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/4933500/header.jpg",
-      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4933500/d898e5c3ca22b991d83adbac27a2e382ca3fea09/library_capsule_2x.jpg",
-      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4933500/31fbf2a60a4bacd4061e64c06ff3cd6b108a4ba8/library_header_2x.jpg"
-    },
-    {
-      "appId": 3989790,
-      "dateAdded": 1795878361,
-      "priority": 0,
-      "name": "Cranked",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/3989790/header.jpg",
-      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3989790/bcc2179829137939200173b9027943fa54891997/library_capsule_2x.jpg",
-      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3989790/620d3255203d836ee7e77fe1811bd49a8e6bbc0e/library_header_2x.jpg"
-    },
-    {
-      "appId": 4742120,
-      "dateAdded": 1795878366,
-      "priority": 0,
-      "name": "App 4742120",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/4742120/header.jpg",
-      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4742120/ee7ae6a5599edad448e8a6d93dd684dd49849292/library_capsule_2x.jpg"
-    },
-    {
-      "appId": 4059160,
-      "dateAdded": 1795878465,
-      "priority": 0,
-      "name": "App 4059160",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/4059160/header.jpg",
-      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4059160/4cb9740f3e2b93445eef197aa252e2bad9f377d0/library_capsule_2x.jpg",
-      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4059160/9306bb5feda8b7c5bde96ea176f82706e21fb5eb/library_header_2x.jpg"
-    },
-    {
-      "appId": 4193300,
-      "dateAdded": 1795955083,
-      "priority": 0,
-      "name": "Fleshborn",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/4193300/header.jpg",
-      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4193300/bd4f26b031b28dd1179f4b732ce3e54d4d8f23f2/library_capsule_2x.jpg",
-      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4193300/38ac507537cd5e787a48bd54e81005b8b795c273/library_header_2x.jpg"
-    },
-    {
-      "appId": 4910490,
-      "dateAdded": 1795971938,
-      "priority": 0,
-      "name": "App 4910490",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/4910490/header.jpg",
-      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4910490/8d0e0b0666de3743fd6420bf2f7e2499187b7896/library_capsule_2x.jpg",
-      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4910490/80f363a5fa07e8edf3be2939773bea91f7520399/library_header_2x.jpg"
-    },
-    {
-      "appId": 2914820,
-      "dateAdded": 1795972304,
-      "priority": 0,
-      "name": "M.I.N.S.K.",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/2914820/header.jpg",
-      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2914820/a441282967e46a6e4f0c0826691729402f5b6c9d/library_600x900_2x.jpg",
-      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2914820/665c15bbed5b0b3387f7f9feaec9ef19fd863dfa/library_header_2x.jpg"
-    },
-    {
-      "appId": 4278970,
-      "dateAdded": 1795972335,
-      "priority": 0,
-      "name": "App 4278970",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/4278970/header.jpg",
-      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4278970/69bc0717cf723530e3c6e563bdbbe7e01ae9d317/library_capsule_2x.jpg",
-      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4278970/e0d0beab7b4f0b9df63c47bb460f4e5a6bda7774/library_header_2x.jpg"
-    },
-    {
-      "appId": 3922000,
-      "dateAdded": 1795972510,
-      "priority": 0,
-      "name": "App 3922000",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/3922000/header.jpg",
-      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3922000/78b63c5fe1fc2bab1833730183fee7aec20f34fa/library_capsule_2x.jpg",
-      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3922000/7833b7842e44aeaa8d2deaaad071f1886d1c0b1e/library_header_2x.jpg"
-    },
-    {
-      "appId": 638470,
-      "dateAdded": 1796162851,
-      "priority": 0,
-      "name": "Eggggg",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/638470/header.jpg",
-      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/638470/library_600x900_2x.jpg"
-    },
-    {
-      "appId": 2553420,
-      "dateAdded": 1796350113,
-      "priority": 0,
-      "name": "Outta Hand",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/2553420/header.jpg",
-      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2553420/library_600x900_2x.jpg",
-      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2553420/library_header.jpg"
-    },
-    {
-      "appId": 5406740,
-      "dateAdded": 1796350176,
-      "priority": 0,
-      "name": "App 5406740",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/5406740/header.jpg",
-      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5406740/8a13e6d05fe1c4b484875b52420a864f6e405f81/library_capsule_2x.jpg",
-      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5406740/41135c46b287c55d57db5de2ba3fd754faeb05bf/library_header_2x.jpg"
-    },
-    {
-      "appId": 2473350,
-      "dateAdded": 1796350499,
-      "priority": 0,
-      "name": "HUNTDOWN: OVERTIME",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/2473350/header.jpg",
-      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2473350/611664928ded2016b44c2b81993ffdcd15c1edb2/library_capsule_2x.jpg",
-      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2473350/cd8841d07365f359b992de1129f91139608b6b4a/library_header_2x.jpg"
-    },
-    {
-      "appId": 5308490,
-      "dateAdded": 1796523581,
-      "priority": 0,
-      "name": "App 5308490",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/5308490/header.jpg",
-      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5308490/d59fc86800656639cc697f23beafd4e5c0fc0751/library_capsule_2x.jpg",
-      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5308490/e01475040a12124265204a2eafdb0bc54099beb5/library_header_2x.jpg"
     }
   ]
 }

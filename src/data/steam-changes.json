@@ -1,6 +1,20 @@
 {
-  "generatedAt": "2026-12-06T03:49:05.790Z",
+  "generatedAt": "2026-12-08T08:10:00.313Z",
   "events": [
+    {
+      "appId": 4224500,
+      "name": "Pupple Pop",
+      "added": 26,
+      "total": 46,
+      "date": "2026-12-08"
+    },
+    {
+      "appId": 346900,
+      "name": "AdVenture Capitalist",
+      "added": 1,
+      "total": 32,
+      "date": "2026-12-08"
+    },
     {
       "appId": 2278830,
       "name": "GunSuit Guardians",
