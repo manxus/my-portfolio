@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-12-09T07:31:05.207Z",
+  "fetchedAt": "2026-12-10T11:10:20.577Z",
   "profile": {
     "steamId": "76561198063836659",
     "personaName": "Manxus",
     "avatarUrl": "https://avatars.steamstatic.com/f2ae06c1a578e40f3ebaa08c64d69c726a6026f0_full.jpg",
     "profileUrl": "https://steamcommunity.com/id/manxuss/",
-    "lastLogoff": 1796785233
+    "lastLogoff": 1796838392
   },
   "games": [
     {
@@ -34792,7 +34792,7 @@
     {
       "appId": 1267910,
       "name": "Melvor Idle",
-      "playtimeHours": 229.6,
+      "playtimeHours": 229.9,
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/1267910/88eca64c662c128de095b4e452881398ac71969c.jpg",
       "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1267910/header.jpg?t=1718290779",
       "genres": [
@@ -338606,7 +338606,7 @@
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/63910/b4ffa805d085968c78e5c7f2499a0a3def94cce5/library_capsule_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/63910/3bad0a971116bc033dda3ca4e15fcf40fe60a43a/library_header_2x.jpg",
       "achievements": {
-        "total": 0,
+        "total": 117,
         "unlocked": 0
       }
     },
@@ -352101,6 +352101,35 @@
       "libraryHeaderUrl": null,
       "achievements": {
         "total": 49,
+        "unlocked": 0
+      }
+    },
+    {
+      "appId": 386070,
+      "name": "Planetary Annihilation: TITANS",
+      "playtimeHours": 0,
+      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/386070/4143808d0aa8e33399ed54ff5fe6d26055cb2dbc.jpg",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/386070/header.jpg?t=1782341938",
+      "genres": [
+        "Action",
+        "Indie",
+        "Strategy"
+      ],
+      "playerModes": [
+        "Single-player",
+        "Multi-player",
+        "Online PvP",
+        "LAN PvP",
+        "Co-op",
+        "Online Co-op",
+        "LAN Co-op",
+        "Cross-Platform Multiplayer"
+      ],
+      "hardwareSupport": [],
+      "releaseDate": "Aug 18, 2015",
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/386070/c79952e2b31c57012351bc3bdf6c7579ef3467e7/library_capsule_2x.jpg",
+      "achievements": {
+        "total": 19,
         "unlocked": 0
       }
     },
@@ -369046,7 +369075,7 @@
     },
     {
       "appId": 846870,
-      "name": "Yooka-Laylee and the Impossible Lair",
+      "name": "Yooka-Laylee and the Impossible Lair: Definitive Edition",
       "playtimeHours": 0,
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/846870/3a08d3a4f424a9538f7753e4d01214fda88c892f.jpg",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/846870/header.jpg",
@@ -369131,6 +369160,7 @@
       ],
       "releaseDate": "May 13, 2021",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/848450/library_600x900_2x.jpg",
+      "libraryHeaderUrl": null,
       "achievements": {
         "total": 13,
         "unlocked": 0
@@ -378069,7 +378099,7 @@
       "appId": 1280930,
       "name": "Astral Ascent",
       "playtimeHours": 0,
-      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/1280930/1084337121dd919622b39ec2dd0ab372dcc2b157.jpg",
+      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/1280930/c2146fa90820bb514071711d2ab94b01d0004564.jpg",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1280930/header.jpg",
       "genres": [],
       "playerModes": [],
@@ -386797,18 +386827,6 @@
       }
     },
     {
-      "appId": 2116560,
-      "name": "Cepheus Protocol Closed Beta",
-      "playtimeHours": 0,
-      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/2116560/34054bde6bd85a1299ea5f215164bb6bbed76304.jpg",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/2116560/header.jpg",
-      "genres": [],
-      "playerModes": [],
-      "hardwareSupport": [],
-      "releaseDate": null,
-      "achievements": null
-    },
-    {
       "appId": 2118120,
       "name": "Kind Words 2",
       "playtimeHours": 0,
@@ -391587,7 +391605,7 @@
       "dateAdded": 1617377627,
       "priority": 0,
       "name": "Lost Words: Beyond the Page",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/599610/header.jpg?t=1795697982",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/599610/header.jpg?t=1796814032",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/599610/library_600x900_2x.jpg"
     },
     {
@@ -392240,7 +392258,7 @@
       "dateAdded": 1593087169,
       "priority": 0,
       "name": "Cloudpunk",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/746850/header.jpg?t=1729027817",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/746850/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/746850/library_600x900_2x.jpg"
     },
     {
@@ -392395,7 +392413,7 @@
       "dateAdded": 1539807012,
       "priority": 412,
       "name": "The Jackbox Party Pack 5",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/774461/header.jpg?t=1728584545",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/774461/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/774461/library_600x900_2x.jpg"
     },
     {
@@ -396012,7 +396030,7 @@
       "name": "Wobbledogs",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1424330/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1424330/library_600x900_2x.jpg",
-      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1424330/library_header.jpg"
+      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1424330/31c0df09b6a9d4bebe1444bfbd3304504dd3ac89/library_header_2x.jpg"
     },
     {
       "appId": 1424600,
@@ -397875,8 +397893,8 @@
       "priority": 0,
       "name": "Abyssus",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1721110/header.jpg",
-      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1721110/534a18a80ced7eb64b39ea8ee7fde34cf888c261/library_capsule_2x.jpg",
-      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1721110/6414a5935a4ff1459ccfb2ba08442fddfa3d4325/library_header_2x.jpg"
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1721110/92a5ecaa018fca45579e76c1012a012968079ef2/library_capsule_2x.jpg",
+      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1721110/2b169cfad4bd6e31d72b6663437990be940e2acb/library_header_2x.jpg"
     },
     {
       "appId": 1721530,
@@ -401045,7 +401063,7 @@
       "priority": 0,
       "name": "Diecast",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/2443590/header.jpg",
-      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2443590/572c5ab73f479bdd72789f4fab2e744b08295e29/library_capsule_2x.jpg",
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2443590/c1ad67ec0076e122fa722ffad5a27a1f1f82b8cf/library_capsule_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2443590/88edf6e41eb337aff21dd748346e77251cf36039/library_header_2x.jpg"
     },
     {
@@ -402071,7 +402089,7 @@
       "dateAdded": 1716833119,
       "priority": 0,
       "name": "DUCKSIDE",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2682580/header.jpg?t=1789402364",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/2682580/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2682580/library_600x900_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2682580/library_header_2x.jpg"
     },
@@ -404079,7 +404097,7 @@
       "dateAdded": 1749484439,
       "priority": 0,
       "name": "Hela",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3161310/868b1938e4540924707c8db978d494322757e28d/header.jpg?t=1796654875",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/3161310/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3161310/92909bcec058fb2dfc1dbf17bfe806ca80e5f8b1/library_capsule_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3161310/10c029436b2e1574660449bce51272486f19e17a/library_header_2x.jpg"
     },
@@ -406624,7 +406642,7 @@
       "name": "007 First Light",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/3768760/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/1159a696d257cbeb3f4479be3466cfba2ae938a0/library_600x900_2x.jpg",
-      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/dbe86ebd2edb4c77d113e9e2feefeb90189fabc9/library_header_2x.jpg"
+      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/02b4d5a10e71ab41ed0258064800f9414852e90d/library_header_2x.jpg"
     },
     {
       "appId": 3769130,
