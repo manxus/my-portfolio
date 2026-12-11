@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-12-10T11:10:20.577Z",
+  "fetchedAt": "2026-12-11T12:05:26.102Z",
   "profile": {
     "steamId": "76561198063836659",
     "personaName": "Manxus",
     "avatarUrl": "https://avatars.steamstatic.com/f2ae06c1a578e40f3ebaa08c64d69c726a6026f0_full.jpg",
     "profileUrl": "https://steamcommunity.com/id/manxuss/",
-    "lastLogoff": 1796838392
+    "lastLogoff": 1796942874
   },
   "games": [
     {
@@ -50,7 +50,7 @@
     {
       "appId": 1454400,
       "name": "Cookie Clicker",
-      "playtimeHours": 3027.1,
+      "playtimeHours": 3027.3,
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/1454400/e0c68bbdb2813528f0802ef6751655e33a42c9bb.jpg",
       "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1454400/header.jpg?t=1775781221",
       "genres": [
@@ -34792,7 +34792,7 @@
     {
       "appId": 1267910,
       "name": "Melvor Idle",
-      "playtimeHours": 229.9,
+      "playtimeHours": 230,
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/1267910/88eca64c662c128de095b4e452881398ac71969c.jpg",
       "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1267910/header.jpg?t=1718290779",
       "genres": [
@@ -58736,7 +58736,7 @@
     {
       "appId": 3809900,
       "name": "Habbo Hotel: Origins",
-      "playtimeHours": 101.8,
+      "playtimeHours": 102.1,
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/3809900/711460e96508785cefae53b05debeff63f4ad930.jpg",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/3809900/header.jpg",
       "genres": [],
@@ -126852,7 +126852,7 @@
     },
     {
       "appId": 8870,
-      "name": "BioShock Infinite",
+      "name": "BioShock Infinite: Legacy Edition",
       "playtimeHours": 24.9,
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/8870/4ebaf5f9ee74f50152f7ff361debef7553fa0e4e.jpg",
       "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/8870/header.jpg?t=1728673518",
@@ -126871,7 +126871,7 @@
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/8870/library_600x900_2x.jpg",
       "libraryHeaderUrl": null,
       "achievements": {
-        "total": 80,
+        "total": 83,
         "unlocked": 50,
         "items": [
           {
@@ -170005,7 +170005,7 @@
     },
     {
       "appId": 409710,
-      "name": "BioShock Remastered",
+      "name": "BioShock: Legacy Edition",
       "playtimeHours": 14.7,
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/409710/eb72262cd3ccc3219dd76392be3b60a4b6cbfd38.jpg",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/409710/header.jpg",
@@ -170016,7 +170016,7 @@
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/409710/library_600x900_2x.jpg",
       "libraryHeaderUrl": null,
       "achievements": {
-        "total": 65,
+        "total": 68,
         "unlocked": 51,
         "items": [
           {
@@ -206738,7 +206738,7 @@
     },
     {
       "appId": 409720,
-      "name": "BioShock 2 Remastered",
+      "name": "BioShock 2: Legacy Edition",
       "playtimeHours": 8.8,
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/409720/97527a02b36f8ac4aba21005c2d953cc908a08e1.jpg",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/409720/header.jpg",
@@ -206749,7 +206749,7 @@
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/409720/library_600x900_2x.jpg",
       "libraryHeaderUrl": null,
       "achievements": {
-        "total": 53,
+        "total": 56,
         "unlocked": 22,
         "items": [
           {
@@ -352128,6 +352128,7 @@
       "hardwareSupport": [],
       "releaseDate": "Aug 18, 2015",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/386070/c79952e2b31c57012351bc3bdf6c7579ef3467e7/library_capsule_2x.jpg",
+      "libraryHeaderUrl": null,
       "achievements": {
         "total": 19,
         "unlocked": 0
@@ -390944,7 +390945,7 @@
       "dateAdded": 1672798028,
       "priority": 0,
       "name": "Judas",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/388860/93e7815cd551e5e796310ae2a8c6efd980b463dc/header.jpg?t=1775684480",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/388860/93e7815cd551e5e796310ae2a8c6efd980b463dc/header.jpg?t=1796959613",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/388860/a2017f92bb8870bdcff8866bbc8bb6514233aacb/library_capsule_2x.jpg"
     },
     {
@@ -391380,7 +391381,7 @@
       "dateAdded": 1560418467,
       "priority": 224,
       "name": "Dying Light 2 Stay Human: Reloaded Edition",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/534380/header.jpg?t=1796660655",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/534380/header.jpg?t=1796909649",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/534380/5b75126ece6e937bda12bf5f802647c30d7a2801/library_600x900_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/534380/361f974102857da0d3ad6e6d5a85b7b52be59b6e/library_header_2x.jpg"
     },
@@ -391822,7 +391823,7 @@
       "dateAdded": 1555280406,
       "priority": 306,
       "name": "Cooking Simulator",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/641320/8e52427e8dfcfcd7f407fe1a82b19b2f46cd7ff7/header.jpg?t=1792319371",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/641320/8e52427e8dfcfcd7f407fe1a82b19b2f46cd7ff7/header.jpg?t=1796986035",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/641320/e875a24db15cd4d7d989eb22fff3378e88b284ee/library_capsule_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/641320/5314c9c7df487fdd862b4bb62f3d682718fe7de3/library_header_2x.jpg"
     },
@@ -392210,7 +392211,7 @@
       "dateAdded": 1555281019,
       "priority": 381,
       "name": "Voxel Tycoon",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/732050/header.jpg?t=1783208264",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/732050/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/732050/library_600x900_2x.jpg"
     },
     {
@@ -392226,7 +392227,7 @@
       "dateAdded": 1524265466,
       "priority": 385,
       "name": "Squad 44",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/736220/header.jpg",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/736220/header.jpg?t=1790967343",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/736220/fae382a414c681d84f743a85cef8bf33352e5eaf/library_capsule_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/736220/d9ab5f721701f675483d8b93ed61831f54425088/library_header_2x.jpg"
     },
@@ -392300,7 +392301,7 @@
       "dateAdded": 1592340823,
       "priority": 0,
       "name": "Outer Wilds",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/753640/header.jpg",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/753640/079ae4a7ff4b5875adc5c63c4c0b84e5a3e6966b/header.jpg?t=1785424341",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/753640/library_600x900_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/753640/cf6845ca2d307ea8da4af903f3596f521346839e/library_header_2x.jpg"
     },
@@ -392476,7 +392477,7 @@
       "dateAdded": 1596309015,
       "priority": 0,
       "name": "Terraforming Mars",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/800270/header.jpg",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/800270/header.jpg?t=1769091240",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/800270/123587e1fcf3674e1a5f86f729ec964e33c9b2a4/library_600x900_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/800270/12325b0c5d7aa35b788b1a82e3d1d5ece9530e31/library_header_2x.jpg"
     },
@@ -397893,8 +397894,8 @@
       "priority": 0,
       "name": "Abyssus",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1721110/header.jpg",
-      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1721110/92a5ecaa018fca45579e76c1012a012968079ef2/library_capsule_2x.jpg",
-      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1721110/2b169cfad4bd6e31d72b6663437990be940e2acb/library_header_2x.jpg"
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1721110/cfcccc5db9c7c0e076a6a4011ba29d45fd488c19/library_capsule_2x.jpg",
+      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1721110/ba3cfc423e4c12e48e2849246623818796f658b6/library_header_2x.jpg"
     },
     {
       "appId": 1721530,
@@ -404483,8 +404484,8 @@
       "priority": 0,
       "name": "The CUBE",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/3230430/header.jpg",
-      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3230430/16029883d6b350ed0f9007f48bedbf9090056c0d/library_600x900_2x.jpg",
-      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3230430/8961f8a4686719a4d568d36b0489ed2284876489/library_header_2x.jpg"
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3230430/f2502ffe05160bd690df452107750726545fc4d4/library_capsule_2x.jpg",
+      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3230430/0e16ee0cd152140c167f3581d86f729fe6327a0b/library_header_2x.jpg"
     },
     {
       "appId": 3232380,
@@ -404852,8 +404853,8 @@
       "priority": 0,
       "name": "Hozy",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/3326230/header.jpg",
-      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3326230/39d05ca20f3a2c0e6694458042df2a4e87c781b5/library_capsule_2x.jpg",
-      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3326230/1faf84a8098fcc35d5dbc6e2f34680d9dd70c58d/library_header_2x.jpg"
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3326230/601bd0ceb813854a9b39dec083f73b3a2b3fd735/library_capsule_2x.jpg",
+      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3326230/ae37933a56342a59c0c2a303b73d46a299c746b6/library_header_2x.jpg"
     },
     {
       "appId": 3328900,
@@ -408518,7 +408519,7 @@
       "priority": 0,
       "name": "App 4245560",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/4245560/header.jpg",
-      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4245560/dd2b13431287c1726d8d390ea5f2e19d2c5bbbdd/library_capsule_2x.jpg",
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4245560/2d8944b1070ee4587af692bf675d709f3d604b7e/library_capsule_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4245560/abc510f3743ca7266e6ac546fe87adf7669432fc/library_header_2x.jpg"
     },
     {
@@ -410457,6 +410458,105 @@
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/4314170/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4314170/057db6085cac5a5a01f6fdb6e75cdf5f380dfd96/library_capsule_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4314170/0c479b7ecf6f401396fb98d9c76dae34a962ec7c/library_header_2x.jpg"
+    },
+    {
+      "appId": 5643690,
+      "dateAdded": 1796936754,
+      "priority": 0,
+      "name": "App 5643690",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/5643690/header.jpg",
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5643690/d7477415c1b4697ecf9b5d407884c9f9dfda9c7c/library_capsule_2x.jpg",
+      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5643690/b7ee1fba1417698f3361ab6de92b1e2448ba5dfc/library_header_2x.jpg"
+    },
+    {
+      "appId": 3225710,
+      "dateAdded": 1796950185,
+      "priority": 0,
+      "name": "App 3225710",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/3225710/header.jpg",
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3225710/a40eb5181509f6acfded015aca6e81ba1ee40eca/library_capsule_2x.jpg",
+      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3225710/d9e541370e687c33160180a99a9cca03143a0402/library_header_2x.jpg"
+    },
+    {
+      "appId": 5027260,
+      "dateAdded": 1796950194,
+      "priority": 0,
+      "name": "App 5027260",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/5027260/header.jpg",
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5027260/a516ec36311ffbc2510ff74af27d988ca5c587de/library_capsule_2x.jpg",
+      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5027260/ada0b4588792e2af2edbd7b03799a9e80cd8a8bb/library_header_2x.jpg"
+    },
+    {
+      "appId": 3352490,
+      "dateAdded": 1796950201,
+      "priority": 0,
+      "name": "App 3352490",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/3352490/header.jpg",
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3352490/6742180424a1818f5cfe9b9c7b5ff1f2ce8f8e13/library_capsule_2x.jpg",
+      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3352490/8d88b9e8163e65d0f13fbfbd90387fccf403be16/library_header_2x.jpg"
+    },
+    {
+      "appId": 3204570,
+      "dateAdded": 1796950235,
+      "priority": 0,
+      "name": "App 3204570",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/3204570/header.jpg",
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3204570/7375c2e11c70f30356358af8fb45e8cbdb3d5e15/library_capsule_2x.jpg",
+      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3204570/0b87fd1165143efa9521b3a9c512471f1296f19d/library_header_2x.jpg"
+    },
+    {
+      "appId": 4029400,
+      "dateAdded": 1796952274,
+      "priority": 0,
+      "name": "App 4029400",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/4029400/header.jpg",
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4029400/e82ede967c18b9ae531649fb806f1da55614d769/library_capsule_2x.jpg",
+      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4029400/3c6863ddc69c539a391e689d7546d6359e7bdfb8/library_header_2x.jpg"
+    },
+    {
+      "appId": 3156770,
+      "dateAdded": 1796953210,
+      "priority": 0,
+      "name": "Witchfire",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/3156770/header.jpg",
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3156770/d4d85d2b3cf7a6a5df0d72e86c26ea915cac30c0/library_capsule_2x.jpg",
+      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3156770/a45c8fecded969e3f81daf7b9fbefa7c73183720/library_header_2x.jpg"
+    },
+    {
+      "appId": 4978700,
+      "dateAdded": 1796953248,
+      "priority": 0,
+      "name": "App 4978700",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/4978700/header.jpg",
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4978700/6f9107591554bdd18b8ae29964c0ed2bbd0c5743/library_capsule_2x.jpg",
+      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4978700/aaac235af57e13cbcbe048cd14ea7eac2539ddc4/library_header_2x.jpg"
+    },
+    {
+      "appId": 5669760,
+      "dateAdded": 1796958775,
+      "priority": 0,
+      "name": "App 5669760",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/5669760/header.jpg",
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5669760/bf2306d8f26fbda240462aed09602f07857a6bd5/library_capsule_2x.jpg",
+      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5669760/7349c01428fb9f2c42ee174eae3d0736920a1f79/library_header_2x.jpg"
+    },
+    {
+      "appId": 4377440,
+      "dateAdded": 1796958795,
+      "priority": 0,
+      "name": "App 4377440",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/4377440/header.jpg",
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4377440/d7ecf74976fbdd1fda3b6eaece03133a8d03c28f/library_capsule_2x.jpg",
+      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4377440/8ffe2e03309eabbdd827824eb979dc2d5a9410c3/library_header_2x.jpg"
+    },
+    {
+      "appId": 4231510,
+      "dateAdded": 1796964452,
+      "priority": 0,
+      "name": "App 4231510",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/4231510/header.jpg",
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4231510/8ab971436e50c1c8c138421a268e107f2dda9507/library_capsule_2x.jpg",
+      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4231510/b835fcc0c223b06e45a015b024c10796acd882aa/library_header_2x.jpg"
     }
   ]
 }

@@ -1,6 +1,27 @@
 {
-  "generatedAt": "2026-12-10T11:10:20.591Z",
+  "generatedAt": "2026-12-11T12:05:26.233Z",
   "events": [
+    {
+      "appId": 409720,
+      "name": "BioShock 2: Legacy Edition",
+      "added": 3,
+      "total": 56,
+      "date": "2026-12-11"
+    },
+    {
+      "appId": 8870,
+      "name": "BioShock Infinite: Legacy Edition",
+      "added": 3,
+      "total": 83,
+      "date": "2026-12-11"
+    },
+    {
+      "appId": 409710,
+      "name": "BioShock: Legacy Edition",
+      "added": 3,
+      "total": 68,
+      "date": "2026-12-11"
+    },
     {
       "appId": 4224500,
       "name": "Pupple Pop",
