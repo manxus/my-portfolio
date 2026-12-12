@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-12-11T12:05:26.102Z",
+  "fetchedAt": "2026-12-12T12:15:07.671Z",
   "profile": {
     "steamId": "76561198063836659",
     "personaName": "Manxus",
     "avatarUrl": "https://avatars.steamstatic.com/f2ae06c1a578e40f3ebaa08c64d69c726a6026f0_full.jpg",
     "profileUrl": "https://steamcommunity.com/id/manxuss/",
-    "lastLogoff": 1796942874
+    "lastLogoff": 1797049104
   },
   "games": [
     {
@@ -50,7 +50,7 @@
     {
       "appId": 1454400,
       "name": "Cookie Clicker",
-      "playtimeHours": 3027.3,
+      "playtimeHours": 3027.5,
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/1454400/e0c68bbdb2813528f0802ef6751655e33a42c9bb.jpg",
       "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1454400/header.jpg?t=1775781221",
       "genres": [
@@ -14451,7 +14451,7 @@
     {
       "appId": 105600,
       "name": "Terraria",
-      "playtimeHours": 670.9,
+      "playtimeHours": 672.4,
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/105600/858961e95fbf869f136e1770d586e0caefd4cfac.jpg",
       "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/105600/header.jpg?t=1769844435",
       "genres": [
@@ -14478,7 +14478,7 @@
       "libraryHeaderUrl": null,
       "achievements": {
         "total": 137,
-        "unlocked": 120,
+        "unlocked": 125,
         "items": [
           {
             "apiName": "TIMBER",
@@ -15676,8 +15676,8 @@
             "description": "Dawn the garb of a vampire and get a sunburn.",
             "icon": "0f7433fb1db6414bd4f5e10965c38ee5078fa3cc",
             "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
+            "unlocked": true,
+            "unlockTime": 1797031681,
             "globalPct": 0.4
           },
           {
@@ -15696,8 +15696,8 @@
             "description": "Die as a hardcore character and survive to tell the tale.",
             "icon": "a37354ac72189e0fc5004d9fcfb6fc152639c55f",
             "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
+            "unlocked": true,
+            "unlockTime": 1797031960,
             "globalPct": 0.5
           },
           {
@@ -15746,8 +15746,8 @@
             "description": "Discover a friendly boulder.",
             "icon": "60f21cf3ca3149c7c61d15dd1042d7a0ad71cfbc",
             "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
+            "unlocked": true,
+            "unlockTime": 1797032638,
             "globalPct": 5.6
           },
           {
@@ -15786,8 +15786,8 @@
             "description": "Give any villager a new look.",
             "icon": "cd103cb3f0c7a67c6a7cb658832b350d459a4e52",
             "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
+            "unlocked": true,
+            "unlockTime": 1797029582,
             "globalPct": 3
           },
           {
@@ -15796,8 +15796,8 @@
             "description": "Embark on a one way trip into outer space.",
             "icon": "033c42ec01776eda64cdc4aac53c4251afa6ce13",
             "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
+            "unlocked": true,
+            "unlockTime": 1797032243,
             "globalPct": 0.7
           },
           {
@@ -34792,7 +34792,7 @@
     {
       "appId": 1267910,
       "name": "Melvor Idle",
-      "playtimeHours": 230,
+      "playtimeHours": 230.1,
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/1267910/88eca64c662c128de095b4e452881398ac71969c.jpg",
       "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1267910/header.jpg?t=1718290779",
       "genres": [
@@ -57585,6 +57585,20 @@
       }
     },
     {
+      "appId": 3809900,
+      "name": "Habbo Hotel: Origins",
+      "playtimeHours": 109.7,
+      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/3809900/711460e96508785cefae53b05debeff63f4ad930.jpg",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/3809900/header.jpg",
+      "genres": [],
+      "playerModes": [],
+      "hardwareSupport": [],
+      "releaseDate": null,
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3809900/75bbbb3348f27099951079822249bd4bda81966d/library_capsule_2x.jpg",
+      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3809900/e04036cdb75e1da7a3c158b72edb029dffdd8644/library_header_2x.jpg",
+      "achievements": null
+    },
+    {
       "appId": 49520,
       "name": "Borderlands 2",
       "playtimeHours": 103.4,
@@ -58732,20 +58746,6 @@
           }
         ]
       }
-    },
-    {
-      "appId": 3809900,
-      "name": "Habbo Hotel: Origins",
-      "playtimeHours": 102.1,
-      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/3809900/711460e96508785cefae53b05debeff63f4ad930.jpg",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/3809900/header.jpg",
-      "genres": [],
-      "playerModes": [],
-      "hardwareSupport": [],
-      "releaseDate": null,
-      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3809900/75bbbb3348f27099951079822249bd4bda81966d/library_capsule_2x.jpg",
-      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3809900/e04036cdb75e1da7a3c158b72edb029dffdd8644/library_header_2x.jpg",
-      "achievements": null
     },
     {
       "appId": 3511030,
@@ -197247,7 +197247,7 @@
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1435790/library_600x900_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1435790/413708a2da512607f70bb22b29270359586c6e5f/library_header_2x.jpg",
       "achievements": {
-        "total": 25,
+        "total": 43,
         "unlocked": 25,
         "items": [
           {
@@ -219003,6 +219003,445 @@
       }
     },
     {
+      "appId": 2278830,
+      "name": "GunSuit Guardians",
+      "playtimeHours": 7.6,
+      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/2278830/5455a8e4e5dcfe0a621d7fdcb86303fca3927c23.jpg",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/2278830/header.jpg",
+      "genres": [],
+      "playerModes": [],
+      "hardwareSupport": [],
+      "releaseDate": null,
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2278830/library_600x900_2x.jpg",
+      "libraryHeaderUrl": null,
+      "achievements": {
+        "total": 53,
+        "unlocked": 48,
+        "items": [
+          {
+            "apiName": "MEDIBOT_UNLOCKER",
+            "name": "Harmacist",
+            "description": "Collect 25 Medikits.",
+            "icon": "ef102d2956bdd243a5dc660c5d15c137a548566e",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1681483714,
+            "globalPct": 82.1
+          },
+          {
+            "apiName": "SPECIALDURATION_UNLOCKER",
+            "name": "Special Forces",
+            "description": "Use your Special Ability 10 times.",
+            "icon": "ef102d2956bdd243a5dc660c5d15c137a548566e",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1681484408,
+            "globalPct": 81.3
+          },
+          {
+            "apiName": "HULL_UNLOCKER",
+            "name": "Against the Tide",
+            "description": "Reach Wave 3.",
+            "icon": "ef102d2956bdd243a5dc660c5d15c137a548566e",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1681481809,
+            "globalPct": 97.7
+          },
+          {
+            "apiName": "LASER_UNLOCKER",
+            "name": "Just Getting Started",
+            "description": "Reach Level 10.",
+            "icon": "ef102d2956bdd243a5dc660c5d15c137a548566e",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1681481908,
+            "globalPct": 92.3
+          },
+          {
+            "apiName": "KNOCKBACK_UNLOCKER",
+            "name": "Defender of the Skies",
+            "description": "Kill 1,000 aliens.",
+            "icon": "ef102d2956bdd243a5dc660c5d15c137a548566e",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1681481932,
+            "globalPct": 94.6
+          },
+          {
+            "apiName": "BULLETSIZE_UNLOCKER",
+            "name": "Damage Waiver",
+            "description": "Upgrade Impact buff to Level 5.",
+            "icon": "ef102d2956bdd243a5dc660c5d15c137a548566e",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1681483824,
+            "globalPct": 78.1
+          },
+          {
+            "apiName": "WALL_UNLOCKER",
+            "name": "Tidal Wave",
+            "description": "Reach Wave 11.",
+            "icon": "ef102d2956bdd243a5dc660c5d15c137a548566e",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1681484315,
+            "globalPct": 77.8
+          },
+          {
+            "apiName": "PYRO_UNLOCKER",
+            "name": "Burning Ring of Fire",
+            "description": "Upgrade Heat Thrower to Level 5.",
+            "icon": "ef102d2956bdd243a5dc660c5d15c137a548566e",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1681486213,
+            "globalPct": 63.3
+          },
+          {
+            "apiName": "HANZO_UNLOCKER",
+            "name": "Afterburner",
+            "description": "Upgrade Thrusters to Level 3.",
+            "icon": "ef102d2956bdd243a5dc660c5d15c137a548566e",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1681485264,
+            "globalPct": 68.4
+          },
+          {
+            "apiName": "DRAGOON_UNLOCKER",
+            "name": "Law of Attraction",
+            "description": "Upgrade Magnet to Level 3.",
+            "icon": "ef102d2956bdd243a5dc660c5d15c137a548566e",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1681484988,
+            "globalPct": 70
+          },
+          {
+            "apiName": "TORNADOCANNONS_UNLOCKER",
+            "name": "Winging It",
+            "description": "Upgrade Wing Cannons to Level 3.",
+            "icon": "ef102d2956bdd243a5dc660c5d15c137a548566e",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1681481908,
+            "globalPct": 90.3
+          },
+          {
+            "apiName": "MINIGUN_UNLOCKER",
+            "name": "Bullet Train",
+            "description": "Upgrade Capacity to Level 5.",
+            "icon": "ef102d2956bdd243a5dc660c5d15c137a548566e",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1681485264,
+            "globalPct": 50.6
+          },
+          {
+            "apiName": "CAPACITY_UNLOCKER",
+            "name": "Big Shot",
+            "description": "Upgrade Bullet Size to Level 5.",
+            "icon": "ef102d2956bdd243a5dc660c5d15c137a548566e",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1681484675,
+            "globalPct": 60.3
+          },
+          {
+            "apiName": "RATTLER_UNLOCKER",
+            "name": "Enter the Dragoon",
+            "description": "Reach Level 20 using the Dragoon suit.",
+            "icon": "ef102d2956bdd243a5dc660c5d15c137a548566e",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1681489151,
+            "globalPct": 54.5
+          },
+          {
+            "apiName": "HEAT_THROWER_UNLOCKER",
+            "name": "Heat Wave",
+            "description": "Set 200 aliens on fire.",
+            "icon": "ef102d2956bdd243a5dc660c5d15c137a548566e",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1681484165,
+            "globalPct": 81.6
+          },
+          {
+            "apiName": "BOMB_UNLOCKER",
+            "name": "Day of the Tentacle",
+            "description": "Defeat an Incubator boss.",
+            "icon": "ef102d2956bdd243a5dc660c5d15c137a548566e",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1681483927,
+            "globalPct": 83.3
+          },
+          {
+            "apiName": "SONICCANNON_UNLOCKER",
+            "name": "Push Comes to Shove",
+            "description": "Upgrade Knockback to Level 5.",
+            "icon": "ef102d2956bdd243a5dc660c5d15c137a548566e",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1681487813,
+            "globalPct": 42.6
+          },
+          {
+            "apiName": "BULLETCLOUD_UNLOCKER",
+            "name": "Harder, Better, Blaster Stronger",
+            "description": "Upgrade Blaster to Level 5.",
+            "icon": "ef102d2956bdd243a5dc660c5d15c137a548566e",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1681482031,
+            "globalPct": 78
+          },
+          {
+            "apiName": "PHEROMONEGRENADE_UNLOCKER",
+            "name": "Ultimate Ninja",
+            "description": "Reach Level 10 using the Hanzo suit.",
+            "icon": "ef102d2956bdd243a5dc660c5d15c137a548566e",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1681485721,
+            "globalPct": 53.1
+          },
+          {
+            "apiName": "CONFLAGRATION_UNLOCKER",
+            "name": "Burning Ranger",
+            "description": "Reach Level 30 using the Emblazer suit.",
+            "icon": "ef102d2956bdd243a5dc660c5d15c137a548566e",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1693095498,
+            "globalPct": 27.5
+          },
+          {
+            "apiName": "POLARFLUX_UNLOCKER",
+            "name": "Skyward Hoard",
+            "description": "Collect 100,000 Gems.",
+            "icon": "ef102d2956bdd243a5dc660c5d15c137a548566e",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1724025985,
+            "globalPct": 20.1
+          },
+          {
+            "apiName": "NOMOVINGSHOOT_SUIT_UNLOCKER",
+            "name": "Sonic Boom Six",
+            "description": "Upgrade Sonic Cannon to Level 6.",
+            "icon": "ef102d2956bdd243a5dc660c5d15c137a548566e",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1693095919,
+            "globalPct": 20
+          },
+          {
+            "apiName": "NOMOVINGRELOAD_SUIT_UNLOCKER",
+            "name": "Siren Song",
+            "description": "Upgrade Siren to Level 7.",
+            "icon": "ef102d2956bdd243a5dc660c5d15c137a548566e",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1693128846,
+            "globalPct": 20.1
+          },
+          {
+            "apiName": "NEUTRONSPHERE_UNLOCKER",
+            "name": "Laser Blade",
+            "description": "Upgrade Laser to Level 7.",
+            "icon": "ef102d2956bdd243a5dc660c5d15c137a548566e",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1693095838,
+            "globalPct": 32.6
+          },
+          {
+            "apiName": "FLAK_UNLOCKER",
+            "name": "Sasha Smasher",
+            "description": "Upgrade Minigun to Level 7.",
+            "icon": "ef102d2956bdd243a5dc660c5d15c137a548566e",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1693096123,
+            "globalPct": 25.9
+          },
+          {
+            "apiName": "SIREN_UNLOCKER",
+            "name": "Tornado Siren",
+            "description": "Upgrade Tornado Cannons to Level 7.",
+            "icon": "ef102d2956bdd243a5dc660c5d15c137a548566e",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1693128519,
+            "globalPct": 26.5
+          },
+          {
+            "apiName": "INCENDIARYBOMBS_UNLOCKER",
+            "name": "Carpet Bomber",
+            "description": "Upgrade Bombs to Level 7.",
+            "icon": "ef102d2956bdd243a5dc660c5d15c137a548566e",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1693095651,
+            "globalPct": 29.9
+          },
+          {
+            "apiName": "ARENAMODE_UNLOCKER",
+            "name": "The Quick and the Dead",
+            "description": "Kill a boss within 30 seconds.",
+            "icon": "46deded520e8dae6fdfd9d1e199212206441e5a2",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795223430,
+            "globalPct": 5.1
+          },
+          {
+            "apiName": "ROCKETS_UNLOCKER",
+            "name": "Containment Breach",
+            "description": "Reach Wave 6 in LockZone mission.",
+            "icon": "46deded520e8dae6fdfd9d1e199212206441e5a2",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796716676,
+            "globalPct": 3.3
+          },
+          {
+            "apiName": "LASERARRAY_UNLOCKER",
+            "name": "Containment Collapse",
+            "description": "Reach Wave 11 in LockZone mission.",
+            "icon": "46deded520e8dae6fdfd9d1e199212206441e5a2",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796716936,
+            "globalPct": 3.2
+          },
+          {
+            "apiName": "HEATRAY_UNLOCKER",
+            "name": "Free of Charge",
+            "description": "Upgrade Neutron Sphere to Level 7.",
+            "icon": "46deded520e8dae6fdfd9d1e199212206441e5a2",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796718876,
+            "globalPct": 2.7
+          },
+          {
+            "apiName": "EXPLOSIONRADIUS_UNLOCKER",
+            "name": "Carpet Bomb",
+            "description": "Upgrade Flak to Level 7.",
+            "icon": "46deded520e8dae6fdfd9d1e199212206441e5a2",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796719274,
+            "globalPct": 2.5
+          },
+          {
+            "apiName": "BURNCHANCE_UNLOCKER",
+            "name": "Spectral Cluster",
+            "description": "Upgrade Prism to Level 5.",
+            "icon": "46deded520e8dae6fdfd9d1e199212206441e5a2",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796718960,
+            "globalPct": 2.5
+          },
+          {
+            "apiName": "BURNRATE_UNLOCKER",
+            "name": "Sunrise",
+            "description": "Upgrade Sunbolt to Level 5.",
+            "icon": "46deded520e8dae6fdfd9d1e199212206441e5a2",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796997666,
+            "globalPct": 2.3
+          },
+          {
+            "apiName": "DAMAGELASERSONIC_UNLOCKER",
+            "name": "Resonance Cascade",
+            "description": "Have a Laser and a Sonic weapon upgraded to Level 3 at the same time.",
+            "icon": "46deded520e8dae6fdfd9d1e199212206441e5a2",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796717295,
+            "globalPct": 3.3
+          },
+          {
+            "apiName": "DAMAGETHERMALEXPLOSIVE_UNLOCKER",
+            "name": "Flash Point",
+            "description": "Have an Explosive and a Thermal weapon upgraded to Level 3 at the same time.",
+            "icon": "46deded520e8dae6fdfd9d1e199212206441e5a2",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795223797,
+            "globalPct": 3.8
+          },
+          {
+            "apiName": "COMPLETE_STANDARD_NORMAL",
+            "name": "Skywatch Ascendant",
+            "description": "Complete Skywatch on Rookie difficulty.",
+            "icon": "46deded520e8dae6fdfd9d1e199212206441e5a2",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795224534,
+            "globalPct": 5
+          },
+          {
+            "apiName": "COMPLETE_STANDARD_HARD",
+            "name": "Skywatch Hero",
+            "description": "Complete Skywatch on Veteran difficulty.",
+            "icon": "46deded520e8dae6fdfd9d1e199212206441e5a2",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796719771,
+            "globalPct": 2.9
+          },
+          {
+            "apiName": "COMPLETE_STANDARD_VERYHARD",
+            "name": "Skywatch Legend",
+            "description": "Complete Skywatch on Guardian difficulty.",
+            "icon": "46deded520e8dae6fdfd9d1e199212206441e5a2",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 1.5
+          },
+          {
+            "apiName": "COMPLETE_ARENA_NORMAL",
+            "name": "LockZone Ascendant",
+            "description": "Complete LockZone on Rookie difficulty.",
+            "icon": "46deded520e8dae6fdfd9d1e199212206441e5a2",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796717689,
+            "globalPct": 2.8
+          },
+          {
+            "apiName": "COMPLETE_ARENA_HARD",
+            "name": "LockZone Hero",
+            "description": "Complete LockZone on Veteran difficulty.",
+            "icon": "46deded520e8dae6fdfd9d1e199212206441e5a2",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 1.3
+          },
+          {
+            "apiName": "COMPLETE_ARENA_VERYHARD",
+            "name": "LockZone Legend",
+            "description": "Complete LockZone on Guardian difficulty.",
+            "icon": "46deded520e8dae6fdfd9d1e199212206441e5a2",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 0.8
+          }
+        ]
+      }
+    },
+    {
       "appId": 34870,
       "name": "Sniper Ghost Warrior 2",
       "playtimeHours": 7.6,
@@ -221855,445 +222294,6 @@
             "unlocked": true,
             "unlockTime": 1670236893,
             "globalPct": 22.7
-          }
-        ]
-      }
-    },
-    {
-      "appId": 2278830,
-      "name": "GunSuit Guardians",
-      "playtimeHours": 7.3,
-      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/2278830/5455a8e4e5dcfe0a621d7fdcb86303fca3927c23.jpg",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/2278830/header.jpg",
-      "genres": [],
-      "playerModes": [],
-      "hardwareSupport": [],
-      "releaseDate": null,
-      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2278830/library_600x900_2x.jpg",
-      "libraryHeaderUrl": null,
-      "achievements": {
-        "total": 53,
-        "unlocked": 47,
-        "items": [
-          {
-            "apiName": "MEDIBOT_UNLOCKER",
-            "name": "Harmacist",
-            "description": "Collect 25 Medikits.",
-            "icon": "ef102d2956bdd243a5dc660c5d15c137a548566e",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1681483714,
-            "globalPct": 82.1
-          },
-          {
-            "apiName": "SPECIALDURATION_UNLOCKER",
-            "name": "Special Forces",
-            "description": "Use your Special Ability 10 times.",
-            "icon": "ef102d2956bdd243a5dc660c5d15c137a548566e",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1681484408,
-            "globalPct": 81.3
-          },
-          {
-            "apiName": "HULL_UNLOCKER",
-            "name": "Against the Tide",
-            "description": "Reach Wave 3.",
-            "icon": "ef102d2956bdd243a5dc660c5d15c137a548566e",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1681481809,
-            "globalPct": 97.7
-          },
-          {
-            "apiName": "LASER_UNLOCKER",
-            "name": "Just Getting Started",
-            "description": "Reach Level 10.",
-            "icon": "ef102d2956bdd243a5dc660c5d15c137a548566e",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1681481908,
-            "globalPct": 92.3
-          },
-          {
-            "apiName": "KNOCKBACK_UNLOCKER",
-            "name": "Defender of the Skies",
-            "description": "Kill 1,000 aliens.",
-            "icon": "ef102d2956bdd243a5dc660c5d15c137a548566e",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1681481932,
-            "globalPct": 94.6
-          },
-          {
-            "apiName": "BULLETSIZE_UNLOCKER",
-            "name": "Damage Waiver",
-            "description": "Upgrade Impact buff to Level 5.",
-            "icon": "ef102d2956bdd243a5dc660c5d15c137a548566e",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1681483824,
-            "globalPct": 78.1
-          },
-          {
-            "apiName": "WALL_UNLOCKER",
-            "name": "Tidal Wave",
-            "description": "Reach Wave 11.",
-            "icon": "ef102d2956bdd243a5dc660c5d15c137a548566e",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1681484315,
-            "globalPct": 77.8
-          },
-          {
-            "apiName": "PYRO_UNLOCKER",
-            "name": "Burning Ring of Fire",
-            "description": "Upgrade Heat Thrower to Level 5.",
-            "icon": "ef102d2956bdd243a5dc660c5d15c137a548566e",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1681486213,
-            "globalPct": 63.3
-          },
-          {
-            "apiName": "HANZO_UNLOCKER",
-            "name": "Afterburner",
-            "description": "Upgrade Thrusters to Level 3.",
-            "icon": "ef102d2956bdd243a5dc660c5d15c137a548566e",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1681485264,
-            "globalPct": 68.4
-          },
-          {
-            "apiName": "DRAGOON_UNLOCKER",
-            "name": "Law of Attraction",
-            "description": "Upgrade Magnet to Level 3.",
-            "icon": "ef102d2956bdd243a5dc660c5d15c137a548566e",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1681484988,
-            "globalPct": 70
-          },
-          {
-            "apiName": "TORNADOCANNONS_UNLOCKER",
-            "name": "Winging It",
-            "description": "Upgrade Wing Cannons to Level 3.",
-            "icon": "ef102d2956bdd243a5dc660c5d15c137a548566e",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1681481908,
-            "globalPct": 90.3
-          },
-          {
-            "apiName": "MINIGUN_UNLOCKER",
-            "name": "Bullet Train",
-            "description": "Upgrade Capacity to Level 5.",
-            "icon": "ef102d2956bdd243a5dc660c5d15c137a548566e",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1681485264,
-            "globalPct": 50.6
-          },
-          {
-            "apiName": "CAPACITY_UNLOCKER",
-            "name": "Big Shot",
-            "description": "Upgrade Bullet Size to Level 5.",
-            "icon": "ef102d2956bdd243a5dc660c5d15c137a548566e",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1681484675,
-            "globalPct": 60.3
-          },
-          {
-            "apiName": "RATTLER_UNLOCKER",
-            "name": "Enter the Dragoon",
-            "description": "Reach Level 20 using the Dragoon suit.",
-            "icon": "ef102d2956bdd243a5dc660c5d15c137a548566e",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1681489151,
-            "globalPct": 54.5
-          },
-          {
-            "apiName": "HEAT_THROWER_UNLOCKER",
-            "name": "Heat Wave",
-            "description": "Set 200 aliens on fire.",
-            "icon": "ef102d2956bdd243a5dc660c5d15c137a548566e",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1681484165,
-            "globalPct": 81.6
-          },
-          {
-            "apiName": "BOMB_UNLOCKER",
-            "name": "Day of the Tentacle",
-            "description": "Defeat an Incubator boss.",
-            "icon": "ef102d2956bdd243a5dc660c5d15c137a548566e",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1681483927,
-            "globalPct": 83.3
-          },
-          {
-            "apiName": "SONICCANNON_UNLOCKER",
-            "name": "Push Comes to Shove",
-            "description": "Upgrade Knockback to Level 5.",
-            "icon": "ef102d2956bdd243a5dc660c5d15c137a548566e",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1681487813,
-            "globalPct": 42.6
-          },
-          {
-            "apiName": "BULLETCLOUD_UNLOCKER",
-            "name": "Harder, Better, Blaster Stronger",
-            "description": "Upgrade Blaster to Level 5.",
-            "icon": "ef102d2956bdd243a5dc660c5d15c137a548566e",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1681482031,
-            "globalPct": 78
-          },
-          {
-            "apiName": "PHEROMONEGRENADE_UNLOCKER",
-            "name": "Ultimate Ninja",
-            "description": "Reach Level 10 using the Hanzo suit.",
-            "icon": "ef102d2956bdd243a5dc660c5d15c137a548566e",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1681485721,
-            "globalPct": 53.1
-          },
-          {
-            "apiName": "CONFLAGRATION_UNLOCKER",
-            "name": "Burning Ranger",
-            "description": "Reach Level 30 using the Emblazer suit.",
-            "icon": "ef102d2956bdd243a5dc660c5d15c137a548566e",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1693095498,
-            "globalPct": 27.5
-          },
-          {
-            "apiName": "POLARFLUX_UNLOCKER",
-            "name": "Skyward Hoard",
-            "description": "Collect 100,000 Gems.",
-            "icon": "ef102d2956bdd243a5dc660c5d15c137a548566e",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1724025985,
-            "globalPct": 20.1
-          },
-          {
-            "apiName": "NOMOVINGSHOOT_SUIT_UNLOCKER",
-            "name": "Sonic Boom Six",
-            "description": "Upgrade Sonic Cannon to Level 6.",
-            "icon": "ef102d2956bdd243a5dc660c5d15c137a548566e",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1693095919,
-            "globalPct": 20
-          },
-          {
-            "apiName": "NOMOVINGRELOAD_SUIT_UNLOCKER",
-            "name": "Siren Song",
-            "description": "Upgrade Siren to Level 7.",
-            "icon": "ef102d2956bdd243a5dc660c5d15c137a548566e",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1693128846,
-            "globalPct": 20.1
-          },
-          {
-            "apiName": "NEUTRONSPHERE_UNLOCKER",
-            "name": "Laser Blade",
-            "description": "Upgrade Laser to Level 7.",
-            "icon": "ef102d2956bdd243a5dc660c5d15c137a548566e",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1693095838,
-            "globalPct": 32.6
-          },
-          {
-            "apiName": "FLAK_UNLOCKER",
-            "name": "Sasha Smasher",
-            "description": "Upgrade Minigun to Level 7.",
-            "icon": "ef102d2956bdd243a5dc660c5d15c137a548566e",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1693096123,
-            "globalPct": 25.9
-          },
-          {
-            "apiName": "SIREN_UNLOCKER",
-            "name": "Tornado Siren",
-            "description": "Upgrade Tornado Cannons to Level 7.",
-            "icon": "ef102d2956bdd243a5dc660c5d15c137a548566e",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1693128519,
-            "globalPct": 26.5
-          },
-          {
-            "apiName": "INCENDIARYBOMBS_UNLOCKER",
-            "name": "Carpet Bomber",
-            "description": "Upgrade Bombs to Level 7.",
-            "icon": "ef102d2956bdd243a5dc660c5d15c137a548566e",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1693095651,
-            "globalPct": 29.9
-          },
-          {
-            "apiName": "ARENAMODE_UNLOCKER",
-            "name": "The Quick and the Dead",
-            "description": "Kill a boss within 30 seconds.",
-            "icon": "46deded520e8dae6fdfd9d1e199212206441e5a2",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795223430,
-            "globalPct": 5.1
-          },
-          {
-            "apiName": "ROCKETS_UNLOCKER",
-            "name": "Containment Breach",
-            "description": "Reach Wave 6 in LockZone mission.",
-            "icon": "46deded520e8dae6fdfd9d1e199212206441e5a2",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796716676,
-            "globalPct": 3.3
-          },
-          {
-            "apiName": "LASERARRAY_UNLOCKER",
-            "name": "Containment Collapse",
-            "description": "Reach Wave 11 in LockZone mission.",
-            "icon": "46deded520e8dae6fdfd9d1e199212206441e5a2",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796716936,
-            "globalPct": 3.2
-          },
-          {
-            "apiName": "HEATRAY_UNLOCKER",
-            "name": "Free of Charge",
-            "description": "Upgrade Neutron Sphere to Level 7.",
-            "icon": "46deded520e8dae6fdfd9d1e199212206441e5a2",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796718876,
-            "globalPct": 2.7
-          },
-          {
-            "apiName": "EXPLOSIONRADIUS_UNLOCKER",
-            "name": "Carpet Bomb",
-            "description": "Upgrade Flak to Level 7.",
-            "icon": "46deded520e8dae6fdfd9d1e199212206441e5a2",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796719274,
-            "globalPct": 2.5
-          },
-          {
-            "apiName": "BURNCHANCE_UNLOCKER",
-            "name": "Spectral Cluster",
-            "description": "Upgrade Prism to Level 5.",
-            "icon": "46deded520e8dae6fdfd9d1e199212206441e5a2",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796718960,
-            "globalPct": 2.5
-          },
-          {
-            "apiName": "BURNRATE_UNLOCKER",
-            "name": "Sunrise",
-            "description": "Upgrade Sunbolt to Level 5.",
-            "icon": "46deded520e8dae6fdfd9d1e199212206441e5a2",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 2.3
-          },
-          {
-            "apiName": "DAMAGELASERSONIC_UNLOCKER",
-            "name": "Resonance Cascade",
-            "description": "Have a Laser and a Sonic weapon upgraded to Level 3 at the same time.",
-            "icon": "46deded520e8dae6fdfd9d1e199212206441e5a2",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796717295,
-            "globalPct": 3.3
-          },
-          {
-            "apiName": "DAMAGETHERMALEXPLOSIVE_UNLOCKER",
-            "name": "Flash Point",
-            "description": "Have an Explosive and a Thermal weapon upgraded to Level 3 at the same time.",
-            "icon": "46deded520e8dae6fdfd9d1e199212206441e5a2",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795223797,
-            "globalPct": 3.8
-          },
-          {
-            "apiName": "COMPLETE_STANDARD_NORMAL",
-            "name": "Skywatch Ascendant",
-            "description": "Complete Skywatch on Rookie difficulty.",
-            "icon": "46deded520e8dae6fdfd9d1e199212206441e5a2",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795224534,
-            "globalPct": 5
-          },
-          {
-            "apiName": "COMPLETE_STANDARD_HARD",
-            "name": "Skywatch Hero",
-            "description": "Complete Skywatch on Veteran difficulty.",
-            "icon": "46deded520e8dae6fdfd9d1e199212206441e5a2",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796719771,
-            "globalPct": 2.9
-          },
-          {
-            "apiName": "COMPLETE_STANDARD_VERYHARD",
-            "name": "Skywatch Legend",
-            "description": "Complete Skywatch on Guardian difficulty.",
-            "icon": "46deded520e8dae6fdfd9d1e199212206441e5a2",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 1.5
-          },
-          {
-            "apiName": "COMPLETE_ARENA_NORMAL",
-            "name": "LockZone Ascendant",
-            "description": "Complete LockZone on Rookie difficulty.",
-            "icon": "46deded520e8dae6fdfd9d1e199212206441e5a2",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796717689,
-            "globalPct": 2.8
-          },
-          {
-            "apiName": "COMPLETE_ARENA_HARD",
-            "name": "LockZone Hero",
-            "description": "Complete LockZone on Veteran difficulty.",
-            "icon": "46deded520e8dae6fdfd9d1e199212206441e5a2",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 1.3
-          },
-          {
-            "apiName": "COMPLETE_ARENA_VERYHARD",
-            "name": "LockZone Legend",
-            "description": "Complete LockZone on Guardian difficulty.",
-            "icon": "46deded520e8dae6fdfd9d1e199212206441e5a2",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 0.8
           }
         ]
       }
@@ -390827,7 +390827,7 @@
       "dateAdded": 1640901859,
       "priority": 0,
       "name": "State of Decay: YOSE",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/329430/header.jpg?t=1741378961",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/329430/header.jpg?t=1796995028",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/329430/library_600x900_2x.jpg"
     },
     {
@@ -391557,8 +391557,8 @@
       "dateAdded": 1731439715,
       "priority": 0,
       "name": "s&box",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/590830/0f64b7e4f9628fdcff7e1f86696d08b9d280de5e/header.jpg?t=1796056025",
-      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/590830/7d121e621bffb32c87c64f45806867297e4e3d48/library_capsule_2x.jpg",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/590830/950e1a6fc78471d0e622e7f1c41ef2532b0e4ec3/header.jpg?t=1797004604",
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/590830/3d218db90a2d67b112bd2fbb5e498407b6c349b0/library_capsule_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/590830/aa0777505c9ed7daaa5c8257f6e98fd194cf3f8e/library_header_2x.jpg"
     },
     {
@@ -392211,7 +392211,7 @@
       "dateAdded": 1555281019,
       "priority": 381,
       "name": "Voxel Tycoon",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/732050/header.jpg",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/732050/header.jpg?t=1783208264",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/732050/library_600x900_2x.jpg"
     },
     {
@@ -392219,7 +392219,7 @@
       "dateAdded": 1509560660,
       "priority": 383,
       "name": "EMERGENCY 20",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/735280/header.jpg",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/735280/header.jpg?t=1667223561",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/735280/library_600x900_2x.jpg"
     },
     {
@@ -392236,14 +392236,14 @@
       "dateAdded": 1635094925,
       "priority": 0,
       "name": "Kingdom Workshop",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/741340/header.jpg"
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/741340/header.jpg?t=1634111960"
     },
     {
       "appId": 742300,
       "dateAdded": 1538501315,
       "priority": 392,
       "name": "Mega Man 11",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/742300/header.jpg",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/742300/header.jpg?t=1787717265",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/742300/library_600x900_2x.jpg"
     },
     {
@@ -392251,7 +392251,7 @@
       "dateAdded": 1560357191,
       "priority": 394,
       "name": "Duck Season PC",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/746510/header.jpg",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/746510/header.jpg?t=1667678098",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/746510/library_600x900_2x.jpg"
     },
     {
@@ -392259,7 +392259,7 @@
       "dateAdded": 1593087169,
       "priority": 0,
       "name": "Cloudpunk",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/746850/header.jpg",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/746850/header.jpg?t=1729027817",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/746850/library_600x900_2x.jpg"
     },
     {
@@ -392267,7 +392267,7 @@
       "dateAdded": 1617959696,
       "priority": 0,
       "name": "AWAY: The Survival Series",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/750200/header.jpg",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/750200/header.jpg?t=1739840210",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/750200/library_600x900_2x.jpg"
     },
     {
@@ -392275,7 +392275,7 @@
       "dateAdded": 1640607398,
       "priority": 0,
       "name": "Slice of Sea",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/750290/header.jpg",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/750290/header.jpg?t=1748509146",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/750290/library_600x900_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/750290/library_header.jpg"
     },
@@ -392284,7 +392284,7 @@
       "dateAdded": 1784476827,
       "priority": 0,
       "name": "Scientific project: Optic",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/752290/header.jpg",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/752290/15a499844e1f0eb4671c936382529e34f2b5da89/header.jpg?t=1786957747",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/752290/cd373376f2fd6f4acfe2ecb02fdf265bfbd39151/library_capsule_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/752290/15a499844e1f0eb4671c936382529e34f2b5da89/library_header_2x.jpg"
     },
@@ -392301,7 +392301,7 @@
       "dateAdded": 1592340823,
       "priority": 0,
       "name": "Outer Wilds",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/753640/079ae4a7ff4b5875adc5c63c4c0b84e5a3e6966b/header.jpg?t=1785424341",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/753640/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/753640/library_600x900_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/753640/cf6845ca2d307ea8da4af903f3596f521346839e/library_header_2x.jpg"
     },
@@ -393401,8 +393401,8 @@
       "priority": 0,
       "name": "Hollow Knight: Silksong",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1030300/header.jpg",
-      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/93637c34351160eaa7d7ff0cce69cb4312abb819/library_capsule_2x.jpg",
-      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/7f6e572bde792b139018cae5a361d91d5e1ad812/library_header_2x.jpg"
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/5a63944159e3d0bf21246b87faaaf87bed08ce36/library_capsule_2x.jpg",
+      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/825cc71ed73a41c2c172be2ed8c4d970838a4720/library_header_2x.jpg"
     },
     {
       "appId": 1033080,
@@ -394452,7 +394452,7 @@
       "dateAdded": 1601222979,
       "priority": 0,
       "name": "Bus World",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1193090/header.jpg",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1193090/header.jpg?t=1791114014",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1193090/library_600x900_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1193090/library_header_2x.jpg"
     },
@@ -394529,7 +394529,7 @@
       "dateAdded": 1706037081,
       "priority": 0,
       "name": "Enshrouded",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1203620/header.jpg",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1203620/731368301f231d622bd0b1e34afd2afcd86a1dcf/header.jpg?t=1796120795",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1203620/0f641453e3418029205a49c1960e5ae5cb1ce382/library_capsule_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1203620/7463bf9e7ae568705788f0d8091a54bb9dfaa3fe/library_header_2x.jpg"
     },
@@ -394538,7 +394538,7 @@
       "dateAdded": 1766148845,
       "priority": 0,
       "name": "Happy Game",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1206060/header.jpg",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1206060/header.jpg?t=1791539931",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1206060/library_600x900_2x.jpg"
     },
     {
@@ -396056,7 +396056,7 @@
       "name": "Killing Floor 3",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1430190/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1430190/4d1b8dc62bf7b2552aa182a88bf91903d585b902/library_capsule_2x.jpg",
-      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1430190/1eeb014e6ad8187a7cca67c8142feab0d023c320/library_header_2x.jpg"
+      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1430190/b5a1a3572edc75b4fce836fdb90b7180ce3a3326/library_header_2x.jpg"
     },
     {
       "appId": 1430760,

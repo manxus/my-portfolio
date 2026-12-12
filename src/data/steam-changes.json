@@ -1,6 +1,13 @@
 {
-  "generatedAt": "2026-12-11T12:05:26.233Z",
+  "generatedAt": "2026-12-12T12:15:07.685Z",
   "events": [
+    {
+      "appId": 1435790,
+      "name": "Escape Simulator",
+      "added": 18,
+      "total": 43,
+      "date": "2026-12-12"
+    },
     {
       "appId": 409720,
       "name": "BioShock 2: Legacy Edition",
@@ -133,20 +140,6 @@
       "added": 4,
       "total": 155,
       "date": "2026-09-15"
-    },
-    {
-      "appId": 218620,
-      "name": "PAYDAY 2",
-      "added": 14,
-      "total": 1342,
-      "date": "2026-09-12"
-    },
-    {
-      "appId": 3809940,
-      "name": "Drill Bird",
-      "added": 7,
-      "total": 20,
-      "date": "2026-09-12"
     }
   ]
 }
