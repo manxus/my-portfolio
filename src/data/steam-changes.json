@@ -1,6 +1,13 @@
 {
-  "generatedAt": "2026-12-13T10:03:53.257Z",
+  "generatedAt": "2026-12-15T16:31:43.676Z",
   "events": [
+    {
+      "appId": 1794680,
+      "name": "Vampire Survivors",
+      "added": 258,
+      "total": 501,
+      "date": "2026-12-15"
+    },
     {
       "appId": 1435790,
       "name": "Escape Simulator",
@@ -133,13 +140,6 @@
       "added": 5,
       "total": 170,
       "date": "2026-09-16"
-    },
-    {
-      "appId": 477160,
-      "name": "Human Fall Flat",
-      "added": 4,
-      "total": 155,
-      "date": "2026-09-15"
     }
   ]
 }
