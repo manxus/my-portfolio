@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T16:31:43.676Z",
+  "generatedAt": "2026-12-16T10:12:58.977Z",
   "events": [
     {
       "appId": 1794680,
@@ -133,13 +133,6 @@
       "added": 1,
       "total": 6,
       "date": "2026-09-26"
-    },
-    {
-      "appId": 1127500,
-      "name": "Mini Motorways",
-      "added": 5,
-      "total": 170,
-      "date": "2026-09-16"
     }
   ]
 }
