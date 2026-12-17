@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-12-16T10:12:58.963Z",
+  "fetchedAt": "2026-12-17T03:10:26.929Z",
   "profile": {
     "steamId": "76561198063836659",
     "personaName": "Manxus",
     "avatarUrl": "https://avatars.steamstatic.com/f2ae06c1a578e40f3ebaa08c64d69c726a6026f0_full.jpg",
     "profileUrl": "https://steamcommunity.com/id/manxuss/",
-    "lastLogoff": 1797388138
+    "lastLogoff": 1797428335
   },
   "games": [
     {
@@ -34792,7 +34792,7 @@
     {
       "appId": 1267910,
       "name": "Melvor Idle",
-      "playtimeHours": 231.5,
+      "playtimeHours": 231.6,
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/1267910/88eca64c662c128de095b4e452881398ac71969c.jpg",
       "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1267910/header.jpg?t=1718290779",
       "genres": [
@@ -39214,6 +39214,1829 @@
             "unlocked": true,
             "unlockTime": 1508598107,
             "globalPct": 15.3
+          }
+        ]
+      }
+    },
+    {
+      "appId": 1942280,
+      "name": "Brotato",
+      "playtimeHours": 157.9,
+      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/1942280/d9dfcab8f300a9548439f70bef7b5f4e53d0fc28.jpg",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1942280/f98281910016f8924be37cce3d4b119f5223a358/header.jpg?t=1775134848",
+      "genres": [
+        "Action",
+        "Casual",
+        "Indie",
+        "RPG"
+      ],
+      "playerModes": [
+        "Single-player",
+        "Multi-player",
+        "Co-op",
+        "Shared/Split Screen Co-op"
+      ],
+      "hardwareSupport": [
+        "Full controller support",
+        "Remote Play on TV",
+        "Remote Play Together"
+      ],
+      "releaseDate": "Jun 23, 2023",
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1942280/library_600x900_2x.jpg",
+      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1942280/f98281910016f8924be37cce3d4b119f5223a358/library_header_2x.jpg",
+      "achievements": {
+        "total": 200,
+        "unlocked": 197,
+        "items": [
+          {
+            "apiName": "chal_survivor_1",
+            "name": "Survivor 1",
+            "description": "Kill 300 enemies",
+            "icon": "27a9be454703c52dc7a98bddc7d8c4a49e643340",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1676750366,
+            "globalPct": 95.6
+          },
+          {
+            "apiName": "chal_survivor_2",
+            "name": "Survivor 2",
+            "description": "Kill 2000 enemies",
+            "icon": "27a9be454703c52dc7a98bddc7d8c4a49e643340",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1676751523,
+            "globalPct": 90.8
+          },
+          {
+            "apiName": "chal_survivor_3",
+            "name": "Survivor 3",
+            "description": "Kill 5000 enemies",
+            "icon": "27a9be454703c52dc7a98bddc7d8c4a49e643340",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1676753068,
+            "globalPct": 84.5
+          },
+          {
+            "apiName": "chal_survivor_4",
+            "name": "Survivor 4",
+            "description": "Kill 10000 enemies",
+            "icon": "27a9be454703c52dc7a98bddc7d8c4a49e643340",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1676814257,
+            "globalPct": 78
+          },
+          {
+            "apiName": "chal_survivor_5",
+            "name": "Survivor 5",
+            "description": "Kill 20000 enemies",
+            "icon": "27a9be454703c52dc7a98bddc7d8c4a49e643340",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1676831548,
+            "globalPct": 70.3
+          },
+          {
+            "apiName": "chal_difficulty_0",
+            "name": "Danger 0",
+            "description": "Win a run in Danger 0",
+            "icon": "c4f994ce0471cb82eedbcc9915db9d23658d54ce",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1676753708,
+            "globalPct": 73
+          },
+          {
+            "apiName": "chal_difficulty_1",
+            "name": "Danger 1",
+            "description": "Win a run in Danger 1",
+            "icon": "af550cdb800b54d1b7043052c2901851e0a10996",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1677158400,
+            "globalPct": 60.9
+          },
+          {
+            "apiName": "chal_difficulty_2",
+            "name": "Danger 2",
+            "description": "Win a run in Danger 2",
+            "icon": "f1402a4648bcb88755b5f205bab44f6e2bde02ad",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1679275019,
+            "globalPct": 54.6
+          },
+          {
+            "apiName": "chal_difficulty_3",
+            "name": "Danger 3",
+            "description": "Win a run in Danger 3",
+            "icon": "79868f35217f77d3b1707ef8159d17cf293a60c7",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1680557392,
+            "globalPct": 48.6
+          },
+          {
+            "apiName": "chal_difficulty_4",
+            "name": "Danger 4",
+            "description": "Win a run in Danger 4",
+            "icon": "07c13d9a69b3bc4befd2d8a3443d6d222813f354",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1680617327,
+            "globalPct": 42.1
+          },
+          {
+            "apiName": "chal_difficulty_5",
+            "name": "Danger 5",
+            "description": "Win a run in Danger 5",
+            "icon": "0080e6e8a4bc0122e58422372d019a7c949f6e8f",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1680723392,
+            "globalPct": 36.2
+          },
+          {
+            "apiName": "chal_gatherer_1",
+            "name": "Gatherer 1",
+            "description": "Collect 300 materials",
+            "icon": "5a6009548d75340b0276b75a2c4faf76d757a58b",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1676750442,
+            "globalPct": 95.2
+          },
+          {
+            "apiName": "chal_gatherer_2",
+            "name": "Gatherer 2",
+            "description": "Collect 2000 materials",
+            "icon": "5a6009548d75340b0276b75a2c4faf76d757a58b",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1676752289,
+            "globalPct": 88.1
+          },
+          {
+            "apiName": "chal_gatherer_3",
+            "name": "Gatherer 3",
+            "description": "Collect 5000 materials",
+            "icon": "5a6009548d75340b0276b75a2c4faf76d757a58b",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1676769121,
+            "globalPct": 80.7
+          },
+          {
+            "apiName": "chal_gatherer_4",
+            "name": "Gatherer 4",
+            "description": "Collect 10000 materials",
+            "icon": "5a6009548d75340b0276b75a2c4faf76d757a58b",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1676822376,
+            "globalPct": 74
+          },
+          {
+            "apiName": "chal_gatherer_5",
+            "name": "Gatherer 5",
+            "description": "Collect 20000 materials",
+            "icon": "5a6009548d75340b0276b75a2c4faf76d757a58b",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1676844382,
+            "globalPct": 65.6
+          },
+          {
+            "apiName": "chal_agriculture",
+            "name": "Agriculture",
+            "description": "Reach 200 Harvesting",
+            "icon": "403d49a26b6e3469983070f96a8a2daace96799c",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1677105736,
+            "globalPct": 46.3
+          },
+          {
+            "apiName": "chal_dying",
+            "name": "Dying",
+            "description": "Reach -5 HP Regeneration",
+            "icon": "7fa5e6afe61c1a0e79c978c16b09e7f0672e8ad8",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1676815512,
+            "globalPct": 49.5
+          },
+          {
+            "apiName": "chal_fast",
+            "name": "Fast",
+            "description": "Reach 50 % Speed",
+            "icon": "c518313a7b2f96de9d3806a2efdb9754a80e4a82",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1677157628,
+            "globalPct": 43.8
+          },
+          {
+            "apiName": "chal_hoarder",
+            "name": "Hoarder",
+            "description": "Hold 3000 materials",
+            "icon": "88df9ce2be65c04bd4fb8b0df103f921e03e7429",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1679186842,
+            "globalPct": 36.3
+          },
+          {
+            "apiName": "chal_lumberjack",
+            "name": "Lumberjack",
+            "description": "Kill 50 trees",
+            "icon": "8b4ee07972f4c5c550efde55536dd2c489ec533b",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1676752560,
+            "globalPct": 85.6
+          },
+          {
+            "apiName": "chal_medicine",
+            "name": "Medicine",
+            "description": "Heal 200 HP in one wave",
+            "icon": "d224fd35c23e67b99eb92e3448bfa7671b568869",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1677356214,
+            "globalPct": 61.6
+          },
+          {
+            "apiName": "chal_turrets",
+            "name": "Industrialization",
+            "description": "Get 5 turrets on the map simultaneously",
+            "icon": "036c7cb80c10d0e0662f60a9673dd14c481e8dd1",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1676822455,
+            "globalPct": 66.4
+          },
+          {
+            "apiName": "chal_hallucination",
+            "name": "Hallucination",
+            "description": "Reach 60 % Dodge",
+            "icon": "784c42678d9ebca5274c408026e074eb4a39cfe8",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1676999328,
+            "globalPct": 56.6
+          },
+          {
+            "apiName": "chal_brawler",
+            "name": "Brawler - Crash Zone",
+            "description": "Win a run with Brawler in Crash Zone",
+            "icon": "80428a1b4e279722db954ca69a8dd0bbf1e73e0b",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1680555600,
+            "globalPct": 31.4
+          },
+          {
+            "apiName": "chal_bull",
+            "name": "Bull - Crash Zone",
+            "description": "Win a run with Bull in Crash Zone",
+            "icon": "ae021d7ac176c173db7f69c23e3ca58be1c6269c",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1680460820,
+            "globalPct": 29.2
+          },
+          {
+            "apiName": "chal_chunky",
+            "name": "Chunky - Crash Zone",
+            "description": "Win a run with Chunky in Crash Zone",
+            "icon": "c9800266d2ede1023085894b8fe5060b5878ef7e",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1681132831,
+            "globalPct": 21.6
+          },
+          {
+            "apiName": "chal_demon",
+            "name": "Demon - Crash Zone",
+            "description": "Win a run with Demon in Crash Zone",
+            "icon": "c1869cfdf506347f02058e5b59e286a59e2e1422",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1680880948,
+            "globalPct": 17.1
+          },
+          {
+            "apiName": "chal_doctor",
+            "name": "Doctor - Crash Zone",
+            "description": "Win a run with Doctor in Crash Zone",
+            "icon": "c8830ba89c87777f4a3d807e6cbb72fda91da34b",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1680203966,
+            "globalPct": 23.9
+          },
+          {
+            "apiName": "chal_engineer",
+            "name": "Engineer - Crash Zone",
+            "description": "Win a run with Engineer in Crash Zone",
+            "icon": "f3ab4a3062e904f288dccdcc989724f42f9b3883",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1679409523,
+            "globalPct": 33.2
+          },
+          {
+            "apiName": "chal_entrepreneur",
+            "name": "Entrepreneur - Crash Zone",
+            "description": "Win a run with Entrepreneur in Crash Zone",
+            "icon": "91e9bbf60b63180f3002dbfbb684d68b6c9ef7f4",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1680878779,
+            "globalPct": 15.5
+          },
+          {
+            "apiName": "chal_explorer",
+            "name": "Explorer - Crash Zone",
+            "description": "Win a run with Explorer in Crash Zone",
+            "icon": "51bea9355a83efc6b25b2648c74dffbaa7a599b2",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1681065352,
+            "globalPct": 18.9
+          },
+          {
+            "apiName": "chal_farmer",
+            "name": "Farmer - Crash Zone",
+            "description": "Win a run with Farmer in Crash Zone",
+            "icon": "8922449e756e173b87f00b5e96ad7fb3113a672c",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1679346286,
+            "globalPct": 16.9
+          },
+          {
+            "apiName": "chal_ghost",
+            "name": "Ghost - Crash Zone",
+            "description": "Win a run with Ghost in Crash Zone",
+            "icon": "c2f38ae68b35fd9e74da69ed44aaf62155c5bb91",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1677105834,
+            "globalPct": 26.7
+          },
+          {
+            "apiName": "chal_gladiator",
+            "name": "Gladiator - Crash Zone",
+            "description": "Win a run with Gladiator in Crash Zone",
+            "icon": "d57befbadaa84a7f0f6e0e4b283a368a21eb2a32",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1680980932,
+            "globalPct": 18
+          },
+          {
+            "apiName": "chal_knight",
+            "name": "Knight - Crash Zone",
+            "description": "Win a run with Knight in Crash Zone",
+            "icon": "4b7097cb9dbd947e23136fed6b558af3dcbbbe7b",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1680778605,
+            "globalPct": 20.1
+          },
+          {
+            "apiName": "chal_loud",
+            "name": "Loud - Crash Zone",
+            "description": "Win a run with Loud in Crash Zone",
+            "icon": "3d7776136898b8087e30d804b6dbb51c332e6db5",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1680557392,
+            "globalPct": 26.1
+          },
+          {
+            "apiName": "chal_lucky",
+            "name": "Lucky - Crash Zone",
+            "description": "Win a run with Lucky in Crash Zone",
+            "icon": "13a43028492a46988c77891f34bee39e85382bb6",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1676844504,
+            "globalPct": 27.2
+          },
+          {
+            "apiName": "chal_mage",
+            "name": "Mage - Crash Zone",
+            "description": "Win a run with Mage in Crash Zone",
+            "icon": "9ddb9b80995b714b453ae515f520f6432958c4db",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1679871066,
+            "globalPct": 30.6
+          },
+          {
+            "apiName": "chal_masochist",
+            "name": "Masochist - Crash Zone",
+            "description": "Win a run with Masochist in Crash Zone",
+            "icon": "8e98a965ff13fc0f6815adff505de06ff78407a8",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1680617325,
+            "globalPct": 19.4
+          },
+          {
+            "apiName": "chal_multitasker",
+            "name": "Multitasker - Crash Zone",
+            "description": "Win a run with Multitasker in Crash Zone",
+            "icon": "826703a137b6b7713b26d4cb6b08c3c814040b33",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1679924468,
+            "globalPct": 27.8
+          },
+          {
+            "apiName": "chal_mutant",
+            "name": "Mutant - Crash Zone",
+            "description": "Win a run with Mutant in Crash Zone",
+            "icon": "3bbe01b7a73cb0dd7596d7e6e2ceb656fdb98c47",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1676753708,
+            "globalPct": 24.6
+          },
+          {
+            "apiName": "chal_old",
+            "name": "Old - Crash Zone",
+            "description": "Win a run with Old in Crash Zone",
+            "icon": "85c83c60e36e333514e4ab30002f2fec06c6eba0",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1680807634,
+            "globalPct": 23
+          },
+          {
+            "apiName": "chal_one_arm",
+            "name": "One-Armed - Crash Zone",
+            "description": "Win a run with One-Armed in Crash Zone",
+            "icon": "8321b46efb8b74a832190f39f8d628253b86cefd",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1680520530,
+            "globalPct": 22.1
+          },
+          {
+            "apiName": "chal_pacifist",
+            "name": "Pacifist - Crash Zone",
+            "description": "Win a run with Pacifist in Crash Zone",
+            "icon": "af7292d5d270767c43eb422f9c5d9edd5e75e28e",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1680805702,
+            "globalPct": 21.3
+          },
+          {
+            "apiName": "chal_ranger",
+            "name": "Ranger - Crash Zone",
+            "description": "Win a run with Ranger in Crash Zone",
+            "icon": "c44b18c334c3978f5f95b9e93e86810c371bb813",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1680796241,
+            "globalPct": 38.3
+          },
+          {
+            "apiName": "chal_saver",
+            "name": "Saver - Crash Zone",
+            "description": "Win a run with Saver in Crash Zone",
+            "icon": "040a52e395b8fee12e33e3134cfda6aa0a063adb",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1679187333,
+            "globalPct": 18.1
+          },
+          {
+            "apiName": "chal_sick",
+            "name": "Sick - Crash Zone",
+            "description": "Win a run with Sick in Crash Zone",
+            "icon": "f79bc108428d6a80ab929fc7dc36a6c31969113b",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1681131027,
+            "globalPct": 16.2
+          },
+          {
+            "apiName": "chal_soldier",
+            "name": "Soldier - Crash Zone",
+            "description": "Win a run with Soldier in Crash Zone",
+            "icon": "d3d2c1416b9dde571c31372a234f9dda287fb472",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1680437605,
+            "globalPct": 21.9
+          },
+          {
+            "apiName": "chal_speedy",
+            "name": "Speedy - Crash Zone",
+            "description": "Win a run with Speedy in Crash Zone",
+            "icon": "0f08b7f1e52bc67976967dad807aa1b5a39b001e",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1679275018,
+            "globalPct": 16.6
+          },
+          {
+            "apiName": "chal_well_rounded",
+            "name": "Well-Rounded - Crash Zone",
+            "description": "Win a run with Well-Rounded in Crash Zone",
+            "icon": "64641273e7e9418b11765a609dbc59f452298e4a",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1677158400,
+            "globalPct": 36.9
+          },
+          {
+            "apiName": "chal_wildling",
+            "name": "Wildling - Crash Zone",
+            "description": "Win a run with Wildling in Crash Zone",
+            "icon": "2bc52ed4f99255f29d57072d4db11712dacbe548",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1680177503,
+            "globalPct": 18.7
+          },
+          {
+            "apiName": "chal_rookie",
+            "name": "Rookie",
+            "description": "Die for the first time",
+            "icon": "ac20c0c1ebd29ab81976921ff53506e044db2944",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1676750846,
+            "globalPct": 93.4
+          },
+          {
+            "apiName": "chal_crazy",
+            "name": "Crazy - Crash Zone",
+            "description": "Win a run with Crazy in Crash Zone",
+            "icon": "742b00832bf1fff0f996e10b8c021c91a34deaab",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1680803848,
+            "globalPct": 26.8
+          },
+          {
+            "apiName": "chal_generalist",
+            "name": "Generalist - Crash Zone",
+            "description": "Win a run with Generalist in Crash Zone",
+            "icon": "2495a1b0364938317a787ee83cba029d73a7e7aa",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1679928206,
+            "globalPct": 19.4
+          },
+          {
+            "apiName": "chal_artificer",
+            "name": "Artificer - Crash Zone",
+            "description": "Win a run with Artificer in Crash Zone",
+            "icon": "e5f20b5c0bec67bbd20621a9187e541f2b8a5b37",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1681074231,
+            "globalPct": 18
+          },
+          {
+            "apiName": "chal_hunter",
+            "name": "Hunter - Crash Zone",
+            "description": "Win a run with Hunter in Crash Zone",
+            "icon": "31075098375cf2c16dc610ebe47ba239a1ca52be",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1680115300,
+            "globalPct": 17.3
+          },
+          {
+            "apiName": "chal_fireworks",
+            "name": "Fireworks",
+            "description": "Kill 15 enemies with a single explosion",
+            "icon": "4bc64756f01bdce3e81f16d8415df7ab1ccf2084",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1677180540,
+            "globalPct": 57.7
+          },
+          {
+            "apiName": "chal_perfect_vision",
+            "name": "Perfect Vision",
+            "description": "Reach 300 Range",
+            "icon": "2a0717ada7db265529946cff8b13fd3ad9e5fcb4",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1676886737,
+            "globalPct": 43.9
+          },
+          {
+            "apiName": "chal_recycling",
+            "name": "Recycling",
+            "description": "Recycle 12 weapons during a run",
+            "icon": "9792e957f4c175b01253718d4d610613c3869a39",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1677157561,
+            "globalPct": 28.7
+          },
+          {
+            "apiName": "chal_slow",
+            "name": "Slow",
+            "description": "Reach -20 % Speed",
+            "icon": "13c1c123d00bfad8206847a0f2b838e9bd838680",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1676998625,
+            "globalPct": 39.5
+          },
+          {
+            "apiName": "chal_arms_dealer",
+            "name": "Arms Dealer - Crash Zone",
+            "description": "Win a run with Arms Dealer in Crash Zone",
+            "icon": "00548dd46e6a5f7f70dd002de23f2a433aebef0d",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1681082178,
+            "globalPct": 11.9
+          },
+          {
+            "apiName": "chal_streamer",
+            "name": "Streamer - Crash Zone",
+            "description": "Win a run with Streamer in Crash Zone",
+            "icon": "d1732e9a08b44f37dc033c57dcca33e735447d2b",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1681071857,
+            "globalPct": 14
+          },
+          {
+            "apiName": "chal_advanced_technology",
+            "name": "Advanced Technology",
+            "description": "Reach 10 Ranged Damage and get 3 structures at the same time",
+            "icon": "c8cfa983daba6e69d10272674e2a8121924239a1",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1677007123,
+            "globalPct": 56
+          },
+          {
+            "apiName": "chal_giant_slayer",
+            "name": "Giant Slayer",
+            "description": "Kill a boss or an elite in less than 15 seconds",
+            "icon": "5144fd03852971d413ba43489c21a6499a4784a2",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1677158400,
+            "globalPct": 49.1
+          },
+          {
+            "apiName": "chal_hungry",
+            "name": "Hungry",
+            "description": "Pick up 20 consumables during a run",
+            "icon": "235ff52a1d8a867fbbab502840c723d76daa1edc",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1676750533,
+            "globalPct": 88.1
+          },
+          {
+            "apiName": "chal_robust",
+            "name": "Robust",
+            "description": "Reach 100 Max HP",
+            "icon": "aafedcd7001f5150218925a485844e2b041089a3",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1676815918,
+            "globalPct": 58.2
+          },
+          {
+            "apiName": "chal_cyborg",
+            "name": "Cyborg - Crash Zone",
+            "description": "Win a run with Cyborg in Crash Zone",
+            "icon": "d7b31cd675c843a865fca1f5206d87a579b7360d",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1679500141,
+            "globalPct": 20.4
+          },
+          {
+            "apiName": "chal_glutton",
+            "name": "Glutton - Crash Zone",
+            "description": "Win a run with Glutton in Crash Zone",
+            "icon": "9f06ca5de2afa7c121bcb9a264bdeeee7a136c0f",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1681075939,
+            "globalPct": 15.6
+          },
+          {
+            "apiName": "chal_jack",
+            "name": "Jack - Crash Zone",
+            "description": "Win a run with Jack in Crash Zone",
+            "icon": "d85d051322c2803a00423e8827baca23fae341ab",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1681123713,
+            "globalPct": 13
+          },
+          {
+            "apiName": "chal_lich",
+            "name": "Lich - Crash Zone",
+            "description": "Win a run with Lich in Crash Zone",
+            "icon": "97c1b8aec66937de49642b67a846ce5181f47b58",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1679530747,
+            "globalPct": 20.7
+          },
+          {
+            "apiName": "chal_baited",
+            "name": "Baited",
+            "description": "Get 2 Bait during a run",
+            "icon": "d26901759da4f00e35287435d6df8508e9010bfe",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1687559676,
+            "globalPct": 45.2
+          },
+          {
+            "apiName": "chal_forest",
+            "name": "Forest",
+            "description": "Finish a wave with 10 or more living trees",
+            "icon": "39a5fb94672f65990e4e0118dcc9b1be03612085",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1687560361,
+            "globalPct": 19.6
+          },
+          {
+            "apiName": "chal_bourgeoisie",
+            "name": "Bourgeoisie",
+            "description": "Get 3 tier IV weapons at once",
+            "icon": "91aa74266f75fb2e72b176d849a00362ea72cf1b",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1687559580,
+            "globalPct": 65.4
+          },
+          {
+            "apiName": "chal_student",
+            "name": "Student",
+            "description": "Reach level 20",
+            "icon": "27aaf83293d10297c7b8864ca1fb3ce20b9098e7",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1687560051,
+            "globalPct": 70.1
+          },
+          {
+            "apiName": "chal_reckless",
+            "name": "Reckless",
+            "description": "Finish a wave with 1 HP",
+            "icon": "cb52cef4a070741b4e9659a6aba8aae753773b99",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1687560458,
+            "globalPct": 39.6
+          },
+          {
+            "apiName": "chal_scavenger",
+            "name": "Scavenger",
+            "description": "Get 10 different tier I items during a run",
+            "icon": "e21b25485c503c224ca790483fe4d92bd1612c19",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1687559202,
+            "globalPct": 74.7
+          },
+          {
+            "apiName": "chal_apprentice",
+            "name": "Apprentice - Crash Zone",
+            "description": "Win a run with Apprentice in Crash Zone",
+            "icon": "592c89eda683293359346d9bc5d1a1af66944001",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1687900420,
+            "globalPct": 15.4
+          },
+          {
+            "apiName": "chal_cryptid",
+            "name": "Cryptid - Crash Zone",
+            "description": "Win a run with Cryptid in Crash Zone",
+            "icon": "53d03b27f461e2835182316c87ef50a695e3da88",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1687985468,
+            "globalPct": 11
+          },
+          {
+            "apiName": "chal_fisherman",
+            "name": "Fisherman - Crash Zone",
+            "description": "Win a run with Fisherman in Crash Zone",
+            "icon": "20fb9e5db8738aed05bc7a4393f537ab255a8926",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1687988277,
+            "globalPct": 12.9
+          },
+          {
+            "apiName": "chal_golem",
+            "name": "Golem - Crash Zone",
+            "description": "Win a run with Golem in Crash Zone",
+            "icon": "5699dfca592afb6f8f4a04f1d0c63bea74cca9df",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1687897946,
+            "globalPct": 14
+          },
+          {
+            "apiName": "chal_king",
+            "name": "King - Crash Zone",
+            "description": "Win a run with King in Crash Zone",
+            "icon": "2372760e6e3b633da4111876330ae14f2db80b6a",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1687881448,
+            "globalPct": 22.7
+          },
+          {
+            "apiName": "chal_renegade",
+            "name": "Renegade - Crash Zone",
+            "description": "Win a run with Renegade in Crash Zone",
+            "icon": "8a7262160df8a7d72235febd7b232798314312d2",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1687730388,
+            "globalPct": 16.1
+          },
+          {
+            "apiName": "chal_vampire",
+            "name": "Vampire - Crash Zone",
+            "description": "Win a run with Vampire in Crash Zone",
+            "icon": "30757a36eabd34b43a6e60c9db9f766c7d68c51f",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1754590828,
+            "globalPct": 7.7
+          },
+          {
+            "apiName": "chal_vagabond",
+            "name": "Vagabond - Crash Zone",
+            "description": "Win a run with Vagabond in Crash Zone",
+            "icon": "6671888624539605ef878729233323e62079c6e2",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1754584059,
+            "globalPct": 7.5
+          },
+          {
+            "apiName": "chal_baby",
+            "name": "Baby - Crash Zone",
+            "description": "Win a run with Baby in Crash Zone",
+            "icon": "75c8652932b92fd4a18af4d9329eec2fdf782226",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1752325673,
+            "globalPct": 10.4
+          },
+          {
+            "apiName": "chal_blood_drinker",
+            "name": "Blood Drinker",
+            "description": "Reach 40 % Life Steal",
+            "icon": "10f2cb964ddc4a1406f2bd04c26dc2a96fc7368f",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1750878666,
+            "globalPct": 24.5
+          },
+          {
+            "apiName": "chal_experimentation",
+            "name": "Experimentation",
+            "description": "Have 6 different weapons at once",
+            "icon": "a897188f49e06e54ca4aeb234602513a9153a2f0",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1750792847,
+            "globalPct": 43.1
+          },
+          {
+            "apiName": "chal_fast_learner",
+            "name": "Fast Learner",
+            "description": "Reach level 10 before wave 6",
+            "icon": "1273ddb2cd85bc0041020209e1ccba3f201e33b2",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1750780112,
+            "globalPct": 25.5
+          },
+          {
+            "apiName": "chal_magic_and_machinery",
+            "name": "Magic and Machinery",
+            "description": "Reach 10 Elemental Damage and get 3 structures at the same time",
+            "icon": "885d493e3ce09f35b0c647f5ab66f0eda2ad1b11",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1750794200,
+            "globalPct": 36.1
+          },
+          {
+            "apiName": "chal_technomage",
+            "name": "Technomage - Crash Zone",
+            "description": "Win a run with Technomage in Crash Zone",
+            "icon": "81bb82765170391a11ee31d011da57cae09e00c6",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1754588570,
+            "globalPct": 11
+          },
+          {
+            "apiName": "chal_barbecue",
+            "name": "Barbecue",
+            "description": "Have at least 25 enemies burning at the same time",
+            "icon": "90b1f525f31f59aefca6d7adfa36781fd9d82099",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1752325588,
+            "globalPct": 18
+          },
+          {
+            "apiName": "chal_blind_greed",
+            "name": "Blind Greed",
+            "description": "Reach 100 % Pickup Range",
+            "icon": "60705eb8f220f2da61c175779bbcde92d2000579",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1751143300,
+            "globalPct": 18.4
+          },
+          {
+            "apiName": "chal_buccaneer",
+            "name": "Buccaneer - Crash Zone",
+            "description": "Win a run with Buccaneer in Crash Zone",
+            "icon": "4d65b6a2d3cc24d9af0cd6471b3ef442e70f27e6",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1754778795,
+            "globalPct": 5.6
+          },
+          {
+            "apiName": "chal_builder",
+            "name": "Builder - Crash Zone",
+            "description": "Win a run with Builder in Crash Zone",
+            "icon": "db736589042f209b43bed9f436c6d5c34071f568",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1754662247,
+            "globalPct": 6.8
+          },
+          {
+            "apiName": "chal_captain",
+            "name": "Captain - Crash Zone",
+            "description": "Win a run with Captain in Crash Zone",
+            "icon": "c4b20ba81b8c45b869af57f2d7c4c64f089c89f9",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1754664137,
+            "globalPct": 4.9
+          },
+          {
+            "apiName": "chal_cautious",
+            "name": "Cautious",
+            "description": "Kill 1000 enemies that are more than 700 range away from you",
+            "icon": "16df32f14160c50de41802664cc65a595c479a55",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1750881396,
+            "globalPct": 21.2
+          },
+          {
+            "apiName": "chal_chef",
+            "name": "Chef - Crash Zone",
+            "description": "Win a run with Chef in Crash Zone",
+            "icon": "d060c106f5cd81e96af3bc4e1cea7c2b6359427f",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1754678983,
+            "globalPct": 4.7
+          },
+          {
+            "apiName": "chal_creature",
+            "name": "Creature - Crash Zone",
+            "description": "Win a run with Creature in Crash Zone",
+            "icon": "7021ae1d9acd60427e6841a2261689c6a50477e5",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1754673732,
+            "globalPct": 7.4
+          },
+          {
+            "apiName": "chal_curious",
+            "name": "Curious - Crash Zone",
+            "description": "Win a run with Curious in Crash Zone",
+            "icon": "e9a44ee4716194ff7299bad456739e1c86bd1caa",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1754646696,
+            "globalPct": 5.2
+          },
+          {
+            "apiName": "chal_diver",
+            "name": "Diver - Crash Zone",
+            "description": "Win a run with Diver in Crash Zone",
+            "icon": "ffbdcbfb46e1a04ef762bf22410d442baf807862",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1754747026,
+            "globalPct": 5.1
+          },
+          {
+            "apiName": "chal_druid",
+            "name": "Druid - Crash Zone",
+            "description": "Win a run with Druid in Crash Zone",
+            "icon": "e550ec7db1b7d2bea7637cdc531942308b21c3d2",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1754690565,
+            "globalPct": 5.4
+          },
+          {
+            "apiName": "chal_dwarf",
+            "name": "Dwarf - Crash Zone",
+            "description": "Win a run with Dwarf in Crash Zone",
+            "icon": "49d28589d3906103e6f9f7704a302c851ed641ae",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1754693604,
+            "globalPct": 4.6
+          },
+          {
+            "apiName": "chal_gangster",
+            "name": "Gangster - Crash Zone",
+            "description": "Win a run with Gangster in Crash Zone",
+            "icon": "20c399c9377fa1cc1126821a9a113f25a9ca30c7",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1754695706,
+            "globalPct": 4.8
+          },
+          {
+            "apiName": "chal_herbalist",
+            "name": "Herbalist",
+            "description": "Collect 250 consumables by the end of wave 20",
+            "icon": "f2a182cab2f75225386f8b03a2f7a7aca40d9fd2",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1750881233,
+            "globalPct": 16.5
+          },
+          {
+            "apiName": "chal_hiker",
+            "name": "Hiker - Crash Zone",
+            "description": "Win a run with Hiker in Crash Zone",
+            "icon": "31623561e2fcd6078fb5e449365043f02d9f2931",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1754749014,
+            "globalPct": 4.9
+          },
+          {
+            "apiName": "chal_ogre",
+            "name": "Ogre - Crash Zone",
+            "description": "Win a run with Ogre in Crash Zone",
+            "icon": "9d7caaac179eae1d420ac621d0a5c12885e7f09c",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1754782814,
+            "globalPct": 5.4
+          },
+          {
+            "apiName": "chal_overkill",
+            "name": "Overkill",
+            "description": "Deal 1000 damage to an enemy in a single hit",
+            "icon": "4da1da5be36d3dcb7cbb90d4dd24619e8775cafb",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1751144674,
+            "globalPct": 19.2
+          },
+          {
+            "apiName": "chal_romantic",
+            "name": "Romantic - Crash Zone",
+            "description": "Win a run with Romantic in Crash Zone",
+            "icon": "82eff09ea36640623c5d69d08d24c06a37378cc2",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1754826213,
+            "globalPct": 4.5
+          },
+          {
+            "apiName": "chal_sailor",
+            "name": "Sailor - Crash Zone",
+            "description": "Win a run with Sailor in Crash Zone",
+            "icon": "8471337fb970be03ef0fff4e81e2882c569808e3",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1754608923,
+            "globalPct": 6.5
+          },
+          {
+            "apiName": "chal_smelly_feet",
+            "name": "Smelly Feet",
+            "description": "Walk a total of 20000 steps",
+            "icon": "d1316b38489701daf44fd3d750085305859e57d2",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1752187056,
+            "globalPct": 18.3
+          },
+          {
+            "apiName": "chal_uncorrupted",
+            "name": "Uncorrupted",
+            "description": "Finish a run with 0 Curse",
+            "icon": "e39751bab7def49ed79282a17a54d7f2291b6b7a",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1752187056,
+            "globalPct": 11.5
+          },
+          {
+            "apiName": "chal_unlucky",
+            "name": "Unlucky",
+            "description": "Reroll 10 times in a single shop",
+            "icon": "694683372c031ee6445bac8bec7768bf34e57090",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1750881566,
+            "globalPct": 17.7
+          },
+          {
+            "apiName": "chal_unstoppable_force",
+            "name": "Unstoppable Force",
+            "description": "Hit at least 25 enemies with a single melee attack",
+            "icon": "b1e6b688acba2c931beee99290078173d848f0e5",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1751144023,
+            "globalPct": 13.9
+          },
+          {
+            "apiName": "chal_well_rounded_abyss",
+            "name": "Well-Rounded - The Abyss",
+            "description": "Win a run with Well-Rounded in The Abyss",
+            "icon": "348e7713e009ec5163736ee28119fcea502350e8",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1750626455,
+            "globalPct": 5.7
+          },
+          {
+            "apiName": "chal_brawler_abyss",
+            "name": "Brawler - The Abyss",
+            "description": "Win a run with Brawler in The Abyss",
+            "icon": "5d66be926cf5a09a3dc1eaefb95562970b1270d9",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1752187056,
+            "globalPct": 5.5
+          },
+          {
+            "apiName": "chal_crazy_abyss",
+            "name": "Crazy - The Abyss",
+            "description": "Win a run with Crazy in The Abyss",
+            "icon": "bdb94853fe1cd68554fbfa593e385b72504b6d56",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1752234978,
+            "globalPct": 5
+          },
+          {
+            "apiName": "chal_ranger_abyss",
+            "name": "Ranger - The Abyss",
+            "description": "Win a run with Ranger in The Abyss",
+            "icon": "7868803e77b2aa456ff4ca07029fd2e071e81077",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1754829808,
+            "globalPct": 5.7
+          },
+          {
+            "apiName": "chal_mage_abyss",
+            "name": "Mage - The Abyss",
+            "description": "Win a run with Mage in The Abyss",
+            "icon": "7c137f698df724b83640368cd9b073782f1ba2ac",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1754855205,
+            "globalPct": 5.8
+          },
+          {
+            "apiName": "chal_chunky_abyss",
+            "name": "Chunky - The Abyss",
+            "description": "Win a run with Chunky in The Abyss",
+            "icon": "36a129883baac159f7fb3fe255898dc1ca90dbce",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1754858164,
+            "globalPct": 4.6
+          },
+          {
+            "apiName": "chal_old_abyss",
+            "name": "Old - The Abyss",
+            "description": "Win a run with Old in The Abyss",
+            "icon": "e5eda9de9306604bcff639c5e884c90f9fe52a7a",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1754940270,
+            "globalPct": 4.4
+          },
+          {
+            "apiName": "chal_lucky_abyss",
+            "name": "Lucky - The Abyss",
+            "description": "Win a run with Lucky in The Abyss",
+            "icon": "280fa4e73cb24b5bd970c4b699ddd3bd80e3cd57",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1754942901,
+            "globalPct": 5.8
+          },
+          {
+            "apiName": "chal_mutant_abyss",
+            "name": "Mutant - The Abyss",
+            "description": "Win a run with Mutant in The Abyss",
+            "icon": "98d7a41e5b9dba43606a57b4972f687f28be6c46",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1750781766,
+            "globalPct": 5.1
+          },
+          {
+            "apiName": "chal_generalist_abyss",
+            "name": "Generalist - The Abyss",
+            "description": "Win a run with Generalist in The Abyss",
+            "icon": "b035fc719becdf4c296b87f5d307ef028264b129",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1755027936,
+            "globalPct": 4.1
+          },
+          {
+            "apiName": "chal_loud_abyss",
+            "name": "Loud - The Abyss",
+            "description": "Win a run with Loud in The Abyss",
+            "icon": "f9f990cabfe046b7ccd3639d6e058b4b615c653e",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1755037079,
+            "globalPct": 5.4
+          },
+          {
+            "apiName": "chal_multitasker_abyss",
+            "name": "Multitasker - The Abyss",
+            "description": "Win a run with Multitasker in The Abyss",
+            "icon": "9ab485785e99a9629440da2e39c7b75b98401ee1",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1755039140,
+            "globalPct": 5
+          },
+          {
+            "apiName": "chal_wildling_abyss",
+            "name": "Wildling - The Abyss",
+            "description": "Win a run with Wildling in The Abyss",
+            "icon": "c5685b8f5f174b590bcb021d5dce3ac50a87c82f",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1755100950,
+            "globalPct": 3.9
+          },
+          {
+            "apiName": "chal_pacifist_abyss",
+            "name": "Pacifist - The Abyss",
+            "description": "Win a run with Pacifist in The Abyss",
+            "icon": "87486cc426d30c0a77530873ef28542bc75fe970",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1755106536,
+            "globalPct": 4.2
+          },
+          {
+            "apiName": "chal_gladiator_abyss",
+            "name": "Gladiator - The Abyss",
+            "description": "Win a run with Gladiator in The Abyss",
+            "icon": "0317f27c4a4010a2d13b7eb4b42a69e1b9d96299",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1755112957,
+            "globalPct": 3.9
+          },
+          {
+            "apiName": "chal_saver_abyss",
+            "name": "Saver - The Abyss",
+            "description": "Win a run with Saver in The Abyss",
+            "icon": "c2761c358d09cd07400940262d626a2f422fed4d",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1755115869,
+            "globalPct": 4
+          },
+          {
+            "apiName": "chal_sick_abyss",
+            "name": "Sick - The Abyss",
+            "description": "Win a run with Sick in The Abyss",
+            "icon": "c151c6dfea42b7c49c11555c4d0e9a8d170124e0",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1755203587,
+            "globalPct": 3.9
+          },
+          {
+            "apiName": "chal_farmer_abyss",
+            "name": "Farmer - The Abyss",
+            "description": "Win a run with Farmer in The Abyss",
+            "icon": "067360002645b72e8a00b3485516c04b87918dd0",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1755257653,
+            "globalPct": 4.5
+          },
+          {
+            "apiName": "chal_ghost_abyss",
+            "name": "Ghost - The Abyss",
+            "description": "Win a run with Ghost in The Abyss",
+            "icon": "62aaef5f976abe94e1de22adee7e05aab88c8aef",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1755260247,
+            "globalPct": 4.9
+          },
+          {
+            "apiName": "chal_speedy_abyss",
+            "name": "Speedy - The Abyss",
+            "description": "Win a run with Speedy in The Abyss",
+            "icon": "18caec5a796b67eef6e7aca9b0c4e58bc215d85b",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1755285956,
+            "globalPct": 4.1
+          },
+          {
+            "apiName": "chal_entrepreneur_abyss",
+            "name": "Entrepreneur - The Abyss",
+            "description": "Win a run with Entrepreneur in The Abyss",
+            "icon": "d98b138abbd426af01ec97ce6212817a55bcd724",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1755293084,
+            "globalPct": 4.2
+          },
+          {
+            "apiName": "chal_engineer_abyss",
+            "name": "Engineer - The Abyss",
+            "description": "Win a run with Engineer in The Abyss",
+            "icon": "54c2281c619f3e1c4c31301184e91ed26351c45a",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1755294732,
+            "globalPct": 5.5
+          },
+          {
+            "apiName": "chal_explorer_abyss",
+            "name": "Explorer - The Abyss",
+            "description": "Win a run with Explorer in The Abyss",
+            "icon": "8cdb7c72e7c1ab60bf3401854b3063173de9f8ab",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1750882154,
+            "globalPct": 4.3
+          },
+          {
+            "apiName": "chal_doctor_abyss",
+            "name": "Doctor - The Abyss",
+            "description": "Win a run with Doctor in The Abyss",
+            "icon": "4c6e870221b8cbef58d16ea19692dc8e4481f129",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1755341491,
+            "globalPct": 4.8
+          },
+          {
+            "apiName": "chal_hunter_abyss",
+            "name": "Hunter - The Abyss",
+            "description": "Win a run with Hunter in The Abyss",
+            "icon": "14c934ff00884d42f4aa0dbe254d3fbf4606a3ee",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1755377895,
+            "globalPct": 4.7
+          },
+          {
+            "apiName": "chal_artificer_abyss",
+            "name": "Artificer - The Abyss",
+            "description": "Win a run with Artificer in The Abyss",
+            "icon": "0c86ae6ca6712f3b2ef0371b7772e8f9c25d196b",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1755421962,
+            "globalPct": 4.2
+          },
+          {
+            "apiName": "chal_arms_dealer_abyss",
+            "name": "Arms Dealer - The Abyss",
+            "description": "Win a run with Arms Dealer in The Abyss",
+            "icon": "335808ad75387c7598f208352ee7c67aa612f9b8",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1755438586,
+            "globalPct": 3.4
+          },
+          {
+            "apiName": "chal_streamer_abyss",
+            "name": "Streamer - The Abyss",
+            "description": "Win a run with Streamer in The Abyss",
+            "icon": "20832d9ad3449378f071c2666f4e3898c1484b39",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1755595856,
+            "globalPct": 4.1
+          },
+          {
+            "apiName": "chal_cyborg_abyss",
+            "name": "Cyborg - The Abyss",
+            "description": "Win a run with Cyborg in The Abyss",
+            "icon": "127468169daef0af02a6f3494a273b113c0c89ca",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1755597937,
+            "globalPct": 4.2
+          },
+          {
+            "apiName": "chal_glutton_abyss",
+            "name": "Glutton - The Abyss",
+            "description": "Win a run with Glutton in The Abyss",
+            "icon": "dae19053ec92e22a380cf3244f38707b7fe8766c",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1755513819,
+            "globalPct": 4
+          },
+          {
+            "apiName": "chal_jack_abyss",
+            "name": "Jack - The Abyss",
+            "description": "Win a run with Jack in The Abyss",
+            "icon": "2a0b28b8c4f0bb04fe532413608598175e1d5e5e",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1755521966,
+            "globalPct": 4.1
+          },
+          {
+            "apiName": "chal_lich_abyss",
+            "name": "Lich - The Abyss",
+            "description": "Win a run with Lich in The Abyss",
+            "icon": "eeb92984c974475cc5fa18568c4d9f344ac5a8bf",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1750879197,
+            "globalPct": 4.6
+          },
+          {
+            "apiName": "chal_apprentice_abyss",
+            "name": "Apprentice - The Abyss",
+            "description": "Win a run with Apprentice in The Abyss",
+            "icon": "df8f65b24e4e89457e0dadb005a2a3f413deb6f4",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1755605289,
+            "globalPct": 3.9
+          },
+          {
+            "apiName": "chal_cryptid_abyss",
+            "name": "Cryptid - The Abyss",
+            "description": "Win a run with Cryptid in The Abyss",
+            "icon": "074e10ee709de1f2e38dd3706599f3daa65b46cc",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1755609926,
+            "globalPct": 3.6
+          },
+          {
+            "apiName": "chal_fisherman_abyss",
+            "name": "Fisherman - The Abyss",
+            "description": "Win a run with Fisherman in The Abyss",
+            "icon": "3139e7aed08fbac222c2e5384d4aa5187b7e9e6c",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1755631452,
+            "globalPct": 3.7
+          },
+          {
+            "apiName": "chal_golem_abyss",
+            "name": "Golem - The Abyss",
+            "description": "Win a run with Golem in The Abyss",
+            "icon": "12d08dc89bdb7ae3f4166eb1c62086658a5352c9",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1755633779,
+            "globalPct": 4.1
+          },
+          {
+            "apiName": "chal_king_abyss",
+            "name": "King - The Abyss",
+            "description": "Win a run with King in The Abyss",
+            "icon": "2c3916df1be34267ceca7584d71434402bf23106",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1755692154,
+            "globalPct": 5
+          },
+          {
+            "apiName": "chal_renegade_abyss",
+            "name": "Renegade - The Abyss",
+            "description": "Win a run with Renegade in The Abyss",
+            "icon": "51426851152396cb663af0cb7e6bc41f875aff6a",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1755693759,
+            "globalPct": 4.3
+          },
+          {
+            "apiName": "chal_one_arm_abyss",
+            "name": "One-Armed - The Abyss",
+            "description": "Win a run with One-Armed in The Abyss",
+            "icon": "23d9fb12eeaef1f9179dd6fe0783255126d47755",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1751144999,
+            "globalPct": 4.4
+          },
+          {
+            "apiName": "chal_bull_abyss",
+            "name": "Bull - The Abyss",
+            "description": "Win a run with Bull in The Abyss",
+            "icon": "757fc8f0b4c157d08d38e11615c65f57005d7fb3",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1755702434,
+            "globalPct": 5.6
+          },
+          {
+            "apiName": "chal_soldier_abyss",
+            "name": "Soldier - The Abyss",
+            "description": "Win a run with Soldier in The Abyss",
+            "icon": "58c5cfab85da299277842f7c0333d3bf1b2b47f7",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1755720511,
+            "globalPct": 4.5
+          },
+          {
+            "apiName": "chal_masochist_abyss",
+            "name": "Masochist - The Abyss",
+            "description": "Win a run with Masochist in The Abyss",
+            "icon": "e7499ff90dde5bb1d888adb8b2ad29252021c3f0",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1755722554,
+            "globalPct": 4.3
+          },
+          {
+            "apiName": "chal_knight_abyss",
+            "name": "Knight - The Abyss",
+            "description": "Win a run with Knight in The Abyss",
+            "icon": "912d247d5454177b8325f9ab7728026616be8e1a",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1755774208,
+            "globalPct": 4.6
+          },
+          {
+            "apiName": "chal_demon_abyss",
+            "name": "Demon - The Abyss",
+            "description": "Win a run with Demon in The Abyss",
+            "icon": "9afae46a8ad3fe2f2edce059a7bf6e21a6a21051",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1755776544,
+            "globalPct": 5
+          },
+          {
+            "apiName": "chal_baby_abyss",
+            "name": "Baby - The Abyss",
+            "description": "Win a run with Baby in The Abyss",
+            "icon": "1f6c8250c4c26fe2658de832b685e363e0c2aaf3",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1755807470,
+            "globalPct": 5
+          },
+          {
+            "apiName": "chal_vagabond_abyss",
+            "name": "Vagabond - The Abyss",
+            "description": "Win a run with Vagabond in The Abyss",
+            "icon": "99e2a750de7f27ac547f8ee655a580706ce06207",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1755809581,
+            "globalPct": 3.8
+          },
+          {
+            "apiName": "chal_technomage_abyss",
+            "name": "Technomage - The Abyss",
+            "description": "Win a run with Technomage in The Abyss",
+            "icon": "861a6c0d792d36f7c5c5504593af623ece9e034c",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1755859474,
+            "globalPct": 4.7
+          },
+          {
+            "apiName": "chal_vampire_abyss",
+            "name": "Vampire - The Abyss",
+            "description": "Win a run with Vampire in The Abyss",
+            "icon": "a90d21595ab74e7323cc38fbb108a56db664d4d6",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1755862483,
+            "globalPct": 4
+          },
+          {
+            "apiName": "chal_sailor_abyss",
+            "name": "Sailor - The Abyss",
+            "description": "Win a run with Sailor in The Abyss",
+            "icon": "f937518bf13d5c03c2d0f6ed12966c7a8dd274f3",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1755885889,
+            "globalPct": 5.4
+          },
+          {
+            "apiName": "chal_curious_abyss",
+            "name": "Curious - The Abyss",
+            "description": "Win a run with Curious in The Abyss",
+            "icon": "4b4c4c97436fb7f958b11aed78d7733df2014337",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1755887519,
+            "globalPct": 4.2
+          },
+          {
+            "apiName": "chal_builder_abyss",
+            "name": "Builder - The Abyss",
+            "description": "Win a run with Builder in The Abyss",
+            "icon": "0b5afa36b7e94c8480db095c3b9802a36088aa8d",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1755889752,
+            "globalPct": 5.1
+          },
+          {
+            "apiName": "chal_captain_abyss",
+            "name": "Captain - The Abyss",
+            "description": "Win a run with Captain in The Abyss",
+            "icon": "f0d0578d03203005fe51880de5e54e2fe32a9132",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1755899889,
+            "globalPct": 4
+          },
+          {
+            "apiName": "chal_creature_abyss",
+            "name": "Creature - The Abyss",
+            "description": "Win a run with Creature in The Abyss",
+            "icon": "a25d05b2c4c64e78b0f7bd0e34391970ec640c2e",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1755963190,
+            "globalPct": 6.4
+          },
+          {
+            "apiName": "chal_chef_abyss",
+            "name": "Chef - The Abyss",
+            "description": "Win a run with Chef in The Abyss",
+            "icon": "382f3971424f19d7de1b413be057c6de1847fc55",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1755964793,
+            "globalPct": 3.9
+          },
+          {
+            "apiName": "chal_druid_abyss",
+            "name": "Druid - The Abyss",
+            "description": "Win a run with Druid in The Abyss",
+            "icon": "f2a5a9fc91b8a0ed6a4919994e2685bc0f7caad1",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1755983764,
+            "globalPct": 4.7
+          },
+          {
+            "apiName": "chal_dwarf_abyss",
+            "name": "Dwarf - The Abyss",
+            "description": "Win a run with Dwarf in The Abyss",
+            "icon": "c9c58f55df7f9bf67e0736ac5e694ff435cecaa0",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1756027380,
+            "globalPct": 3.6
+          },
+          {
+            "apiName": "chal_gangster_abyss",
+            "name": "Gangster - The Abyss",
+            "description": "Win a run with Gangster in The Abyss",
+            "icon": "adbadebe122475fba253b14b845c371041b48549",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1756066743,
+            "globalPct": 4
+          },
+          {
+            "apiName": "chal_diver_abyss",
+            "name": "Diver - The Abyss",
+            "description": "Win a run with Diver in The Abyss",
+            "icon": "bf0f4414371101130ad536d26c0f540a10ea3871",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1756110952,
+            "globalPct": 4.5
+          },
+          {
+            "apiName": "chal_hiker_abyss",
+            "name": "Hiker - The Abyss",
+            "description": "Win a run with Hiker in The Abyss",
+            "icon": "ce7e3d2daa040430c77ec85794af0a7c63f4b2b4",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1756112742,
+            "globalPct": 4.4
+          },
+          {
+            "apiName": "chal_buccaneer_abyss",
+            "name": "Buccaneer - The Abyss",
+            "description": "Win a run with Buccaneer in The Abyss",
+            "icon": "6044e36df998f1b81d8ee6e685ca87d94a02ef9b",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1756118847,
+            "globalPct": 4.7
+          },
+          {
+            "apiName": "chal_ogre_abyss",
+            "name": "Ogre - The Abyss",
+            "description": "Win a run with Ogre in The Abyss",
+            "icon": "f01f741f2c4c8bb45218320e791bb4ba8c41daba",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1756121799,
+            "globalPct": 4.6
+          },
+          {
+            "apiName": "chal_romantic_abyss",
+            "name": "Romantic - The Abyss",
+            "description": "Win a run with Romantic in The Abyss",
+            "icon": "fe7526e4a7d9ce9621b327bda05c16a50f54994a",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1756125259,
+            "globalPct": 3.6
+          },
+          {
+            "apiName": "chal_beast_master",
+            "name": "Beast Master",
+            "description": "Win a run with Beast Master",
+            "icon": "b9ab40c4cc8fe1db74d1bedb9b6db10dc9988828",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1774436073,
+            "globalPct": 4.4
+          },
+          {
+            "apiName": "chal_difficulty_6",
+            "name": "Nightmare",
+            "description": "Win a run in Nightmare",
+            "icon": "6b76c6223473b607a24d003260dad3260f8b7db6",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1780902339,
+            "globalPct": 2.6
+          },
+          {
+            "apiName": "chal_wounded",
+            "name": "Wounded",
+            "description": "Win a run with Wounded",
+            "icon": "f65d165cec465c0b63f39457583a892881972db0",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1780903910,
+            "globalPct": 1.6
           }
         ]
       }
@@ -47272,1827 +49095,18 @@
       }
     },
     {
-      "appId": 1942280,
-      "name": "Brotato",
-      "playtimeHours": 153.8,
-      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/1942280/d9dfcab8f300a9548439f70bef7b5f4e53d0fc28.jpg",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1942280/f98281910016f8924be37cce3d4b119f5223a358/header.jpg?t=1775134848",
-      "genres": [
-        "Action",
-        "Casual",
-        "Indie",
-        "RPG"
-      ],
-      "playerModes": [
-        "Single-player",
-        "Multi-player",
-        "Co-op",
-        "Shared/Split Screen Co-op"
-      ],
-      "hardwareSupport": [
-        "Full controller support",
-        "Remote Play on TV",
-        "Remote Play Together"
-      ],
-      "releaseDate": "Jun 23, 2023",
-      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1942280/library_600x900_2x.jpg",
-      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1942280/f98281910016f8924be37cce3d4b119f5223a358/library_header_2x.jpg",
-      "achievements": {
-        "total": 200,
-        "unlocked": 182,
-        "items": [
-          {
-            "apiName": "chal_survivor_1",
-            "name": "Survivor 1",
-            "description": "Kill 300 enemies",
-            "icon": "27a9be454703c52dc7a98bddc7d8c4a49e643340",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1676750366,
-            "globalPct": 95.6
-          },
-          {
-            "apiName": "chal_survivor_2",
-            "name": "Survivor 2",
-            "description": "Kill 2000 enemies",
-            "icon": "27a9be454703c52dc7a98bddc7d8c4a49e643340",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1676751523,
-            "globalPct": 90.8
-          },
-          {
-            "apiName": "chal_survivor_3",
-            "name": "Survivor 3",
-            "description": "Kill 5000 enemies",
-            "icon": "27a9be454703c52dc7a98bddc7d8c4a49e643340",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1676753068,
-            "globalPct": 84.5
-          },
-          {
-            "apiName": "chal_survivor_4",
-            "name": "Survivor 4",
-            "description": "Kill 10000 enemies",
-            "icon": "27a9be454703c52dc7a98bddc7d8c4a49e643340",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1676814257,
-            "globalPct": 78
-          },
-          {
-            "apiName": "chal_survivor_5",
-            "name": "Survivor 5",
-            "description": "Kill 20000 enemies",
-            "icon": "27a9be454703c52dc7a98bddc7d8c4a49e643340",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1676831548,
-            "globalPct": 70.3
-          },
-          {
-            "apiName": "chal_difficulty_0",
-            "name": "Danger 0",
-            "description": "Win a run in Danger 0",
-            "icon": "c4f994ce0471cb82eedbcc9915db9d23658d54ce",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1676753708,
-            "globalPct": 73
-          },
-          {
-            "apiName": "chal_difficulty_1",
-            "name": "Danger 1",
-            "description": "Win a run in Danger 1",
-            "icon": "af550cdb800b54d1b7043052c2901851e0a10996",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1677158400,
-            "globalPct": 60.9
-          },
-          {
-            "apiName": "chal_difficulty_2",
-            "name": "Danger 2",
-            "description": "Win a run in Danger 2",
-            "icon": "f1402a4648bcb88755b5f205bab44f6e2bde02ad",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1679275019,
-            "globalPct": 54.6
-          },
-          {
-            "apiName": "chal_difficulty_3",
-            "name": "Danger 3",
-            "description": "Win a run in Danger 3",
-            "icon": "79868f35217f77d3b1707ef8159d17cf293a60c7",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1680557392,
-            "globalPct": 48.6
-          },
-          {
-            "apiName": "chal_difficulty_4",
-            "name": "Danger 4",
-            "description": "Win a run in Danger 4",
-            "icon": "07c13d9a69b3bc4befd2d8a3443d6d222813f354",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1680617327,
-            "globalPct": 42.1
-          },
-          {
-            "apiName": "chal_difficulty_5",
-            "name": "Danger 5",
-            "description": "Win a run in Danger 5",
-            "icon": "0080e6e8a4bc0122e58422372d019a7c949f6e8f",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1680723392,
-            "globalPct": 36.2
-          },
-          {
-            "apiName": "chal_gatherer_1",
-            "name": "Gatherer 1",
-            "description": "Collect 300 materials",
-            "icon": "5a6009548d75340b0276b75a2c4faf76d757a58b",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1676750442,
-            "globalPct": 95.2
-          },
-          {
-            "apiName": "chal_gatherer_2",
-            "name": "Gatherer 2",
-            "description": "Collect 2000 materials",
-            "icon": "5a6009548d75340b0276b75a2c4faf76d757a58b",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1676752289,
-            "globalPct": 88.1
-          },
-          {
-            "apiName": "chal_gatherer_3",
-            "name": "Gatherer 3",
-            "description": "Collect 5000 materials",
-            "icon": "5a6009548d75340b0276b75a2c4faf76d757a58b",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1676769121,
-            "globalPct": 80.7
-          },
-          {
-            "apiName": "chal_gatherer_4",
-            "name": "Gatherer 4",
-            "description": "Collect 10000 materials",
-            "icon": "5a6009548d75340b0276b75a2c4faf76d757a58b",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1676822376,
-            "globalPct": 74
-          },
-          {
-            "apiName": "chal_gatherer_5",
-            "name": "Gatherer 5",
-            "description": "Collect 20000 materials",
-            "icon": "5a6009548d75340b0276b75a2c4faf76d757a58b",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1676844382,
-            "globalPct": 65.6
-          },
-          {
-            "apiName": "chal_agriculture",
-            "name": "Agriculture",
-            "description": "Reach 200 Harvesting",
-            "icon": "403d49a26b6e3469983070f96a8a2daace96799c",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1677105736,
-            "globalPct": 46.3
-          },
-          {
-            "apiName": "chal_dying",
-            "name": "Dying",
-            "description": "Reach -5 HP Regeneration",
-            "icon": "7fa5e6afe61c1a0e79c978c16b09e7f0672e8ad8",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1676815512,
-            "globalPct": 49.5
-          },
-          {
-            "apiName": "chal_fast",
-            "name": "Fast",
-            "description": "Reach 50 % Speed",
-            "icon": "c518313a7b2f96de9d3806a2efdb9754a80e4a82",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1677157628,
-            "globalPct": 43.8
-          },
-          {
-            "apiName": "chal_hoarder",
-            "name": "Hoarder",
-            "description": "Hold 3000 materials",
-            "icon": "88df9ce2be65c04bd4fb8b0df103f921e03e7429",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1679186842,
-            "globalPct": 36.3
-          },
-          {
-            "apiName": "chal_lumberjack",
-            "name": "Lumberjack",
-            "description": "Kill 50 trees",
-            "icon": "8b4ee07972f4c5c550efde55536dd2c489ec533b",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1676752560,
-            "globalPct": 85.6
-          },
-          {
-            "apiName": "chal_medicine",
-            "name": "Medicine",
-            "description": "Heal 200 HP in one wave",
-            "icon": "d224fd35c23e67b99eb92e3448bfa7671b568869",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1677356214,
-            "globalPct": 61.6
-          },
-          {
-            "apiName": "chal_turrets",
-            "name": "Industrialization",
-            "description": "Get 5 turrets on the map simultaneously",
-            "icon": "036c7cb80c10d0e0662f60a9673dd14c481e8dd1",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1676822455,
-            "globalPct": 66.4
-          },
-          {
-            "apiName": "chal_hallucination",
-            "name": "Hallucination",
-            "description": "Reach 60 % Dodge",
-            "icon": "784c42678d9ebca5274c408026e074eb4a39cfe8",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1676999328,
-            "globalPct": 56.6
-          },
-          {
-            "apiName": "chal_brawler",
-            "name": "Brawler - Crash Zone",
-            "description": "Win a run with Brawler in Crash Zone",
-            "icon": "80428a1b4e279722db954ca69a8dd0bbf1e73e0b",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1680555600,
-            "globalPct": 31.4
-          },
-          {
-            "apiName": "chal_bull",
-            "name": "Bull - Crash Zone",
-            "description": "Win a run with Bull in Crash Zone",
-            "icon": "ae021d7ac176c173db7f69c23e3ca58be1c6269c",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1680460820,
-            "globalPct": 29.2
-          },
-          {
-            "apiName": "chal_chunky",
-            "name": "Chunky - Crash Zone",
-            "description": "Win a run with Chunky in Crash Zone",
-            "icon": "c9800266d2ede1023085894b8fe5060b5878ef7e",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1681132831,
-            "globalPct": 21.6
-          },
-          {
-            "apiName": "chal_demon",
-            "name": "Demon - Crash Zone",
-            "description": "Win a run with Demon in Crash Zone",
-            "icon": "c1869cfdf506347f02058e5b59e286a59e2e1422",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1680880948,
-            "globalPct": 17.1
-          },
-          {
-            "apiName": "chal_doctor",
-            "name": "Doctor - Crash Zone",
-            "description": "Win a run with Doctor in Crash Zone",
-            "icon": "c8830ba89c87777f4a3d807e6cbb72fda91da34b",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1680203966,
-            "globalPct": 23.9
-          },
-          {
-            "apiName": "chal_engineer",
-            "name": "Engineer - Crash Zone",
-            "description": "Win a run with Engineer in Crash Zone",
-            "icon": "f3ab4a3062e904f288dccdcc989724f42f9b3883",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1679409523,
-            "globalPct": 33.2
-          },
-          {
-            "apiName": "chal_entrepreneur",
-            "name": "Entrepreneur - Crash Zone",
-            "description": "Win a run with Entrepreneur in Crash Zone",
-            "icon": "91e9bbf60b63180f3002dbfbb684d68b6c9ef7f4",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1680878779,
-            "globalPct": 15.5
-          },
-          {
-            "apiName": "chal_explorer",
-            "name": "Explorer - Crash Zone",
-            "description": "Win a run with Explorer in Crash Zone",
-            "icon": "51bea9355a83efc6b25b2648c74dffbaa7a599b2",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1681065352,
-            "globalPct": 18.9
-          },
-          {
-            "apiName": "chal_farmer",
-            "name": "Farmer - Crash Zone",
-            "description": "Win a run with Farmer in Crash Zone",
-            "icon": "8922449e756e173b87f00b5e96ad7fb3113a672c",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1679346286,
-            "globalPct": 16.9
-          },
-          {
-            "apiName": "chal_ghost",
-            "name": "Ghost - Crash Zone",
-            "description": "Win a run with Ghost in Crash Zone",
-            "icon": "c2f38ae68b35fd9e74da69ed44aaf62155c5bb91",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1677105834,
-            "globalPct": 26.7
-          },
-          {
-            "apiName": "chal_gladiator",
-            "name": "Gladiator - Crash Zone",
-            "description": "Win a run with Gladiator in Crash Zone",
-            "icon": "d57befbadaa84a7f0f6e0e4b283a368a21eb2a32",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1680980932,
-            "globalPct": 18
-          },
-          {
-            "apiName": "chal_knight",
-            "name": "Knight - Crash Zone",
-            "description": "Win a run with Knight in Crash Zone",
-            "icon": "4b7097cb9dbd947e23136fed6b558af3dcbbbe7b",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1680778605,
-            "globalPct": 20.1
-          },
-          {
-            "apiName": "chal_loud",
-            "name": "Loud - Crash Zone",
-            "description": "Win a run with Loud in Crash Zone",
-            "icon": "3d7776136898b8087e30d804b6dbb51c332e6db5",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1680557392,
-            "globalPct": 26.1
-          },
-          {
-            "apiName": "chal_lucky",
-            "name": "Lucky - Crash Zone",
-            "description": "Win a run with Lucky in Crash Zone",
-            "icon": "13a43028492a46988c77891f34bee39e85382bb6",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1676844504,
-            "globalPct": 27.2
-          },
-          {
-            "apiName": "chal_mage",
-            "name": "Mage - Crash Zone",
-            "description": "Win a run with Mage in Crash Zone",
-            "icon": "9ddb9b80995b714b453ae515f520f6432958c4db",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1679871066,
-            "globalPct": 30.6
-          },
-          {
-            "apiName": "chal_masochist",
-            "name": "Masochist - Crash Zone",
-            "description": "Win a run with Masochist in Crash Zone",
-            "icon": "8e98a965ff13fc0f6815adff505de06ff78407a8",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1680617325,
-            "globalPct": 19.4
-          },
-          {
-            "apiName": "chal_multitasker",
-            "name": "Multitasker - Crash Zone",
-            "description": "Win a run with Multitasker in Crash Zone",
-            "icon": "826703a137b6b7713b26d4cb6b08c3c814040b33",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1679924468,
-            "globalPct": 27.8
-          },
-          {
-            "apiName": "chal_mutant",
-            "name": "Mutant - Crash Zone",
-            "description": "Win a run with Mutant in Crash Zone",
-            "icon": "3bbe01b7a73cb0dd7596d7e6e2ceb656fdb98c47",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1676753708,
-            "globalPct": 24.6
-          },
-          {
-            "apiName": "chal_old",
-            "name": "Old - Crash Zone",
-            "description": "Win a run with Old in Crash Zone",
-            "icon": "85c83c60e36e333514e4ab30002f2fec06c6eba0",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1680807634,
-            "globalPct": 23
-          },
-          {
-            "apiName": "chal_one_arm",
-            "name": "One-Armed - Crash Zone",
-            "description": "Win a run with One-Armed in Crash Zone",
-            "icon": "8321b46efb8b74a832190f39f8d628253b86cefd",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1680520530,
-            "globalPct": 22.1
-          },
-          {
-            "apiName": "chal_pacifist",
-            "name": "Pacifist - Crash Zone",
-            "description": "Win a run with Pacifist in Crash Zone",
-            "icon": "af7292d5d270767c43eb422f9c5d9edd5e75e28e",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1680805702,
-            "globalPct": 21.3
-          },
-          {
-            "apiName": "chal_ranger",
-            "name": "Ranger - Crash Zone",
-            "description": "Win a run with Ranger in Crash Zone",
-            "icon": "c44b18c334c3978f5f95b9e93e86810c371bb813",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1680796241,
-            "globalPct": 38.3
-          },
-          {
-            "apiName": "chal_saver",
-            "name": "Saver - Crash Zone",
-            "description": "Win a run with Saver in Crash Zone",
-            "icon": "040a52e395b8fee12e33e3134cfda6aa0a063adb",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1679187333,
-            "globalPct": 18.1
-          },
-          {
-            "apiName": "chal_sick",
-            "name": "Sick - Crash Zone",
-            "description": "Win a run with Sick in Crash Zone",
-            "icon": "f79bc108428d6a80ab929fc7dc36a6c31969113b",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1681131027,
-            "globalPct": 16.2
-          },
-          {
-            "apiName": "chal_soldier",
-            "name": "Soldier - Crash Zone",
-            "description": "Win a run with Soldier in Crash Zone",
-            "icon": "d3d2c1416b9dde571c31372a234f9dda287fb472",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1680437605,
-            "globalPct": 21.9
-          },
-          {
-            "apiName": "chal_speedy",
-            "name": "Speedy - Crash Zone",
-            "description": "Win a run with Speedy in Crash Zone",
-            "icon": "0f08b7f1e52bc67976967dad807aa1b5a39b001e",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1679275018,
-            "globalPct": 16.6
-          },
-          {
-            "apiName": "chal_well_rounded",
-            "name": "Well-Rounded - Crash Zone",
-            "description": "Win a run with Well-Rounded in Crash Zone",
-            "icon": "64641273e7e9418b11765a609dbc59f452298e4a",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1677158400,
-            "globalPct": 36.9
-          },
-          {
-            "apiName": "chal_wildling",
-            "name": "Wildling - Crash Zone",
-            "description": "Win a run with Wildling in Crash Zone",
-            "icon": "2bc52ed4f99255f29d57072d4db11712dacbe548",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1680177503,
-            "globalPct": 18.7
-          },
-          {
-            "apiName": "chal_rookie",
-            "name": "Rookie",
-            "description": "Die for the first time",
-            "icon": "ac20c0c1ebd29ab81976921ff53506e044db2944",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1676750846,
-            "globalPct": 93.4
-          },
-          {
-            "apiName": "chal_crazy",
-            "name": "Crazy - Crash Zone",
-            "description": "Win a run with Crazy in Crash Zone",
-            "icon": "742b00832bf1fff0f996e10b8c021c91a34deaab",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1680803848,
-            "globalPct": 26.8
-          },
-          {
-            "apiName": "chal_generalist",
-            "name": "Generalist - Crash Zone",
-            "description": "Win a run with Generalist in Crash Zone",
-            "icon": "2495a1b0364938317a787ee83cba029d73a7e7aa",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1679928206,
-            "globalPct": 19.4
-          },
-          {
-            "apiName": "chal_artificer",
-            "name": "Artificer - Crash Zone",
-            "description": "Win a run with Artificer in Crash Zone",
-            "icon": "e5f20b5c0bec67bbd20621a9187e541f2b8a5b37",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1681074231,
-            "globalPct": 18
-          },
-          {
-            "apiName": "chal_hunter",
-            "name": "Hunter - Crash Zone",
-            "description": "Win a run with Hunter in Crash Zone",
-            "icon": "31075098375cf2c16dc610ebe47ba239a1ca52be",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1680115300,
-            "globalPct": 17.3
-          },
-          {
-            "apiName": "chal_fireworks",
-            "name": "Fireworks",
-            "description": "Kill 15 enemies with a single explosion",
-            "icon": "4bc64756f01bdce3e81f16d8415df7ab1ccf2084",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1677180540,
-            "globalPct": 57.7
-          },
-          {
-            "apiName": "chal_perfect_vision",
-            "name": "Perfect Vision",
-            "description": "Reach 300 Range",
-            "icon": "2a0717ada7db265529946cff8b13fd3ad9e5fcb4",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1676886737,
-            "globalPct": 43.9
-          },
-          {
-            "apiName": "chal_recycling",
-            "name": "Recycling",
-            "description": "Recycle 12 weapons during a run",
-            "icon": "9792e957f4c175b01253718d4d610613c3869a39",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1677157561,
-            "globalPct": 28.7
-          },
-          {
-            "apiName": "chal_slow",
-            "name": "Slow",
-            "description": "Reach -20 % Speed",
-            "icon": "13c1c123d00bfad8206847a0f2b838e9bd838680",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1676998625,
-            "globalPct": 39.5
-          },
-          {
-            "apiName": "chal_arms_dealer",
-            "name": "Arms Dealer - Crash Zone",
-            "description": "Win a run with Arms Dealer in Crash Zone",
-            "icon": "00548dd46e6a5f7f70dd002de23f2a433aebef0d",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1681082178,
-            "globalPct": 11.9
-          },
-          {
-            "apiName": "chal_streamer",
-            "name": "Streamer - Crash Zone",
-            "description": "Win a run with Streamer in Crash Zone",
-            "icon": "d1732e9a08b44f37dc033c57dcca33e735447d2b",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1681071857,
-            "globalPct": 14
-          },
-          {
-            "apiName": "chal_advanced_technology",
-            "name": "Advanced Technology",
-            "description": "Reach 10 Ranged Damage and get 3 structures at the same time",
-            "icon": "c8cfa983daba6e69d10272674e2a8121924239a1",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1677007123,
-            "globalPct": 56
-          },
-          {
-            "apiName": "chal_giant_slayer",
-            "name": "Giant Slayer",
-            "description": "Kill a boss or an elite in less than 15 seconds",
-            "icon": "5144fd03852971d413ba43489c21a6499a4784a2",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1677158400,
-            "globalPct": 49.1
-          },
-          {
-            "apiName": "chal_hungry",
-            "name": "Hungry",
-            "description": "Pick up 20 consumables during a run",
-            "icon": "235ff52a1d8a867fbbab502840c723d76daa1edc",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1676750533,
-            "globalPct": 88.1
-          },
-          {
-            "apiName": "chal_robust",
-            "name": "Robust",
-            "description": "Reach 100 Max HP",
-            "icon": "aafedcd7001f5150218925a485844e2b041089a3",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1676815918,
-            "globalPct": 58.2
-          },
-          {
-            "apiName": "chal_cyborg",
-            "name": "Cyborg - Crash Zone",
-            "description": "Win a run with Cyborg in Crash Zone",
-            "icon": "d7b31cd675c843a865fca1f5206d87a579b7360d",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1679500141,
-            "globalPct": 20.4
-          },
-          {
-            "apiName": "chal_glutton",
-            "name": "Glutton - Crash Zone",
-            "description": "Win a run with Glutton in Crash Zone",
-            "icon": "9f06ca5de2afa7c121bcb9a264bdeeee7a136c0f",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1681075939,
-            "globalPct": 15.6
-          },
-          {
-            "apiName": "chal_jack",
-            "name": "Jack - Crash Zone",
-            "description": "Win a run with Jack in Crash Zone",
-            "icon": "d85d051322c2803a00423e8827baca23fae341ab",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1681123713,
-            "globalPct": 13
-          },
-          {
-            "apiName": "chal_lich",
-            "name": "Lich - Crash Zone",
-            "description": "Win a run with Lich in Crash Zone",
-            "icon": "97c1b8aec66937de49642b67a846ce5181f47b58",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1679530747,
-            "globalPct": 20.7
-          },
-          {
-            "apiName": "chal_baited",
-            "name": "Baited",
-            "description": "Get 2 Bait during a run",
-            "icon": "d26901759da4f00e35287435d6df8508e9010bfe",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1687559676,
-            "globalPct": 45.2
-          },
-          {
-            "apiName": "chal_forest",
-            "name": "Forest",
-            "description": "Finish a wave with 10 or more living trees",
-            "icon": "39a5fb94672f65990e4e0118dcc9b1be03612085",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1687560361,
-            "globalPct": 19.6
-          },
-          {
-            "apiName": "chal_bourgeoisie",
-            "name": "Bourgeoisie",
-            "description": "Get 3 tier IV weapons at once",
-            "icon": "91aa74266f75fb2e72b176d849a00362ea72cf1b",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1687559580,
-            "globalPct": 65.4
-          },
-          {
-            "apiName": "chal_student",
-            "name": "Student",
-            "description": "Reach level 20",
-            "icon": "27aaf83293d10297c7b8864ca1fb3ce20b9098e7",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1687560051,
-            "globalPct": 70.1
-          },
-          {
-            "apiName": "chal_reckless",
-            "name": "Reckless",
-            "description": "Finish a wave with 1 HP",
-            "icon": "cb52cef4a070741b4e9659a6aba8aae753773b99",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1687560458,
-            "globalPct": 39.6
-          },
-          {
-            "apiName": "chal_scavenger",
-            "name": "Scavenger",
-            "description": "Get 10 different tier I items during a run",
-            "icon": "e21b25485c503c224ca790483fe4d92bd1612c19",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1687559202,
-            "globalPct": 74.7
-          },
-          {
-            "apiName": "chal_apprentice",
-            "name": "Apprentice - Crash Zone",
-            "description": "Win a run with Apprentice in Crash Zone",
-            "icon": "592c89eda683293359346d9bc5d1a1af66944001",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1687900420,
-            "globalPct": 15.4
-          },
-          {
-            "apiName": "chal_cryptid",
-            "name": "Cryptid - Crash Zone",
-            "description": "Win a run with Cryptid in Crash Zone",
-            "icon": "53d03b27f461e2835182316c87ef50a695e3da88",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1687985468,
-            "globalPct": 11
-          },
-          {
-            "apiName": "chal_fisherman",
-            "name": "Fisherman - Crash Zone",
-            "description": "Win a run with Fisherman in Crash Zone",
-            "icon": "20fb9e5db8738aed05bc7a4393f537ab255a8926",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1687988277,
-            "globalPct": 12.9
-          },
-          {
-            "apiName": "chal_golem",
-            "name": "Golem - Crash Zone",
-            "description": "Win a run with Golem in Crash Zone",
-            "icon": "5699dfca592afb6f8f4a04f1d0c63bea74cca9df",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1687897946,
-            "globalPct": 14
-          },
-          {
-            "apiName": "chal_king",
-            "name": "King - Crash Zone",
-            "description": "Win a run with King in Crash Zone",
-            "icon": "2372760e6e3b633da4111876330ae14f2db80b6a",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1687881448,
-            "globalPct": 22.7
-          },
-          {
-            "apiName": "chal_renegade",
-            "name": "Renegade - Crash Zone",
-            "description": "Win a run with Renegade in Crash Zone",
-            "icon": "8a7262160df8a7d72235febd7b232798314312d2",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1687730388,
-            "globalPct": 16.1
-          },
-          {
-            "apiName": "chal_vampire",
-            "name": "Vampire - Crash Zone",
-            "description": "Win a run with Vampire in Crash Zone",
-            "icon": "30757a36eabd34b43a6e60c9db9f766c7d68c51f",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1754590828,
-            "globalPct": 7.7
-          },
-          {
-            "apiName": "chal_vagabond",
-            "name": "Vagabond - Crash Zone",
-            "description": "Win a run with Vagabond in Crash Zone",
-            "icon": "6671888624539605ef878729233323e62079c6e2",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1754584059,
-            "globalPct": 7.5
-          },
-          {
-            "apiName": "chal_baby",
-            "name": "Baby - Crash Zone",
-            "description": "Win a run with Baby in Crash Zone",
-            "icon": "75c8652932b92fd4a18af4d9329eec2fdf782226",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1752325673,
-            "globalPct": 10.4
-          },
-          {
-            "apiName": "chal_blood_drinker",
-            "name": "Blood Drinker",
-            "description": "Reach 40 % Life Steal",
-            "icon": "10f2cb964ddc4a1406f2bd04c26dc2a96fc7368f",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1750878666,
-            "globalPct": 24.5
-          },
-          {
-            "apiName": "chal_experimentation",
-            "name": "Experimentation",
-            "description": "Have 6 different weapons at once",
-            "icon": "a897188f49e06e54ca4aeb234602513a9153a2f0",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1750792847,
-            "globalPct": 43.1
-          },
-          {
-            "apiName": "chal_fast_learner",
-            "name": "Fast Learner",
-            "description": "Reach level 10 before wave 6",
-            "icon": "1273ddb2cd85bc0041020209e1ccba3f201e33b2",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1750780112,
-            "globalPct": 25.5
-          },
-          {
-            "apiName": "chal_magic_and_machinery",
-            "name": "Magic and Machinery",
-            "description": "Reach 10 Elemental Damage and get 3 structures at the same time",
-            "icon": "885d493e3ce09f35b0c647f5ab66f0eda2ad1b11",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1750794200,
-            "globalPct": 36.1
-          },
-          {
-            "apiName": "chal_technomage",
-            "name": "Technomage - Crash Zone",
-            "description": "Win a run with Technomage in Crash Zone",
-            "icon": "81bb82765170391a11ee31d011da57cae09e00c6",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1754588570,
-            "globalPct": 11
-          },
-          {
-            "apiName": "chal_barbecue",
-            "name": "Barbecue",
-            "description": "Have at least 25 enemies burning at the same time",
-            "icon": "90b1f525f31f59aefca6d7adfa36781fd9d82099",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1752325588,
-            "globalPct": 18
-          },
-          {
-            "apiName": "chal_blind_greed",
-            "name": "Blind Greed",
-            "description": "Reach 100 % Pickup Range",
-            "icon": "60705eb8f220f2da61c175779bbcde92d2000579",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1751143300,
-            "globalPct": 18.4
-          },
-          {
-            "apiName": "chal_buccaneer",
-            "name": "Buccaneer - Crash Zone",
-            "description": "Win a run with Buccaneer in Crash Zone",
-            "icon": "4d65b6a2d3cc24d9af0cd6471b3ef442e70f27e6",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1754778795,
-            "globalPct": 5.6
-          },
-          {
-            "apiName": "chal_builder",
-            "name": "Builder - Crash Zone",
-            "description": "Win a run with Builder in Crash Zone",
-            "icon": "db736589042f209b43bed9f436c6d5c34071f568",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1754662247,
-            "globalPct": 6.8
-          },
-          {
-            "apiName": "chal_captain",
-            "name": "Captain - Crash Zone",
-            "description": "Win a run with Captain in Crash Zone",
-            "icon": "c4b20ba81b8c45b869af57f2d7c4c64f089c89f9",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1754664137,
-            "globalPct": 4.9
-          },
-          {
-            "apiName": "chal_cautious",
-            "name": "Cautious",
-            "description": "Kill 1000 enemies that are more than 700 range away from you",
-            "icon": "16df32f14160c50de41802664cc65a595c479a55",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1750881396,
-            "globalPct": 21.2
-          },
-          {
-            "apiName": "chal_chef",
-            "name": "Chef - Crash Zone",
-            "description": "Win a run with Chef in Crash Zone",
-            "icon": "d060c106f5cd81e96af3bc4e1cea7c2b6359427f",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1754678983,
-            "globalPct": 4.7
-          },
-          {
-            "apiName": "chal_creature",
-            "name": "Creature - Crash Zone",
-            "description": "Win a run with Creature in Crash Zone",
-            "icon": "7021ae1d9acd60427e6841a2261689c6a50477e5",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1754673732,
-            "globalPct": 7.4
-          },
-          {
-            "apiName": "chal_curious",
-            "name": "Curious - Crash Zone",
-            "description": "Win a run with Curious in Crash Zone",
-            "icon": "e9a44ee4716194ff7299bad456739e1c86bd1caa",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1754646696,
-            "globalPct": 5.2
-          },
-          {
-            "apiName": "chal_diver",
-            "name": "Diver - Crash Zone",
-            "description": "Win a run with Diver in Crash Zone",
-            "icon": "ffbdcbfb46e1a04ef762bf22410d442baf807862",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1754747026,
-            "globalPct": 5.1
-          },
-          {
-            "apiName": "chal_druid",
-            "name": "Druid - Crash Zone",
-            "description": "Win a run with Druid in Crash Zone",
-            "icon": "e550ec7db1b7d2bea7637cdc531942308b21c3d2",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1754690565,
-            "globalPct": 5.4
-          },
-          {
-            "apiName": "chal_dwarf",
-            "name": "Dwarf - Crash Zone",
-            "description": "Win a run with Dwarf in Crash Zone",
-            "icon": "49d28589d3906103e6f9f7704a302c851ed641ae",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1754693604,
-            "globalPct": 4.6
-          },
-          {
-            "apiName": "chal_gangster",
-            "name": "Gangster - Crash Zone",
-            "description": "Win a run with Gangster in Crash Zone",
-            "icon": "20c399c9377fa1cc1126821a9a113f25a9ca30c7",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1754695706,
-            "globalPct": 4.8
-          },
-          {
-            "apiName": "chal_herbalist",
-            "name": "Herbalist",
-            "description": "Collect 250 consumables by the end of wave 20",
-            "icon": "f2a182cab2f75225386f8b03a2f7a7aca40d9fd2",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1750881233,
-            "globalPct": 16.5
-          },
-          {
-            "apiName": "chal_hiker",
-            "name": "Hiker - Crash Zone",
-            "description": "Win a run with Hiker in Crash Zone",
-            "icon": "31623561e2fcd6078fb5e449365043f02d9f2931",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1754749014,
-            "globalPct": 4.9
-          },
-          {
-            "apiName": "chal_ogre",
-            "name": "Ogre - Crash Zone",
-            "description": "Win a run with Ogre in Crash Zone",
-            "icon": "9d7caaac179eae1d420ac621d0a5c12885e7f09c",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1754782814,
-            "globalPct": 5.4
-          },
-          {
-            "apiName": "chal_overkill",
-            "name": "Overkill",
-            "description": "Deal 1000 damage to an enemy in a single hit",
-            "icon": "4da1da5be36d3dcb7cbb90d4dd24619e8775cafb",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1751144674,
-            "globalPct": 19.2
-          },
-          {
-            "apiName": "chal_romantic",
-            "name": "Romantic - Crash Zone",
-            "description": "Win a run with Romantic in Crash Zone",
-            "icon": "82eff09ea36640623c5d69d08d24c06a37378cc2",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1754826213,
-            "globalPct": 4.5
-          },
-          {
-            "apiName": "chal_sailor",
-            "name": "Sailor - Crash Zone",
-            "description": "Win a run with Sailor in Crash Zone",
-            "icon": "8471337fb970be03ef0fff4e81e2882c569808e3",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1754608923,
-            "globalPct": 6.5
-          },
-          {
-            "apiName": "chal_smelly_feet",
-            "name": "Smelly Feet",
-            "description": "Walk a total of 20000 steps",
-            "icon": "d1316b38489701daf44fd3d750085305859e57d2",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1752187056,
-            "globalPct": 18.3
-          },
-          {
-            "apiName": "chal_uncorrupted",
-            "name": "Uncorrupted",
-            "description": "Finish a run with 0 Curse",
-            "icon": "e39751bab7def49ed79282a17a54d7f2291b6b7a",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1752187056,
-            "globalPct": 11.5
-          },
-          {
-            "apiName": "chal_unlucky",
-            "name": "Unlucky",
-            "description": "Reroll 10 times in a single shop",
-            "icon": "694683372c031ee6445bac8bec7768bf34e57090",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1750881566,
-            "globalPct": 17.7
-          },
-          {
-            "apiName": "chal_unstoppable_force",
-            "name": "Unstoppable Force",
-            "description": "Hit at least 25 enemies with a single melee attack",
-            "icon": "b1e6b688acba2c931beee99290078173d848f0e5",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1751144023,
-            "globalPct": 13.9
-          },
-          {
-            "apiName": "chal_well_rounded_abyss",
-            "name": "Well-Rounded - The Abyss",
-            "description": "Win a run with Well-Rounded in The Abyss",
-            "icon": "348e7713e009ec5163736ee28119fcea502350e8",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1750626455,
-            "globalPct": 5.7
-          },
-          {
-            "apiName": "chal_brawler_abyss",
-            "name": "Brawler - The Abyss",
-            "description": "Win a run with Brawler in The Abyss",
-            "icon": "5d66be926cf5a09a3dc1eaefb95562970b1270d9",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1752187056,
-            "globalPct": 5.5
-          },
-          {
-            "apiName": "chal_crazy_abyss",
-            "name": "Crazy - The Abyss",
-            "description": "Win a run with Crazy in The Abyss",
-            "icon": "bdb94853fe1cd68554fbfa593e385b72504b6d56",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1752234978,
-            "globalPct": 5
-          },
-          {
-            "apiName": "chal_ranger_abyss",
-            "name": "Ranger - The Abyss",
-            "description": "Win a run with Ranger in The Abyss",
-            "icon": "7868803e77b2aa456ff4ca07029fd2e071e81077",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1754829808,
-            "globalPct": 5.7
-          },
-          {
-            "apiName": "chal_mage_abyss",
-            "name": "Mage - The Abyss",
-            "description": "Win a run with Mage in The Abyss",
-            "icon": "7c137f698df724b83640368cd9b073782f1ba2ac",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1754855205,
-            "globalPct": 5.8
-          },
-          {
-            "apiName": "chal_chunky_abyss",
-            "name": "Chunky - The Abyss",
-            "description": "Win a run with Chunky in The Abyss",
-            "icon": "36a129883baac159f7fb3fe255898dc1ca90dbce",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1754858164,
-            "globalPct": 4.6
-          },
-          {
-            "apiName": "chal_old_abyss",
-            "name": "Old - The Abyss",
-            "description": "Win a run with Old in The Abyss",
-            "icon": "e5eda9de9306604bcff639c5e884c90f9fe52a7a",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1754940270,
-            "globalPct": 4.4
-          },
-          {
-            "apiName": "chal_lucky_abyss",
-            "name": "Lucky - The Abyss",
-            "description": "Win a run with Lucky in The Abyss",
-            "icon": "280fa4e73cb24b5bd970c4b699ddd3bd80e3cd57",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1754942901,
-            "globalPct": 5.8
-          },
-          {
-            "apiName": "chal_mutant_abyss",
-            "name": "Mutant - The Abyss",
-            "description": "Win a run with Mutant in The Abyss",
-            "icon": "98d7a41e5b9dba43606a57b4972f687f28be6c46",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1750781766,
-            "globalPct": 5.1
-          },
-          {
-            "apiName": "chal_generalist_abyss",
-            "name": "Generalist - The Abyss",
-            "description": "Win a run with Generalist in The Abyss",
-            "icon": "b035fc719becdf4c296b87f5d307ef028264b129",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1755027936,
-            "globalPct": 4.1
-          },
-          {
-            "apiName": "chal_loud_abyss",
-            "name": "Loud - The Abyss",
-            "description": "Win a run with Loud in The Abyss",
-            "icon": "f9f990cabfe046b7ccd3639d6e058b4b615c653e",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1755037079,
-            "globalPct": 5.4
-          },
-          {
-            "apiName": "chal_multitasker_abyss",
-            "name": "Multitasker - The Abyss",
-            "description": "Win a run with Multitasker in The Abyss",
-            "icon": "9ab485785e99a9629440da2e39c7b75b98401ee1",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1755039140,
-            "globalPct": 5
-          },
-          {
-            "apiName": "chal_wildling_abyss",
-            "name": "Wildling - The Abyss",
-            "description": "Win a run with Wildling in The Abyss",
-            "icon": "c5685b8f5f174b590bcb021d5dce3ac50a87c82f",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1755100950,
-            "globalPct": 3.9
-          },
-          {
-            "apiName": "chal_pacifist_abyss",
-            "name": "Pacifist - The Abyss",
-            "description": "Win a run with Pacifist in The Abyss",
-            "icon": "87486cc426d30c0a77530873ef28542bc75fe970",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1755106536,
-            "globalPct": 4.2
-          },
-          {
-            "apiName": "chal_gladiator_abyss",
-            "name": "Gladiator - The Abyss",
-            "description": "Win a run with Gladiator in The Abyss",
-            "icon": "0317f27c4a4010a2d13b7eb4b42a69e1b9d96299",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1755112957,
-            "globalPct": 3.9
-          },
-          {
-            "apiName": "chal_saver_abyss",
-            "name": "Saver - The Abyss",
-            "description": "Win a run with Saver in The Abyss",
-            "icon": "c2761c358d09cd07400940262d626a2f422fed4d",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1755115869,
-            "globalPct": 4
-          },
-          {
-            "apiName": "chal_sick_abyss",
-            "name": "Sick - The Abyss",
-            "description": "Win a run with Sick in The Abyss",
-            "icon": "c151c6dfea42b7c49c11555c4d0e9a8d170124e0",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1755203587,
-            "globalPct": 3.9
-          },
-          {
-            "apiName": "chal_farmer_abyss",
-            "name": "Farmer - The Abyss",
-            "description": "Win a run with Farmer in The Abyss",
-            "icon": "067360002645b72e8a00b3485516c04b87918dd0",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1755257653,
-            "globalPct": 4.5
-          },
-          {
-            "apiName": "chal_ghost_abyss",
-            "name": "Ghost - The Abyss",
-            "description": "Win a run with Ghost in The Abyss",
-            "icon": "62aaef5f976abe94e1de22adee7e05aab88c8aef",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1755260247,
-            "globalPct": 4.9
-          },
-          {
-            "apiName": "chal_speedy_abyss",
-            "name": "Speedy - The Abyss",
-            "description": "Win a run with Speedy in The Abyss",
-            "icon": "18caec5a796b67eef6e7aca9b0c4e58bc215d85b",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1755285956,
-            "globalPct": 4.1
-          },
-          {
-            "apiName": "chal_entrepreneur_abyss",
-            "name": "Entrepreneur - The Abyss",
-            "description": "Win a run with Entrepreneur in The Abyss",
-            "icon": "d98b138abbd426af01ec97ce6212817a55bcd724",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1755293084,
-            "globalPct": 4.2
-          },
-          {
-            "apiName": "chal_engineer_abyss",
-            "name": "Engineer - The Abyss",
-            "description": "Win a run with Engineer in The Abyss",
-            "icon": "54c2281c619f3e1c4c31301184e91ed26351c45a",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1755294732,
-            "globalPct": 5.5
-          },
-          {
-            "apiName": "chal_explorer_abyss",
-            "name": "Explorer - The Abyss",
-            "description": "Win a run with Explorer in The Abyss",
-            "icon": "8cdb7c72e7c1ab60bf3401854b3063173de9f8ab",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1750882154,
-            "globalPct": 4.3
-          },
-          {
-            "apiName": "chal_doctor_abyss",
-            "name": "Doctor - The Abyss",
-            "description": "Win a run with Doctor in The Abyss",
-            "icon": "4c6e870221b8cbef58d16ea19692dc8e4481f129",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1755341491,
-            "globalPct": 4.8
-          },
-          {
-            "apiName": "chal_hunter_abyss",
-            "name": "Hunter - The Abyss",
-            "description": "Win a run with Hunter in The Abyss",
-            "icon": "14c934ff00884d42f4aa0dbe254d3fbf4606a3ee",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1755377895,
-            "globalPct": 4.7
-          },
-          {
-            "apiName": "chal_artificer_abyss",
-            "name": "Artificer - The Abyss",
-            "description": "Win a run with Artificer in The Abyss",
-            "icon": "0c86ae6ca6712f3b2ef0371b7772e8f9c25d196b",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1755421962,
-            "globalPct": 4.2
-          },
-          {
-            "apiName": "chal_arms_dealer_abyss",
-            "name": "Arms Dealer - The Abyss",
-            "description": "Win a run with Arms Dealer in The Abyss",
-            "icon": "335808ad75387c7598f208352ee7c67aa612f9b8",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1755438586,
-            "globalPct": 3.4
-          },
-          {
-            "apiName": "chal_streamer_abyss",
-            "name": "Streamer - The Abyss",
-            "description": "Win a run with Streamer in The Abyss",
-            "icon": "20832d9ad3449378f071c2666f4e3898c1484b39",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1755595856,
-            "globalPct": 4.1
-          },
-          {
-            "apiName": "chal_cyborg_abyss",
-            "name": "Cyborg - The Abyss",
-            "description": "Win a run with Cyborg in The Abyss",
-            "icon": "127468169daef0af02a6f3494a273b113c0c89ca",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1755597937,
-            "globalPct": 4.2
-          },
-          {
-            "apiName": "chal_glutton_abyss",
-            "name": "Glutton - The Abyss",
-            "description": "Win a run with Glutton in The Abyss",
-            "icon": "dae19053ec92e22a380cf3244f38707b7fe8766c",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1755513819,
-            "globalPct": 4
-          },
-          {
-            "apiName": "chal_jack_abyss",
-            "name": "Jack - The Abyss",
-            "description": "Win a run with Jack in The Abyss",
-            "icon": "2a0b28b8c4f0bb04fe532413608598175e1d5e5e",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1755521966,
-            "globalPct": 4.1
-          },
-          {
-            "apiName": "chal_lich_abyss",
-            "name": "Lich - The Abyss",
-            "description": "Win a run with Lich in The Abyss",
-            "icon": "eeb92984c974475cc5fa18568c4d9f344ac5a8bf",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1750879197,
-            "globalPct": 4.6
-          },
-          {
-            "apiName": "chal_apprentice_abyss",
-            "name": "Apprentice - The Abyss",
-            "description": "Win a run with Apprentice in The Abyss",
-            "icon": "df8f65b24e4e89457e0dadb005a2a3f413deb6f4",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1755605289,
-            "globalPct": 3.9
-          },
-          {
-            "apiName": "chal_cryptid_abyss",
-            "name": "Cryptid - The Abyss",
-            "description": "Win a run with Cryptid in The Abyss",
-            "icon": "074e10ee709de1f2e38dd3706599f3daa65b46cc",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1755609926,
-            "globalPct": 3.6
-          },
-          {
-            "apiName": "chal_fisherman_abyss",
-            "name": "Fisherman - The Abyss",
-            "description": "Win a run with Fisherman in The Abyss",
-            "icon": "3139e7aed08fbac222c2e5384d4aa5187b7e9e6c",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1755631452,
-            "globalPct": 3.7
-          },
-          {
-            "apiName": "chal_golem_abyss",
-            "name": "Golem - The Abyss",
-            "description": "Win a run with Golem in The Abyss",
-            "icon": "12d08dc89bdb7ae3f4166eb1c62086658a5352c9",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1755633779,
-            "globalPct": 4.1
-          },
-          {
-            "apiName": "chal_king_abyss",
-            "name": "King - The Abyss",
-            "description": "Win a run with King in The Abyss",
-            "icon": "2c3916df1be34267ceca7584d71434402bf23106",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1755692154,
-            "globalPct": 5
-          },
-          {
-            "apiName": "chal_renegade_abyss",
-            "name": "Renegade - The Abyss",
-            "description": "Win a run with Renegade in The Abyss",
-            "icon": "51426851152396cb663af0cb7e6bc41f875aff6a",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1755693759,
-            "globalPct": 4.3
-          },
-          {
-            "apiName": "chal_one_arm_abyss",
-            "name": "One-Armed - The Abyss",
-            "description": "Win a run with One-Armed in The Abyss",
-            "icon": "23d9fb12eeaef1f9179dd6fe0783255126d47755",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1751144999,
-            "globalPct": 4.4
-          },
-          {
-            "apiName": "chal_bull_abyss",
-            "name": "Bull - The Abyss",
-            "description": "Win a run with Bull in The Abyss",
-            "icon": "757fc8f0b4c157d08d38e11615c65f57005d7fb3",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1755702434,
-            "globalPct": 5.6
-          },
-          {
-            "apiName": "chal_soldier_abyss",
-            "name": "Soldier - The Abyss",
-            "description": "Win a run with Soldier in The Abyss",
-            "icon": "58c5cfab85da299277842f7c0333d3bf1b2b47f7",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1755720511,
-            "globalPct": 4.5
-          },
-          {
-            "apiName": "chal_masochist_abyss",
-            "name": "Masochist - The Abyss",
-            "description": "Win a run with Masochist in The Abyss",
-            "icon": "e7499ff90dde5bb1d888adb8b2ad29252021c3f0",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1755722554,
-            "globalPct": 4.3
-          },
-          {
-            "apiName": "chal_knight_abyss",
-            "name": "Knight - The Abyss",
-            "description": "Win a run with Knight in The Abyss",
-            "icon": "912d247d5454177b8325f9ab7728026616be8e1a",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1755774208,
-            "globalPct": 4.6
-          },
-          {
-            "apiName": "chal_demon_abyss",
-            "name": "Demon - The Abyss",
-            "description": "Win a run with Demon in The Abyss",
-            "icon": "9afae46a8ad3fe2f2edce059a7bf6e21a6a21051",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1755776544,
-            "globalPct": 5
-          },
-          {
-            "apiName": "chal_baby_abyss",
-            "name": "Baby - The Abyss",
-            "description": "Win a run with Baby in The Abyss",
-            "icon": "1f6c8250c4c26fe2658de832b685e363e0c2aaf3",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1755807470,
-            "globalPct": 5
-          },
-          {
-            "apiName": "chal_vagabond_abyss",
-            "name": "Vagabond - The Abyss",
-            "description": "Win a run with Vagabond in The Abyss",
-            "icon": "99e2a750de7f27ac547f8ee655a580706ce06207",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1755809581,
-            "globalPct": 3.8
-          },
-          {
-            "apiName": "chal_technomage_abyss",
-            "name": "Technomage - The Abyss",
-            "description": "Win a run with Technomage in The Abyss",
-            "icon": "861a6c0d792d36f7c5c5504593af623ece9e034c",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1755859474,
-            "globalPct": 4.7
-          },
-          {
-            "apiName": "chal_vampire_abyss",
-            "name": "Vampire - The Abyss",
-            "description": "Win a run with Vampire in The Abyss",
-            "icon": "a90d21595ab74e7323cc38fbb108a56db664d4d6",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1755862483,
-            "globalPct": 4
-          },
-          {
-            "apiName": "chal_sailor_abyss",
-            "name": "Sailor - The Abyss",
-            "description": "Win a run with Sailor in The Abyss",
-            "icon": "f937518bf13d5c03c2d0f6ed12966c7a8dd274f3",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1755885889,
-            "globalPct": 5.4
-          },
-          {
-            "apiName": "chal_curious_abyss",
-            "name": "Curious - The Abyss",
-            "description": "Win a run with Curious in The Abyss",
-            "icon": "4b4c4c97436fb7f958b11aed78d7733df2014337",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1755887519,
-            "globalPct": 4.2
-          },
-          {
-            "apiName": "chal_builder_abyss",
-            "name": "Builder - The Abyss",
-            "description": "Win a run with Builder in The Abyss",
-            "icon": "0b5afa36b7e94c8480db095c3b9802a36088aa8d",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1755889752,
-            "globalPct": 5.1
-          },
-          {
-            "apiName": "chal_captain_abyss",
-            "name": "Captain - The Abyss",
-            "description": "Win a run with Captain in The Abyss",
-            "icon": "f0d0578d03203005fe51880de5e54e2fe32a9132",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1755899889,
-            "globalPct": 4
-          },
-          {
-            "apiName": "chal_creature_abyss",
-            "name": "Creature - The Abyss",
-            "description": "Win a run with Creature in The Abyss",
-            "icon": "a25d05b2c4c64e78b0f7bd0e34391970ec640c2e",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1755963190,
-            "globalPct": 6.4
-          },
-          {
-            "apiName": "chal_chef_abyss",
-            "name": "Chef - The Abyss",
-            "description": "Win a run with Chef in The Abyss",
-            "icon": "382f3971424f19d7de1b413be057c6de1847fc55",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1755964793,
-            "globalPct": 3.9
-          },
-          {
-            "apiName": "chal_druid_abyss",
-            "name": "Druid - The Abyss",
-            "description": "Win a run with Druid in The Abyss",
-            "icon": "f2a5a9fc91b8a0ed6a4919994e2685bc0f7caad1",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1755983764,
-            "globalPct": 4.7
-          },
-          {
-            "apiName": "chal_dwarf_abyss",
-            "name": "Dwarf - The Abyss",
-            "description": "Win a run with Dwarf in The Abyss",
-            "icon": "c9c58f55df7f9bf67e0736ac5e694ff435cecaa0",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1756027380,
-            "globalPct": 3.6
-          },
-          {
-            "apiName": "chal_gangster_abyss",
-            "name": "Gangster - The Abyss",
-            "description": "Win a run with Gangster in The Abyss",
-            "icon": "adbadebe122475fba253b14b845c371041b48549",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1756066743,
-            "globalPct": 4
-          },
-          {
-            "apiName": "chal_diver_abyss",
-            "name": "Diver - The Abyss",
-            "description": "Win a run with Diver in The Abyss",
-            "icon": "bf0f4414371101130ad536d26c0f540a10ea3871",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1756110952,
-            "globalPct": 4.5
-          },
-          {
-            "apiName": "chal_hiker_abyss",
-            "name": "Hiker - The Abyss",
-            "description": "Win a run with Hiker in The Abyss",
-            "icon": "ce7e3d2daa040430c77ec85794af0a7c63f4b2b4",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1756112742,
-            "globalPct": 4.4
-          },
-          {
-            "apiName": "chal_buccaneer_abyss",
-            "name": "Buccaneer - The Abyss",
-            "description": "Win a run with Buccaneer in The Abyss",
-            "icon": "6044e36df998f1b81d8ee6e685ca87d94a02ef9b",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1756118847,
-            "globalPct": 4.7
-          },
-          {
-            "apiName": "chal_ogre_abyss",
-            "name": "Ogre - The Abyss",
-            "description": "Win a run with Ogre in The Abyss",
-            "icon": "f01f741f2c4c8bb45218320e791bb4ba8c41daba",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1756121799,
-            "globalPct": 4.6
-          },
-          {
-            "apiName": "chal_romantic_abyss",
-            "name": "Romantic - The Abyss",
-            "description": "Win a run with Romantic in The Abyss",
-            "icon": "fe7526e4a7d9ce9621b327bda05c16a50f54994a",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1756125259,
-            "globalPct": 3.6
-          },
-          {
-            "apiName": "chal_beast_master",
-            "name": "Beast Master",
-            "description": "Win a run with Beast Master",
-            "icon": "b9ab40c4cc8fe1db74d1bedb9b6db10dc9988828",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1774436073,
-            "globalPct": 4.4
-          },
-          {
-            "apiName": "chal_difficulty_6",
-            "name": "Nightmare",
-            "description": "Win a run in Nightmare",
-            "icon": "6b76c6223473b607a24d003260dad3260f8b7db6",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1780902339,
-            "globalPct": 2.6
-          },
-          {
-            "apiName": "chal_wounded",
-            "name": "Wounded",
-            "description": "Win a run with Wounded",
-            "icon": "f65d165cec465c0b63f39457583a892881972db0",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1780903910,
-            "globalPct": 1.6
-          }
-        ]
-      }
+      "appId": 3809900,
+      "name": "Habbo Hotel: Origins",
+      "playtimeHours": 148.1,
+      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/3809900/711460e96508785cefae53b05debeff63f4ad930.jpg",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/3809900/header.jpg",
+      "genres": [],
+      "playerModes": [],
+      "hardwareSupport": [],
+      "releaseDate": null,
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3809900/75bbbb3348f27099951079822249bd4bda81966d/library_capsule_2x.jpg",
+      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3809900/e04036cdb75e1da7a3c158b72edb029dffdd8644/library_header_2x.jpg",
+      "achievements": null
     },
     {
       "appId": 602960,
@@ -51065,20 +51079,6 @@
           }
         ]
       }
-    },
-    {
-      "appId": 3809900,
-      "name": "Habbo Hotel: Origins",
-      "playtimeHours": 137.1,
-      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/3809900/711460e96508785cefae53b05debeff63f4ad930.jpg",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/3809900/header.jpg",
-      "genres": [],
-      "playerModes": [],
-      "hardwareSupport": [],
-      "releaseDate": null,
-      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3809900/75bbbb3348f27099951079822249bd4bda81966d/library_capsule_2x.jpg",
-      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3809900/e04036cdb75e1da7a3c158b72edb029dffdd8644/library_header_2x.jpg",
-      "achievements": null
     },
     {
       "appId": 1091500,
@@ -145169,6 +145169,20 @@
       }
     },
     {
+      "appId": 398710,
+      "name": "Timberman",
+      "playtimeHours": 19,
+      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/398710/fa15e1b976f0e202c763c176c849a98e03d36559.jpg",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/398710/header.jpg",
+      "genres": [],
+      "playerModes": [],
+      "hardwareSupport": [],
+      "releaseDate": null,
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/398710/library_600x900_2x.jpg",
+      "libraryHeaderUrl": null,
+      "achievements": null
+    },
+    {
       "appId": 550010,
       "name": "Happy Room",
       "playtimeHours": 19,
@@ -170002,20 +170016,6 @@
           }
         ]
       }
-    },
-    {
-      "appId": 398710,
-      "name": "Timberman",
-      "playtimeHours": 14.8,
-      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/398710/fa15e1b976f0e202c763c176c849a98e03d36559.jpg",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/398710/header.jpg",
-      "genres": [],
-      "playerModes": [],
-      "hardwareSupport": [],
-      "releaseDate": null,
-      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/398710/library_600x900_2x.jpg",
-      "libraryHeaderUrl": null,
-      "achievements": null
     },
     {
       "appId": 409710,
@@ -264836,6 +264836,18 @@
       }
     },
     {
+      "appId": 315430,
+      "name": "Polarity",
+      "playtimeHours": 3.6,
+      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/315430/65a5e1336816df79435ac5164644c62380c3f133.jpg",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/315430/header.jpg",
+      "genres": [],
+      "playerModes": [],
+      "hardwareSupport": [],
+      "releaseDate": null,
+      "achievements": null
+    },
+    {
       "appId": 1738610,
       "name": "First Class Escape: The Train of Thought",
       "playtimeHours": 3.6,
@@ -270709,123 +270721,6 @@
             "unlocked": true,
             "unlockTime": 1791958636,
             "globalPct": 84.7
-          }
-        ]
-      }
-    },
-    {
-      "appId": 315430,
-      "name": "Polarity",
-      "playtimeHours": 3.1,
-      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/315430/65a5e1336816df79435ac5164644c62380c3f133.jpg",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/315430/header.jpg",
-      "genres": [],
-      "playerModes": [],
-      "hardwareSupport": [],
-      "releaseDate": null,
-      "achievements": {
-        "total": 10,
-        "unlocked": 8,
-        "items": [
-          {
-            "apiName": "FINISH_SOLO",
-            "name": "No Going Back",
-            "description": "Complete the single player campaign",
-            "icon": "bb70c2c5fff35c873a7eca3986a59e1ea1f4eab1",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1530365614,
-            "globalPct": 19.7
-          },
-          {
-            "apiName": "FINISH_BONUS",
-            "name": "Enthusiast",
-            "description": "Complete all the bonus levels.",
-            "icon": "a475979f0b819111685d12af9233c6d5b5be647a",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1530443893,
-            "globalPct": 12.1
-          },
-          {
-            "apiName": "FINISH_COOP",
-            "name": "Best Friends Forever",
-            "description": "Finish the cooperative campaign.",
-            "icon": "662a79fb23aaf3c32b3d7af2609f3dfa8c7a1fb2",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 6.2
-          },
-          {
-            "apiName": "COOP_FIRST",
-            "name": "Two Heads",
-            "description": "Finish your first Cooperative level.",
-            "icon": "6bec3880f656a1a1b909f059fa63851631276a65",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1530366113,
-            "globalPct": 8.8
-          },
-          {
-            "apiName": "DATA_LOW",
-            "name": "Data Miner",
-            "description": "Collected 30 Data Fragments",
-            "icon": "058c9ee04b12238a0f48d5dffb9849d563bb95c1",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1530365373,
-            "globalPct": 21.1
-          },
-          {
-            "apiName": "DATA_MEDIUM",
-            "name": "Data Thief",
-            "description": "Collected 60 Data Fragments.",
-            "icon": "d78634616c462b177aa592f1b6bfa37db7c04ac2",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1530443691,
-            "globalPct": 12
-          },
-          {
-            "apiName": "DATA_ALL",
-            "name": "Source Controller",
-            "description": "Collected all 111 Data Fragments.",
-            "icon": "c185965269ee1511fa5ad88a674a169c973d2e56",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 5.8
-          },
-          {
-            "apiName": "BOING",
-            "name": "Boing!",
-            "description": "Use 10 Jump Pads in any mode.",
-            "icon": "7f4be9a6ca005023cb4839ec44b45dadcbcc5d94",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1457747504,
-            "globalPct": 43.7
-          },
-          {
-            "apiName": "DESTROY_CUBE",
-            "name": "Companionless Cube",
-            "description": "Destroy 10 Cubes.",
-            "icon": "92384c50ea7a8427ddfebe5388305078d3c7de9c",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1530366228,
-            "globalPct": 17.5
-          },
-          {
-            "apiName": "FIRST_DEATH",
-            "name": "Everybody falls the first time",
-            "description": "",
-            "icon": "028dcf3f0cff6516fec28da7e04f945807a876ba",
-            "hidden": true,
-            "unlocked": true,
-            "unlockTime": 1430832442,
-            "globalPct": 59.8
           }
         ]
       }
@@ -328366,6 +328261,20 @@
       }
     },
     {
+      "appId": 590830,
+      "name": "s&box",
+      "playtimeHours": 0.2,
+      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/590830/07c8144ef8eb4b0522e7a64429f8f187ff01ee25.jpg",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/590830/header.jpg",
+      "genres": [],
+      "playerModes": [],
+      "hardwareSupport": [],
+      "releaseDate": null,
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/590830/3d218db90a2d67b112bd2fbb5e498407b6c349b0/library_capsule_2x.jpg",
+      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/590830/aa0777505c9ed7daaa5c8257f6e98fd194cf3f8e/library_header_2x.jpg",
+      "achievements": null
+    },
+    {
       "appId": 291010,
       "name": "The Hat Man: Shadow Ward",
       "playtimeHours": 0.1,
@@ -346138,7 +346047,7 @@
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/393380/98a2fb72a788b60361f98ea07d1584ced808bcaa/library_600x900_2x.jpg",
       "libraryHeaderUrl": null,
       "achievements": {
-        "total": 0,
+        "total": 24,
         "unlocked": 0
       }
     },
@@ -384350,7 +384259,7 @@
       "dateAdded": 1683631048,
       "priority": 0,
       "name": "Amazing Frog?",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/332570/822e30280a7320a70c6ed05cb7b0eb7e504b33c8/header_alt_assets_8.jpg?t=1796207354",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/332570/6d661c0b1c15e3f23c62b6926c5a6e08261f261d/header.jpg?t=1796207354",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/332570/121b870d05059835a0a47783a1fc9bc5ec798046/library_capsule_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/332570/6d661c0b1c15e3f23c62b6926c5a6e08261f261d/library_header_2x.jpg"
     },
@@ -384680,7 +384589,7 @@
       "dateAdded": 1733525425,
       "priority": 0,
       "name": "The Precinct",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/490110/header.jpg?t=1790692291",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/490110/c350567118fa7244a88eab1b880a166407287296/header_alt_assets_10.jpg?t=1797437509",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/490110/fed8d0b39fb24ec4abd31598865d95a4ef0dac37/library_600x900_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/490110/2565fa557c446bcce9392b52492123721956723a/library_header_2x.jpg"
     },
@@ -385066,15 +384975,6 @@
       "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/589940/header.jpg?t=1755248983",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/589940/library_600x900_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/589940/library_header_2x.jpg"
-    },
-    {
-      "appId": 590830,
-      "dateAdded": 1731439715,
-      "priority": 0,
-      "name": "s&box",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/590830/950e1a6fc78471d0e622e7f1c41ef2532b0e4ec3/header.jpg?t=1797350395",
-      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/590830/3d218db90a2d67b112bd2fbb5e498407b6c349b0/library_capsule_2x.jpg",
-      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/590830/aa0777505c9ed7daaa5c8257f6e98fd194cf3f8e/library_header_2x.jpg"
     },
     {
       "appId": 592260,
@@ -385684,7 +385584,7 @@
       "dateAdded": 1513676746,
       "priority": 374,
       "name": "Rumu",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/723270/header.jpg",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/723270/header.jpg?t=1719898076",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/723270/library_600x900_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/723270/library_header.jpg"
     },
@@ -385693,7 +385593,7 @@
       "dateAdded": 1542817871,
       "priority": 375,
       "name": "Protocol",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/724490/header.jpg",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/724490/header.jpg?t=1772625495",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/724490/library_600x900_2x.jpg"
     },
     {
@@ -385701,7 +385601,7 @@
       "dateAdded": 1601992285,
       "priority": 0,
       "name": "Overcrowd: A Commute 'Em Up",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/726110/header.jpg",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/726110/header.jpg?t=1772571372",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/726110/library_600x900_2x.jpg"
     },
     {
@@ -385709,7 +385609,7 @@
       "dateAdded": 1630055890,
       "priority": 0,
       "name": "City Game Studio: Your Game Dev Adventure Begins",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/726840/header.jpg",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/726840/d0d8ecec10628e5e78f1b96971a4f2ec4e5667bc/header_alt_assets_19.jpg?t=1795510915",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/726840/967c9748ab92537731b85e06302b3586a4e0a0e4/library_capsule_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/726840/f0bc98220b4dbb35d505112bf2a15b99ecd9c9cd/library_header_2x.jpg"
     },
@@ -385718,7 +385618,7 @@
       "dateAdded": 1628456341,
       "priority": 0,
       "name": "App 727930",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/727930/header.jpg",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/727930/header.jpg?t=1751545238",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/727930/library_600x900_2x.jpg"
     },
     {
@@ -385726,7 +385626,7 @@
       "dateAdded": 1555281019,
       "priority": 381,
       "name": "Voxel Tycoon",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/732050/header.jpg",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/732050/header.jpg?t=1783208264",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/732050/library_600x900_2x.jpg"
     },
     {
@@ -385734,7 +385634,7 @@
       "dateAdded": 1509560660,
       "priority": 383,
       "name": "EMERGENCY 20",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/735280/header.jpg",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/735280/header.jpg?t=1667223561",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/735280/library_600x900_2x.jpg"
     },
     {
@@ -385742,7 +385642,7 @@
       "dateAdded": 1524265466,
       "priority": 385,
       "name": "Squad 44",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/736220/header.jpg",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/736220/header.jpg?t=1790967343",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/736220/fae382a414c681d84f743a85cef8bf33352e5eaf/library_capsule_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/736220/d9ab5f721701f675483d8b93ed61831f54425088/library_header_2x.jpg"
     },
@@ -385758,7 +385658,7 @@
       "dateAdded": 1538501315,
       "priority": 392,
       "name": "Mega Man 11",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/742300/header.jpg",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/742300/header.jpg?t=1787717265",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/742300/library_600x900_2x.jpg"
     },
     {
@@ -385816,7 +385716,7 @@
       "dateAdded": 1592340823,
       "priority": 0,
       "name": "Outer Wilds",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/753640/079ae4a7ff4b5875adc5c63c4c0b84e5a3e6966b/header.jpg?t=1785424341",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/753640/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/753640/library_600x900_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/753640/cf6845ca2d307ea8da4af903f3596f521346839e/library_header_2x.jpg"
     },
@@ -386034,7 +385934,7 @@
       "dateAdded": 1528827082,
       "priority": 434,
       "name": "Assassin's Creed® Odyssey",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/812140/header.jpg",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/812140/header.jpg?t=1793886405",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/812140/library_600x900_2x.jpg"
     },
     {
@@ -387946,14 +387846,6 @@
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1188970/library_600x900_2x.jpg"
     },
     {
-      "appId": 1190000,
-      "dateAdded": 1623340816,
-      "priority": 0,
-      "name": "Car Mechanic Simulator 2021",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1190000/header.jpg",
-      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1190000/library_600x900_2x.jpg"
-    },
-    {
       "appId": 1190970,
       "dateAdded": 1672452143,
       "priority": 0,
@@ -388834,7 +388726,7 @@
       "dateAdded": 1655155587,
       "priority": 0,
       "name": "Cult of the Lamb",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1313140/header.jpg",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1313140/19f32bb477a6e9d058e05193b4e282149bd70644/header.jpg?t=1786554901",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1313140/e2e2cf16f2bffc9f4cb22d952442d328f48e908d/library_capsule_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1313140/459d929117b3cda8e57c7e13ef29e81b60a40619/library_header_2x.jpg"
     },
@@ -394488,7 +394380,7 @@
       "dateAdded": 1747490218,
       "priority": 0,
       "name": "S.T.A.L.K.E.R.: Shadow of Chornobyl - Enhanced Edition",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/2427410/header.jpg",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2427410/cbfdace69b303cb01148406c4bea37bb2c5d6cef/header.jpg?t=1771270054",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2427410/03f9e2a465493b4a2a8d3dbe84a9ceac069b85b4/library_600x900_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2427410/4236d50ae19c6a08c3fcd174664889fcdfdd5131/library_header_2x.jpg"
     },
@@ -394497,7 +394389,7 @@
       "dateAdded": 1747490217,
       "priority": 0,
       "name": "S.T.A.L.K.E.R.: Clear Sky - Enhanced Edition",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/2427420/header.jpg",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2427420/cc29f2e9bdc14922b5e43f5b34058e0f902bb4a9/header.jpg?t=1747757980",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2427420/8116d92ec345c9df9dc24a9262450fb6958a02ae/library_600x900_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2427420/03a843288971870a02a0c4aacf76976b279c7472/library_header_2x.jpg"
     },
@@ -394506,7 +394398,7 @@
       "dateAdded": 1747490215,
       "priority": 0,
       "name": "S.T.A.L.K.E.R.: Call of Prypiat - Enhanced Edition",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/2427430/header.jpg",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2427430/24ab390192735d4e56efc64f9135353457ac981c/header.jpg?t=1747757839",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2427430/99dd2e5c363eacb0aec4ffa7a998562eefa459dd/library_600x900_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2427430/ab801184465fa17a2f4b7052f72fb198aac0168c/library_header_2x.jpg"
     },
@@ -394551,7 +394443,7 @@
       "dateAdded": 1785512537,
       "priority": 0,
       "name": "Sephiria",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/2436940/header.jpg",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2436940/cb7dc6f4ed2f0012eb557365966be9b69815f7ae/header.jpg?t=1795155791",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2436940/39159a42dadad75a754ba2321849b74c4e2c0b55/library_capsule_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2436940/53d1971b367d7f310e50861e63a6af05c278f2b4/library_header_2x.jpg"
     },
@@ -394703,7 +394595,7 @@
       "dateAdded": 1760649996,
       "priority": 0,
       "name": "VOIN",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/2464530/header.jpg",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2464530/f2eb3d5638b70cbd59c2f5a70c35e36ce24dc678/header.jpg?t=1790863336",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2464530/3937ca1590f50ae43a79dbe21245292669eeb19a/library_capsule_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2464530/beddc0a20cde12a9db61cd2e56ec493e7d657e21/library_header_2x.jpg"
     },
@@ -398317,7 +398209,7 @@
       "dateAdded": 1738347392,
       "priority": 0,
       "name": "The Sims™ Legacy Collection",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/3314060/header.jpg",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3314060/header.jpg?t=1777389564",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3314060/4c790aa77af4f8b8e205809f90ab13878df4e769/library_600x900_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3314060/672b6431cfc85eaf3278fe1c8e008946fa0321e1/library_header_2x.jpg"
     },
@@ -398335,7 +398227,7 @@
       "dateAdded": 1782731000,
       "priority": 0,
       "name": "Trash Day",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/3314580/header.jpg",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3314580/6d7cb32debcbdba122624fae234c659cdff2b4bf/header.jpg?t=1796239607",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3314580/8568fac5db0976e24e98b9d2abb5d152ed379537/library_capsule_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3314580/1374e7fb0574d7bb74f35ebbb965a9ca5e0fa19a/library_header_2x.jpg"
     },
@@ -398344,7 +398236,7 @@
       "dateAdded": 1772826695,
       "priority": 0,
       "name": "Crimson Desert",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/3321460/header.jpg",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/236f3814be7a97d86831800691b6096d449222a8/header.jpg?t=1795743151",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/85f762166594b84330761c11d3106182634c882c/library_capsule_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/2a9754975cf3bbf08f89fd82d0e2400505a8f4b8/library_header_2x.jpg"
     },
@@ -404096,6 +403988,15 @@
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/3045200/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3045200/3403bbf90a40705a4ab60996d838f8716f74cbc6/library_capsule_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3045200/837f97bd8453ace5f5bea983d1f0f371a3064f39/library_header_2x.jpg"
+    },
+    {
+      "appId": 5337420,
+      "dateAdded": 1797443056,
+      "priority": 0,
+      "name": "App 5337420",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/5337420/header.jpg",
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5337420/48964628e7b22827bac18f63a3d3532552ee529b/library_capsule_2x.jpg",
+      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5337420/bcc85140481dfa52645e5fa76a847a22bb41010e/library_header_2x.jpg"
     }
   ]
 }
