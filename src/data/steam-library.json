@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-12-19T01:59:51.144Z",
+  "fetchedAt": "2026-12-20T01:46:13.371Z",
   "profile": {
     "steamId": "76561198063836659",
     "personaName": "Manxus",
     "avatarUrl": "https://avatars.steamstatic.com/f2ae06c1a578e40f3ebaa08c64d69c726a6026f0_full.jpg",
     "profileUrl": "https://steamcommunity.com/id/manxuss/",
-    "lastLogoff": 1797638539
+    "lastLogoff": 1797729938
   },
   "games": [
     {
@@ -34792,7 +34792,7 @@
     {
       "appId": 1267910,
       "name": "Melvor Idle",
-      "playtimeHours": 232.3,
+      "playtimeHours": 233.1,
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/1267910/88eca64c662c128de095b4e452881398ac71969c.jpg",
       "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1267910/header.jpg?t=1718290779",
       "genres": [
@@ -53598,7 +53598,7 @@
     {
       "appId": 1794680,
       "name": "Vampire Survivors",
-      "playtimeHours": 114.5,
+      "playtimeHours": 115.5,
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/1794680/3677cf1be3be1f4ea42261c62ce10519715ade58.jpg",
       "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1794680/header.jpg?t=1763675244",
       "genres": [
@@ -53622,7 +53622,7 @@
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1794680/55468ea70a08dcc84203cbf99d0575acf64e2b18/library_header_2x.jpg",
       "achievements": {
         "total": 501,
-        "unlocked": 291,
+        "unlocked": 306,
         "items": [
           {
             "apiName": "ReachLV5",
@@ -70256,7 +70256,7 @@
     {
       "appId": 306020,
       "name": "Bloons TD5",
-      "playtimeHours": 92.1,
+      "playtimeHours": 93.7,
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/306020/b584e669fff85196944f692bebce56200d52bd92.jpg",
       "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/306020/header.jpg?t=1770223235",
       "genres": [
@@ -70276,7 +70276,7 @@
       "libraryHeaderUrl": null,
       "achievements": {
         "total": 135,
-        "unlocked": 70,
+        "unlocked": 73,
         "items": [
           {
             "apiName": "BTD5_OnlyOne",
@@ -70654,8 +70654,8 @@
             "description": "Earn all 3 medals on North Pole co-op map",
             "icon": "41965d058375f8e9348a66eae921f3c86c3b199b",
             "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
+            "unlocked": true,
+            "unlockTime": 1797689273,
             "globalPct": 2.1
           },
           {
@@ -70714,8 +70714,8 @@
             "description": "Pop 50,000,000 bloons",
             "icon": "18e2622fb1b16035c1777c1a0b245689b515d2b5",
             "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
+            "unlocked": true,
+            "unlockTime": 1797686267,
             "globalPct": 5.5
           },
           {
@@ -71454,8 +71454,8 @@
             "description": "Earn all 3 medals on Checkers co-op map",
             "icon": "9c7ab2786c565c8498f91464fb1a07cc716639da",
             "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
+            "unlocked": true,
+            "unlockTime": 1797686429,
             "globalPct": 2.8
           },
           {
@@ -110312,207 +110312,9 @@
       }
     },
     {
-      "appId": 264710,
-      "name": "Subnautica",
-      "playtimeHours": 32.7,
-      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/264710/8a14ceef6e230330a916d7a6324b8c52d464d569.jpg",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/264710/header.jpg?t=1774323987",
-      "genres": [
-        "Adventure",
-        "Indie"
-      ],
-      "playerModes": [
-        "Single-player"
-      ],
-      "hardwareSupport": [
-        "Full controller support",
-        "VR Support",
-        "Remote Play on TV"
-      ],
-      "releaseDate": "Jan 23, 2018",
-      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/264710/library_600x900_2x.jpg",
-      "libraryHeaderUrl": null,
-      "achievements": {
-        "total": 17,
-        "unlocked": 17,
-        "items": [
-          {
-            "apiName": "DiveForTheVeryFirstTime",
-            "name": "Getting Your Feet Wet",
-            "description": "",
-            "icon": "89b61cdeb0e1b6d22532245ce394f00d0a4277e1",
-            "hidden": true,
-            "unlocked": true,
-            "unlockTime": 1558375502,
-            "globalPct": 89.7
-          },
-          {
-            "apiName": "RepairAuroraReactor",
-            "name": "Extinction Event Avoided",
-            "description": "",
-            "icon": "1c59192a1e1ce720cd3dc77a1ea4e663f1f5516f",
-            "hidden": true,
-            "unlocked": true,
-            "unlockTime": 1705516380,
-            "globalPct": 36.2
-          },
-          {
-            "apiName": "FindPrecursorGun",
-            "name": "Ancient Technologies",
-            "description": "",
-            "icon": "2f259d67e1dc3ef2b5e5ddc7be831913f31cb487",
-            "hidden": true,
-            "unlocked": true,
-            "unlockTime": 1558470975,
-            "globalPct": 44.2
-          },
-          {
-            "apiName": "FindPrecursorLavaCastleFacility",
-            "name": "Thermal Activity",
-            "description": "",
-            "icon": "7c1974d7b0f21d2468fe5b5502f199f5a29d9db3",
-            "hidden": true,
-            "unlocked": true,
-            "unlockTime": 1705760687,
-            "globalPct": 18.9
-          },
-          {
-            "apiName": "FindPrecursorLostRiverFacility",
-            "name": "Follow the Lost River",
-            "description": "",
-            "icon": "8ab1258816b3ac7335e8a47117c96873bc48ae0c",
-            "hidden": true,
-            "unlocked": true,
-            "unlockTime": 1705511590,
-            "globalPct": 23.3
-          },
-          {
-            "apiName": "FindPrecursorPrisonFacility",
-            "name": "Fourteen Thousand Leagues Under the Sea",
-            "description": "",
-            "icon": "66edf908be6a6173f888b5310cf2428a0b40a4e8",
-            "hidden": true,
-            "unlocked": true,
-            "unlockTime": 1705763548,
-            "globalPct": 18.4
-          },
-          {
-            "apiName": "CureInfection",
-            "name": "Optimal Health",
-            "description": "",
-            "icon": "5d53afaee44fab645a077d1fcb9ad4bfde5b1e55",
-            "hidden": true,
-            "unlocked": true,
-            "unlockTime": 1705776030,
-            "globalPct": 17.3
-          },
-          {
-            "apiName": "DeployTimeCapsule",
-            "name": "Leave Only Time Capsules",
-            "description": "",
-            "icon": "aa59a1fe5fbb7817c019ebc4231192bc46b2b135",
-            "hidden": true,
-            "unlocked": true,
-            "unlockTime": 1705779623,
-            "globalPct": 14.1
-          },
-          {
-            "apiName": "FindDegasiFloatingIslandsBase",
-            "name": "Seaside Living with an Ocean View",
-            "description": "",
-            "icon": "3c47b1e46f21afed1a296d4fe383722a7d312223",
-            "hidden": true,
-            "unlocked": true,
-            "unlockTime": 1559243330,
-            "globalPct": 42.2
-          },
-          {
-            "apiName": "FindDegasiJellyshroomCavesBase",
-            "name": "Follow the Degasi",
-            "description": "",
-            "icon": "530a49b76aad005d02e6cc3b6cf19b3fb60815e4",
-            "hidden": true,
-            "unlocked": true,
-            "unlockTime": 1705423090,
-            "globalPct": 32.6
-          },
-          {
-            "apiName": "FindDegasiDeepGrandReefBase",
-            "name": "Seamonsters",
-            "description": "",
-            "icon": "e67c2496dd850ae266c8222147a0b78fadaf0157",
-            "hidden": true,
-            "unlocked": true,
-            "unlockTime": 1705685729,
-            "globalPct": 23.1
-          },
-          {
-            "apiName": "BuildBase",
-            "name": "Settling in for the Long Haul",
-            "description": "",
-            "icon": "21fa099607c13201052f4ff3069586b03acc060f",
-            "hidden": true,
-            "unlocked": true,
-            "unlockTime": 1558380910,
-            "globalPct": 53.4
-          },
-          {
-            "apiName": "BuildSeamoth",
-            "name": "Personal Propulsion",
-            "description": "",
-            "icon": "86ebd72e1995e5e028d3349210a0a7edd35eb74a",
-            "hidden": true,
-            "unlocked": true,
-            "unlockTime": 1558468399,
-            "globalPct": 52.7
-          },
-          {
-            "apiName": "BuildCyclops",
-            "name": "40-foot Sub For One",
-            "description": "",
-            "icon": "05ff8c856aff58c01afdc178391cf91d23590c46",
-            "hidden": true,
-            "unlocked": true,
-            "unlockTime": 1705599719,
-            "globalPct": 33.9
-          },
-          {
-            "apiName": "BuildExosuit",
-            "name": "Ordered the Prawn",
-            "description": "",
-            "icon": "404e5925552ad55132869fd9793e573afb3966a8",
-            "hidden": true,
-            "unlocked": true,
-            "unlockTime": 1705596426,
-            "globalPct": 32.4
-          },
-          {
-            "apiName": "LaunchRocket",
-            "name": "Go Among the Stars",
-            "description": "",
-            "icon": "473d07e72c5c13d2d24cb1b96c779654a919979c",
-            "hidden": true,
-            "unlocked": true,
-            "unlockTime": 1705779623,
-            "globalPct": 14.1
-          },
-          {
-            "apiName": "HatchCutefish",
-            "name": "\"Man's Best Friend\"",
-            "description": "",
-            "icon": "7e5b3420b69b9077e7d068dc6f9c646725577599",
-            "hidden": true,
-            "unlocked": true,
-            "unlockTime": 1705695879,
-            "globalPct": 12
-          }
-        ]
-      }
-    },
-    {
       "appId": 2766910,
       "name": "PengPong",
-      "playtimeHours": 32.5,
+      "playtimeHours": 32.9,
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/2766910/10d6718b87ebc4212b195a4d63f1dee74ea0c9f0.jpg",
       "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2766910/8f95b9be5cb5fa43ca802c35045eab30057533d5/header.jpg?t=1794386513",
       "genres": [
@@ -111522,6 +111324,204 @@
             "unlocked": true,
             "unlockTime": 1795950622,
             "globalPct": 6.2
+          }
+        ]
+      }
+    },
+    {
+      "appId": 264710,
+      "name": "Subnautica",
+      "playtimeHours": 32.7,
+      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/264710/8a14ceef6e230330a916d7a6324b8c52d464d569.jpg",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/264710/header.jpg?t=1774323987",
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "playerModes": [
+        "Single-player"
+      ],
+      "hardwareSupport": [
+        "Full controller support",
+        "VR Support",
+        "Remote Play on TV"
+      ],
+      "releaseDate": "Jan 23, 2018",
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/264710/library_600x900_2x.jpg",
+      "libraryHeaderUrl": null,
+      "achievements": {
+        "total": 17,
+        "unlocked": 17,
+        "items": [
+          {
+            "apiName": "DiveForTheVeryFirstTime",
+            "name": "Getting Your Feet Wet",
+            "description": "",
+            "icon": "89b61cdeb0e1b6d22532245ce394f00d0a4277e1",
+            "hidden": true,
+            "unlocked": true,
+            "unlockTime": 1558375502,
+            "globalPct": 89.7
+          },
+          {
+            "apiName": "RepairAuroraReactor",
+            "name": "Extinction Event Avoided",
+            "description": "",
+            "icon": "1c59192a1e1ce720cd3dc77a1ea4e663f1f5516f",
+            "hidden": true,
+            "unlocked": true,
+            "unlockTime": 1705516380,
+            "globalPct": 36.2
+          },
+          {
+            "apiName": "FindPrecursorGun",
+            "name": "Ancient Technologies",
+            "description": "",
+            "icon": "2f259d67e1dc3ef2b5e5ddc7be831913f31cb487",
+            "hidden": true,
+            "unlocked": true,
+            "unlockTime": 1558470975,
+            "globalPct": 44.2
+          },
+          {
+            "apiName": "FindPrecursorLavaCastleFacility",
+            "name": "Thermal Activity",
+            "description": "",
+            "icon": "7c1974d7b0f21d2468fe5b5502f199f5a29d9db3",
+            "hidden": true,
+            "unlocked": true,
+            "unlockTime": 1705760687,
+            "globalPct": 18.9
+          },
+          {
+            "apiName": "FindPrecursorLostRiverFacility",
+            "name": "Follow the Lost River",
+            "description": "",
+            "icon": "8ab1258816b3ac7335e8a47117c96873bc48ae0c",
+            "hidden": true,
+            "unlocked": true,
+            "unlockTime": 1705511590,
+            "globalPct": 23.3
+          },
+          {
+            "apiName": "FindPrecursorPrisonFacility",
+            "name": "Fourteen Thousand Leagues Under the Sea",
+            "description": "",
+            "icon": "66edf908be6a6173f888b5310cf2428a0b40a4e8",
+            "hidden": true,
+            "unlocked": true,
+            "unlockTime": 1705763548,
+            "globalPct": 18.4
+          },
+          {
+            "apiName": "CureInfection",
+            "name": "Optimal Health",
+            "description": "",
+            "icon": "5d53afaee44fab645a077d1fcb9ad4bfde5b1e55",
+            "hidden": true,
+            "unlocked": true,
+            "unlockTime": 1705776030,
+            "globalPct": 17.3
+          },
+          {
+            "apiName": "DeployTimeCapsule",
+            "name": "Leave Only Time Capsules",
+            "description": "",
+            "icon": "aa59a1fe5fbb7817c019ebc4231192bc46b2b135",
+            "hidden": true,
+            "unlocked": true,
+            "unlockTime": 1705779623,
+            "globalPct": 14.1
+          },
+          {
+            "apiName": "FindDegasiFloatingIslandsBase",
+            "name": "Seaside Living with an Ocean View",
+            "description": "",
+            "icon": "3c47b1e46f21afed1a296d4fe383722a7d312223",
+            "hidden": true,
+            "unlocked": true,
+            "unlockTime": 1559243330,
+            "globalPct": 42.2
+          },
+          {
+            "apiName": "FindDegasiJellyshroomCavesBase",
+            "name": "Follow the Degasi",
+            "description": "",
+            "icon": "530a49b76aad005d02e6cc3b6cf19b3fb60815e4",
+            "hidden": true,
+            "unlocked": true,
+            "unlockTime": 1705423090,
+            "globalPct": 32.6
+          },
+          {
+            "apiName": "FindDegasiDeepGrandReefBase",
+            "name": "Seamonsters",
+            "description": "",
+            "icon": "e67c2496dd850ae266c8222147a0b78fadaf0157",
+            "hidden": true,
+            "unlocked": true,
+            "unlockTime": 1705685729,
+            "globalPct": 23.1
+          },
+          {
+            "apiName": "BuildBase",
+            "name": "Settling in for the Long Haul",
+            "description": "",
+            "icon": "21fa099607c13201052f4ff3069586b03acc060f",
+            "hidden": true,
+            "unlocked": true,
+            "unlockTime": 1558380910,
+            "globalPct": 53.4
+          },
+          {
+            "apiName": "BuildSeamoth",
+            "name": "Personal Propulsion",
+            "description": "",
+            "icon": "86ebd72e1995e5e028d3349210a0a7edd35eb74a",
+            "hidden": true,
+            "unlocked": true,
+            "unlockTime": 1558468399,
+            "globalPct": 52.7
+          },
+          {
+            "apiName": "BuildCyclops",
+            "name": "40-foot Sub For One",
+            "description": "",
+            "icon": "05ff8c856aff58c01afdc178391cf91d23590c46",
+            "hidden": true,
+            "unlocked": true,
+            "unlockTime": 1705599719,
+            "globalPct": 33.9
+          },
+          {
+            "apiName": "BuildExosuit",
+            "name": "Ordered the Prawn",
+            "description": "",
+            "icon": "404e5925552ad55132869fd9793e573afb3966a8",
+            "hidden": true,
+            "unlocked": true,
+            "unlockTime": 1705596426,
+            "globalPct": 32.4
+          },
+          {
+            "apiName": "LaunchRocket",
+            "name": "Go Among the Stars",
+            "description": "",
+            "icon": "473d07e72c5c13d2d24cb1b96c779654a919979c",
+            "hidden": true,
+            "unlocked": true,
+            "unlockTime": 1705779623,
+            "globalPct": 14.1
+          },
+          {
+            "apiName": "HatchCutefish",
+            "name": "\"Man's Best Friend\"",
+            "description": "",
+            "icon": "7e5b3420b69b9077e7d068dc6f9c646725577599",
+            "hidden": true,
+            "unlocked": true,
+            "unlockTime": 1705695879,
+            "globalPct": 12
           }
         ]
       }
@@ -290934,6 +290934,339 @@
       }
     },
     {
+      "appId": 5711280,
+      "name": "Vampire Party",
+      "playtimeHours": 1.2,
+      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/5711280/0fa7ff629242649b950b3194415bdd26b15d7da1.jpg",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5711280/621a051d00730c1833ef5745e105aeb2fa2803b2/header.jpg?t=1797637102",
+      "genres": [
+        "Action",
+        "Casual"
+      ],
+      "playerModes": [
+        "Single-player",
+        "Multi-player",
+        "Online PvP",
+        "Shared/Split Screen PvP",
+        "Co-op",
+        "Online Co-op",
+        "Shared/Split Screen Co-op"
+      ],
+      "hardwareSupport": [
+        "Full controller support",
+        "Remote Play Together"
+      ],
+      "releaseDate": "18 Dec, 2026",
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5711280/2c71486594e81e62498728c4298ddea7c0d2c1e2/library_capsule_2x.jpg",
+      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5711280/2b0ccd668e32e2a3f25c9e4c4b3f1ba3da2630ea/library_header_2x.jpg",
+      "achievements": {
+        "total": 30,
+        "unlocked": 22,
+        "items": [
+          {
+            "apiName": "PLAY_PLAIN",
+            "name": "Inlaid Library Party",
+            "description": "Play a full round in Green Acres.",
+            "icon": "1e8635eb21befa5993269ed5333ee5ac2147609d",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1797721976,
+            "globalPct": 60.2
+          },
+          {
+            "apiName": "PLAY_LIBRARY",
+            "name": "Mazerella Party",
+            "description": "Play a full round in Inlaid Library.",
+            "icon": "275d096bb8be45bf83718ac35cbdc39da8895efa",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1797722328,
+            "globalPct": 41.2
+          },
+          {
+            "apiName": "PLAY_MAZERELLA",
+            "name": "Tiny Bridge Party",
+            "description": "Play a full round in Mazerella.",
+            "icon": "fb4c8906b0f347e1503995bfe24700918f746ef9",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1797722691,
+            "globalPct": 31.5
+          },
+          {
+            "apiName": "PLAY_TINY_BRIDGE",
+            "name": "Planar Bazaar, CB Beach.",
+            "description": "Play a full round in Tiny Bridge.",
+            "icon": "b090e939debc0f0577f210185ded834debdfa756",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1797722993,
+            "globalPct": 26.1
+          },
+          {
+            "apiName": "PLAY_CB_BEACH",
+            "name": "Il Molise",
+            "description": "Play a full round in CB Beach.",
+            "icon": "345facf15c77e4d86f90255b4dfa80769d2f1d4d",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1797723277,
+            "globalPct": 22.1
+          },
+          {
+            "apiName": "PLAY_MOLISE",
+            "name": "Space 54",
+            "description": "Play a full round in Il Molise.",
+            "icon": "09b36262c28b1a6ed5f060656b6429ecca580b95",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1797723787,
+            "globalPct": 18.7
+          },
+          {
+            "apiName": "PLAY_SPACE54",
+            "name": "Westwoods",
+            "description": "Play a full round in Space 54.",
+            "icon": "478aac3953787f607dd1c6b11039f27cfa7e0737",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1797724109,
+            "globalPct": 16.7
+          },
+          {
+            "apiName": "PLAY_WESTWOODS",
+            "name": "Biggus Discus",
+            "description": "Play a full round in Westwoods.",
+            "icon": "77d2faa551dda93a420a63aa4a39940ca279be59",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1797724474,
+            "globalPct": 14.6
+          },
+          {
+            "apiName": "PLAY_BIGGUS_DISCUS",
+            "name": "Whiteout",
+            "description": "Play a full round in Biggus Discus.",
+            "icon": "f465e843fe64eee49f9d264650aa37237974de01",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1797724774,
+            "globalPct": 13
+          },
+          {
+            "apiName": "PLAY_WHITEOUT",
+            "name": "Laborratory",
+            "description": "Play a full round in Whiteout.",
+            "icon": "64ec4de6b09daf9ed807328151c83654b74493c8",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1797725044,
+            "globalPct": 11.9
+          },
+          {
+            "apiName": "PLAY_LABORRATORY",
+            "name": "The Coop, Weapon stock",
+            "description": "Play a full round in Laborratory.",
+            "icon": "0d35b3a14c3bc44e5dcc04898013dad400d0f2eb",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1797725435,
+            "globalPct": 11.1
+          },
+          {
+            "apiName": "RECRUIT_CHULA_REH",
+            "name": "Chula-Reh",
+            "description": "Recruit Chula-Reh.",
+            "icon": "fe7e853b04ef5cab1d50fe1517e1810b9322eb20",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 6.5
+          },
+          {
+            "apiName": "RECRUIT_MORTACCIO",
+            "name": "Mortaccio",
+            "description": "Recruit Mortaccio.",
+            "icon": "15e6cde008d2749ea5d1defbc724b9915c3cd32a",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1797725564,
+            "globalPct": 7.1
+          },
+          {
+            "apiName": "RECRUIT_AMBROJOE",
+            "name": "Sir Ambrojoe",
+            "description": "Recruit Sir Ambrojoe.",
+            "icon": "f547561f1c8231dfef272f740532ef8ef1642a6a",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 5.9
+          },
+          {
+            "apiName": "RECRUIT_AMBERBORNE",
+            "name": "Amberborne",
+            "description": "Recruit Amberborne.",
+            "icon": "0b18f8cb9fdc5422694b8b1496d8c48d71ac107e",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1797725930,
+            "globalPct": 5.4
+          },
+          {
+            "apiName": "RECRUIT_BIANCA_RAMBA",
+            "name": "Bianca Ramba",
+            "description": "Recruit Bianca Ramba.",
+            "icon": "1cdecdcfc77bd5f1d03f583d96008dfb9d213924",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 5.5
+          },
+          {
+            "apiName": "COFFIN_POE",
+            "name": "Poe Ratcho",
+            "description": "Find Poe Ratcho's Coffin.",
+            "icon": "aa94aae99215a451f09a8866ab28bd718ca7e769",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1797723516,
+            "globalPct": 20.4
+          },
+          {
+            "apiName": "COFFIN_PEPPINO",
+            "name": "Peppino",
+            "description": "Find Peppino's Coffin.",
+            "icon": "13d5f244d183e45e0967b3f640b4b12dc5833b58",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1797725239,
+            "globalPct": 13.9
+          },
+          {
+            "apiName": "COFFIN_GALLO",
+            "name": "Iguana Gallo Valletto",
+            "description": "Find Iguana Gallo Valletto's Coffin.",
+            "icon": "50564e0e23cfe0423f8214fcebccd531ee72ccbd",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1797725631,
+            "globalPct": 10.4
+          },
+          {
+            "apiName": "COFFIN_ROSE_DE_INFERNAS",
+            "name": "Rose de Infernas",
+            "description": "Find Rose De Infernas' Coffin.",
+            "icon": "24d8a1244f5520cc897cf8ec71fb1dd83f76b68d",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 6.9
+          },
+          {
+            "apiName": "BUY_KING_BIBLE",
+            "name": "King Bible",
+            "description": "Buy the King Bible.",
+            "icon": "0ec56e6efd646a66b8ab3f7f3d06927adc7f286e",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1797725545,
+            "globalPct": 8.3
+          },
+          {
+            "apiName": "BUY_RUNETRACER",
+            "name": "Runetracer",
+            "description": "Buy the Runetracer.",
+            "icon": "36f9a2c23b51b4a08fed906c973c735b068b9c3b",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1797723344,
+            "globalPct": 8.9
+          },
+          {
+            "apiName": "BUY_SANTA_WATER",
+            "name": "Santa Water",
+            "description": "Buy the Santa Water.",
+            "icon": "7f95484c4bb0ba8edd86dbea1d33267d521ef775",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1797725543,
+            "globalPct": 8
+          },
+          {
+            "apiName": "BUY_LIGHTNING_RING",
+            "name": "Lightning Ring",
+            "description": "Buy the Lightning Ring.",
+            "icon": "bfad8025d1458dc5a93296d9d6ad907571e12e67",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1797725545,
+            "globalPct": 7.9
+          },
+          {
+            "apiName": "BUY_PEACHONE",
+            "name": "Peachone & Ebony Wings",
+            "description": "Buy the Peachone & Ebony Wings.",
+            "icon": "1fd26c5cfb2ccea2689b70df90e6d047c5e8d5ac",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1797725546,
+            "globalPct": 8.3
+          },
+          {
+            "apiName": "BUY_TONNADO",
+            "name": "Tonnado",
+            "description": "Buy the Tonnado.",
+            "icon": "94664226a79f7e9156354addf684969e78b017bf",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1797725546,
+            "globalPct": 4.7
+          },
+          {
+            "apiName": "BUY_CELESTIAL_DUSTING",
+            "name": "Celestial Dusting",
+            "description": "Buy the Celestial Dusting.",
+            "icon": "5e2d0c401d7db5184568aba9e29bd01de1656758",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 4
+          },
+          {
+            "apiName": "BUY_SONG_OF_MANA",
+            "name": "Song of Mana",
+            "description": "Buy the Song of Mana.",
+            "icon": "ac6cfb4e384975b0673b6d9f7d6ced1b7b712dd7",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 4
+          },
+          {
+            "apiName": "BUY_CLOCK_LANCET",
+            "name": "Clock Lancet",
+            "description": "Buy the Clock Lancet.",
+            "icon": "39fe9db32a5f383930c4050006310a460c48b9f7",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 3.7
+          },
+          {
+            "apiName": "BUY_PENTAGRAM",
+            "name": "Pentagram",
+            "description": "Buy the Pentagram.",
+            "icon": "ae210c160cf8afd99bbab135d5b6eaa5ed3e34df",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 3.7
+          }
+        ]
+      }
+    },
+    {
       "appId": 328500,
       "name": "Potatoman Seeks the Troof",
       "playtimeHours": 1.2,
@@ -348068,7 +348401,10 @@
       "playerModes": [],
       "hardwareSupport": [],
       "releaseDate": null,
-      "achievements": null
+      "achievements": {
+        "total": 34,
+        "unlocked": 0
+      }
     },
     {
       "appId": 586970,
@@ -376445,37 +376781,6 @@
         "total": 68,
         "unlocked": 0
       }
-    },
-    {
-      "appId": 5711280,
-      "name": "Vampire Party",
-      "playtimeHours": 0,
-      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/5711280/0fa7ff629242649b950b3194415bdd26b15d7da1.jpg",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5711280/621a051d00730c1833ef5745e105aeb2fa2803b2/header.jpg?t=1797637102",
-      "genres": [
-        "Action",
-        "Casual"
-      ],
-      "playerModes": [
-        "Single-player",
-        "Multi-player",
-        "Online PvP",
-        "Shared/Split Screen PvP",
-        "Co-op",
-        "Online Co-op",
-        "Shared/Split Screen Co-op"
-      ],
-      "hardwareSupport": [
-        "Full controller support",
-        "Remote Play Together"
-      ],
-      "releaseDate": "18 Dec, 2026",
-      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5711280/2c71486594e81e62498728c4298ddea7c0d2c1e2/library_capsule_2x.jpg",
-      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5711280/2b0ccd668e32e2a3f25c9e4c4b3f1ba3da2630ea/library_header_2x.jpg",
-      "achievements": {
-        "total": 30,
-        "unlocked": 0
-      }
     }
   ],
   "wishlist": [
@@ -376820,7 +377125,7 @@
       "dateAdded": 1683631048,
       "priority": 0,
       "name": "Amazing Frog?",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/332570/6d661c0b1c15e3f23c62b6926c5a6e08261f261d/header.jpg?t=1796207354",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/332570/368b5b9ffedd8eaf0a26b338a27a786fcc99e292/header_alt_assets_9.jpg?t=1797687019",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/332570/121b870d05059835a0a47783a1fc9bc5ec798046/library_capsule_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/332570/6d661c0b1c15e3f23c62b6926c5a6e08261f261d/library_header_2x.jpg"
     },
@@ -378212,7 +378517,7 @@
       "dateAdded": 1635094925,
       "priority": 0,
       "name": "Kingdom Workshop",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/741340/header.jpg"
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/741340/header.jpg?t=1634111960"
     },
     {
       "appId": 742300,
@@ -378227,7 +378532,7 @@
       "dateAdded": 1560357191,
       "priority": 394,
       "name": "Duck Season PC",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/746510/header.jpg",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/746510/header.jpg?t=1667678098",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/746510/library_600x900_2x.jpg"
     },
     {
@@ -378235,7 +378540,7 @@
       "dateAdded": 1593087169,
       "priority": 0,
       "name": "Cloudpunk",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/746850/header.jpg",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/746850/header.jpg?t=1729027817",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/746850/library_600x900_2x.jpg"
     },
     {
@@ -378503,7 +378808,7 @@
       "dateAdded": 1654798340,
       "priority": 0,
       "name": "ANIMAL WELL",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/813230/header.jpg",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/813230/header.jpg?t=1788379439",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/813230/library_600x900_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/813230/library_header.jpg"
     },
@@ -378718,7 +379023,7 @@
       "dateAdded": 1781451025,
       "priority": 0,
       "name": "Midnight Horde",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/864170/header.jpg",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/864170/e894509c1117117aba51b89c9b187a315b773de1/header.jpg?t=1796910437",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/864170/440fa632061cfa54648496c53ce5ff198e1286e7/library_600x900_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/864170/76b09200f440a7cb91a27486c6aee0256bb00337/library_header_2x.jpg"
     },
@@ -378793,7 +379098,7 @@
       "dateAdded": 1537978161,
       "priority": 468,
       "name": "Pummel Party",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/880940/header.jpg",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/880940/header.jpg?t=1725311353",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/880940/library_600x900_2x.jpg"
     },
     {
@@ -380633,7 +380938,7 @@
       "dateAdded": 1593271769,
       "priority": 0,
       "name": "Gunfire Reborn",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1217060/88cd30392a3430cebf6d28be76db2f886ea7af25/header_alt_assets_1.jpg?t=1797563932",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1217060/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1217060/d3e7859e1231d6a4118b1838d7581abdc99ee530/library_capsule_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1217060/6173f0b3efe28aeef44fac0cc3fe4285c7d7c760/library_header_2x.jpg"
     },
@@ -387629,7 +387934,7 @@
       "dateAdded": 1763970464,
       "priority": 0,
       "name": "Dispatch",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2592160/header.jpg?t=1796288533",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/2592160/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2592160/6754ae9d2f555ee1cf37f9d44021d34554d9991d/library_600x900_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2592160/44badec53326d34b69b477e219a533698ad437d0/library_header_2x.jpg"
     },
@@ -387789,7 +388094,7 @@
       "dateAdded": 1734120155,
       "priority": 0,
       "name": "ELDEN RING NIGHTREIGN",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2622380/header.jpg?t=1791488960",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/2622380/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2622380/d1ee7bc631966b1a99e232a9f84af736bb298395/library_600x900_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2622380/c38c57cfb78bf461635b816703918677a62fb827/library_header_2x.jpg"
     },
@@ -387888,7 +388193,7 @@
       "dateAdded": 1733525510,
       "priority": 0,
       "name": "Marvel's Spider-Man 2",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2651280/header.jpg?t=1763569811",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/2651280/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2651280/6fa28738ef8cde05390d3f0a9b942185b5763cbd/library_600x900_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2651280/e70b17198c3dd770796d8e3fbb03e736d2a5548b/library_header_2x.jpg"
     },
@@ -391657,15 +391962,6 @@
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3562370/a394d74139ecbbb197ab906f930318849e30a30c/library_header_2x.jpg"
     },
     {
-      "appId": 3562580,
-      "dateAdded": 1783970139,
-      "priority": 0,
-      "name": "Agefield High: Rock the School",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/3562580/header.jpg",
-      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3562580/db652a72cfc1861687b6cc4cf4ca7af66910d609/library_capsule_2x.jpg",
-      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3562580/a8e9cf70e0a843030ada838228d7414b90bdcdd3/library_header_2x.jpg"
-    },
-    {
       "appId": 3563820,
       "dateAdded": 1772399098,
       "priority": 0,
@@ -393838,8 +394134,8 @@
       "priority": 0,
       "name": "App 4092940",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/4092940/header.jpg",
-      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4092940/95072dc1687f78fd7f98239f22c0bf21aff0a773/library_capsule_2x.jpg",
-      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4092940/0eabd9118a8a994cf3ba2c03d5014642c6133ea0/library_header_2x.jpg"
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4092940/5e123ac0704af8eb9334fd2e35620637a33eb605/library_capsule_2x.jpg",
+      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4092940/adcf71806db0d32ed2e0cc616ba331fbd775f32b/library_header_2x.jpg"
     },
     {
       "appId": 4094350,
@@ -396558,6 +396854,24 @@
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/5337420/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5337420/9bf7de71556867401e3942d1042ca1c29c7f9cd4/library_capsule_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5337420/5c098c1b278d25702f666ece3e67e226d0a48103/library_header_2x.jpg"
+    },
+    {
+      "appId": 5633780,
+      "dateAdded": 1797695403,
+      "priority": 0,
+      "name": "App 5633780",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/5633780/header.jpg",
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5633780/1f66894765e1d80c8b69052d96bfaf50c9d429ad/library_capsule_2x.jpg",
+      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5633780/60531bb8a92cab32dbbcb1db8ecafa5ad6830dbd/library_header_2x.jpg"
+    },
+    {
+      "appId": 5633790,
+      "dateAdded": 1797695409,
+      "priority": 0,
+      "name": "App 5633790",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/5633790/header.jpg",
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5633790/088a7137845f4784f4e6f3091476f9e5f74a1deb/library_capsule_2x.jpg",
+      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5633790/8bd21e4ebb8722b94d9c10df24d60e9d2973133c/library_header_2x.jpg"
     }
   ]
 }
