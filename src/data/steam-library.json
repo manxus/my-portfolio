@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-12-21T01:55:03.435Z",
+  "fetchedAt": "2026-12-23T03:12:27.902Z",
   "profile": {
     "steamId": "76561198063836659",
     "personaName": "Manxus",
     "avatarUrl": "https://avatars.steamstatic.com/f2ae06c1a578e40f3ebaa08c64d69c726a6026f0_full.jpg",
     "profileUrl": "https://steamcommunity.com/id/manxuss/",
-    "lastLogoff": 1797794960
+    "lastLogoff": 1797993021
   },
   "games": [
     {
@@ -34792,7 +34792,7 @@
     {
       "appId": 1267910,
       "name": "Melvor Idle",
-      "playtimeHours": 233.5,
+      "playtimeHours": 233.9,
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/1267910/88eca64c662c128de095b4e452881398ac71969c.jpg",
       "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1267910/header.jpg?t=1718290779",
       "genres": [
@@ -41044,7 +41044,7 @@
     {
       "appId": 3809900,
       "name": "Habbo Hotel: Origins",
-      "playtimeHours": 158,
+      "playtimeHours": 160.3,
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/3809900/711460e96508785cefae53b05debeff63f4ad930.jpg",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/3809900/header.jpg",
       "genres": [],
@@ -174552,6 +174552,475 @@
       }
     },
     {
+      "appId": 249130,
+      "name": "LEGO® MARVEL Super Heroes",
+      "playtimeHours": 14,
+      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/249130/8462ed9e1004624c7109233eafd7098211da9f86.jpg",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/249130/header.jpg",
+      "genres": [],
+      "playerModes": [],
+      "hardwareSupport": [],
+      "releaseDate": null,
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/249130/library_600x900_2x.jpg",
+      "libraryHeaderUrl": null,
+      "achievements": {
+        "total": 45,
+        "unlocked": 19,
+        "items": [
+          {
+            "apiName": "COMPLETE_STORYEVENT1",
+            "name": "Sand Central Station",
+            "description": "Complete Level 1 - Sand Central Station",
+            "icon": "0c296dd974a746858d90ec6e57777b70083c77a8",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795374779,
+            "globalPct": 78.8
+          },
+          {
+            "apiName": "COMPLETE_STORYEVENT2",
+            "name": "Times Square Off",
+            "description": "Complete Level 2 - Times Square Off",
+            "icon": "e5afea011cdb333cd8e1404168b34d23c3ed68f6",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795379062,
+            "globalPct": 65.1
+          },
+          {
+            "apiName": "COMPLETE_STORYEVENT3",
+            "name": "Exploratory Laboratory",
+            "description": "Complete Level 3 - Exploratory Laboratory",
+            "icon": "e330372929590e65ee7f5df25273d89e8ad99a43",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795382287,
+            "globalPct": 57.6
+          },
+          {
+            "apiName": "COMPLETE_STORYEVENT4",
+            "name": "Rock up at the Lock up",
+            "description": "Complete Level 4 - Rock up at the Lock up",
+            "icon": "ab2ccde2cc89f9d503312dc25a054d5f66d8a9f1",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795548823,
+            "globalPct": 50.8
+          },
+          {
+            "apiName": "COMPLETE_STORYEVENT5",
+            "name": "Rebooted, Resuited",
+            "description": "Complete Level 5 - Rebooted, Resuited",
+            "icon": "7509bbb25061487cdfc203026e4887b88830501a",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795551765,
+            "globalPct": 47.8
+          },
+          {
+            "apiName": "COMPLETE_STORYEVENT6",
+            "name": "Red Head Detention",
+            "description": "Complete Level 6 - Red Head Detention",
+            "icon": "e2a4f0f50bc0a0514672f1b08dc1bb572f80d448",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795555899,
+            "globalPct": 44.4
+          },
+          {
+            "apiName": "COMPLETE_STORYEVENT7",
+            "name": "Bifrosty Reception",
+            "description": "Complete Level 7 - Bifrosty Reception",
+            "icon": "a5f9a21354040da96d0eaee95056a96e79610102",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795559141,
+            "globalPct": 42.5
+          },
+          {
+            "apiName": "COMPLETE_STORYEVENT8",
+            "name": "Juggernauts and Crosses",
+            "description": "Complete Level 8 - Juggernauts and Crosses",
+            "icon": "110a7f4b9b3435773d198e269243aca87551cdac",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795643064,
+            "globalPct": 40.2
+          },
+          {
+            "apiName": "COMPLETE_STORYEVENT9",
+            "name": "Doctor in the House",
+            "description": "Complete Level 9 - Doctor in the House",
+            "icon": "a8f78f9d61ae45908f7cf1ff333f51e6b007fbd2",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795723952,
+            "globalPct": 38.1
+          },
+          {
+            "apiName": "COMPLETE_STORYEVENT10",
+            "name": "That Sinking Feeling",
+            "description": "Complete Level 10 - That Sinking Feeling",
+            "icon": "d179cb36f9f1dcb76e4296b9f77c8c336115092a",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795813823,
+            "globalPct": 36.6
+          },
+          {
+            "apiName": "COMPLETE_STORYEVENT11",
+            "name": "Taking Liberties",
+            "description": "Complete Level 11 - Taking Liberties",
+            "icon": "5f39f986f764cafd040936b8bcb9defb2cd2ca3b",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795816349,
+            "globalPct": 35.1
+          },
+          {
+            "apiName": "COMPLETE_STORYEVENT12",
+            "name": "Rapturous Rise",
+            "description": "Complete Level 12 - Rapturous Rise",
+            "icon": "e3abf4c873139e27563caeb7f198dfce198287fd",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795819587,
+            "globalPct": 33.9
+          },
+          {
+            "apiName": "COMPLETE_STORYEVENT13",
+            "name": "Magnetic Personality",
+            "description": "Complete Level 13 - Magnetic Personality",
+            "icon": "2406a2a33e6be55d675bf39ea257111bba7a9bd7",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1797896096,
+            "globalPct": 32.9
+          },
+          {
+            "apiName": "COMPLETE_STORYEVENT14",
+            "name": "A Doom with a View",
+            "description": "Complete Level 14 - A Doom with a View",
+            "icon": "08ad607c7bf06ce820e7cd99fb14e409d7fe9dfe",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1797897799,
+            "globalPct": 32
+          },
+          {
+            "apiName": "COMPLETE_STORYEVENT15",
+            "name": "The Good, the Bad and the Hungry",
+            "description": "Complete Level 15 - The Good, the Bad and the Hungry",
+            "icon": "2005dbdcd500d32df5d4c342d33f3f4e39f1bb7e",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1797899459,
+            "globalPct": 31.2
+          },
+          {
+            "apiName": "COMPLETE_HELICARRIER_SKYDIVE",
+            "name": "Falling... with Style",
+            "description": "Complete first Helicarrier skydive",
+            "icon": "c517bb09085d69d212ce3c2aa8d8d0076080c96b",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795375140,
+            "globalPct": 74.6
+          },
+          {
+            "apiName": "TEAM_CAPAMERICA_WITH_TORCH",
+            "name": "Don't I Know You?",
+            "description": "Team up Captain America with Human Torch (Co-op)",
+            "icon": "4fe9e9c2f85d0fac051f71f8c08a03b187212bef",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 17.8
+          },
+          {
+            "apiName": "RESCUE_ALL_CITIZENS_IN_PERIL",
+            "name": "Stan-tastic",
+            "description": "Rescue Stan Lee from every peril (Single Player)",
+            "icon": "d3fc577ed40e0be30e8f3d0f7f82380e9592dd78",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 9.5
+          },
+          {
+            "apiName": "DESTROY_X_HUB_VEHICLES",
+            "name": "Road Rage",
+            "description": "Destroy 100 vehicles in the Manhattan hub",
+            "icon": "76bca5828c27fc3d1ff5acfcb8e6589fa559d5e0",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 19.8
+          },
+          {
+            "apiName": "KILL_100_ENEMIES_AS_THING",
+            "name": "It's Clobberin' Time!",
+            "description": "Defeat 100 enemies as the Thing",
+            "icon": "b46839188ed4666bc217b8ff2dd863423508c554",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 25.2
+          },
+          {
+            "apiName": "HULK_UP_100_TIMES",
+            "name": "I'm Always Angry!",
+            "description": "Transform into the Hulk 50 times",
+            "icon": "691e0a25840b258a9a3b35971ac5a413aeedbd9d",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 9.1
+          },
+          {
+            "apiName": "GET_BILLIONS",
+            "name": "Billionaire Philanthropist",
+            "description": "Collect 1,000,000,000 studs (Single Player)",
+            "icon": "a4b2ada17758ce520440aaed93a6597f0e6f2766",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 12.2
+          },
+          {
+            "apiName": "TURN_MRFANTASTIC_INTO_TEAPOT",
+            "name": "This Is fantastic!",
+            "description": "First time turning Mister Fantastic into a teapot",
+            "icon": "044a252a21611fd82fd03a4d7960ab981be1d291",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 61.2
+          },
+          {
+            "apiName": "GET_100_PERCENT",
+            "name": "You Win a No-Prize!",
+            "description": "Complete game 100% (Single Player)",
+            "icon": "b78ed96e4b36caaa1dd08016d3bcb275c7fdfb06",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 7.4
+          },
+          {
+            "apiName": "COLLECT_ALL_AVENGERS",
+            "name": "Avengers Assembled",
+            "description": "Collect all Avengers characters in the game (Single Player)",
+            "icon": "dafb4fabf89c7dace972a0d50731caa9f065d936",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 13.6
+          },
+          {
+            "apiName": "COLLECT_SINISTER_SIX",
+            "name": "Sinister Six",
+            "description": "Collect Doc Ock, Sandman, Mysterio, Kraven the Hunter, Electro and Vulture (Single Player)",
+            "icon": "9fe1b320ca4db8c345127f97096c267381fcb699",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 12.3
+          },
+          {
+            "apiName": "COLLECT_ALL_XMEN_GOODIES",
+            "name": "To Me, My X-Men",
+            "description": "Collect all traditionally heroic mutants (Single Player)",
+            "icon": "e55c1ecf03602f8ee1ea42ec2848e3140d2b492e",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 11.5
+          },
+          {
+            "apiName": "COLLECT_ALL_XMEN_BADDIES",
+            "name": "Brotherhood",
+            "description": "Collect all traditionally evil mutants (Single Player)",
+            "icon": "85b58e2fccf2aaf75067ebc68e01cc0c3ff5a20e",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 12.1
+          },
+          {
+            "apiName": "COLLECT_ALL_IRONMAN_ARMOURS",
+            "name": "I Am Iron Man",
+            "description": "Collect all Iron Man armors (Single Player)",
+            "icon": "1a10c07b8249296e42fded03c2ce9263884dbc56",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 19
+          },
+          {
+            "apiName": "TURN_INTO_STAN_HULK",
+            "name": "Stan's Soapbox",
+            "description": "Turn into Stan Hulk",
+            "icon": "3333ef5d00de9ad670d6d2f7f7c6365efbe9f748",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 8.6
+          },
+          {
+            "apiName": "WATCH_CREDIT_BONUS_SCENE",
+            "name": "Post-Credit Party",
+            "description": "Complete House Party Protocol",
+            "icon": "afb6bc150bcd10060b90e374fccb71b88ce28f5d",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 23.2
+          },
+          {
+            "apiName": "CREATE_TREVOR_CUSTOM_CHAR",
+            "name": "The Toast of Croydon",
+            "description": "Create a character called “Trevor” in the character customizer",
+            "icon": "0cb2cec4d93a8d1aea2948d322796fecb4a88070",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1797900278,
+            "globalPct": 8.5
+          },
+          {
+            "apiName": "PERFORM_HULK_SPECIALMOVE_ON_LOKI",
+            "name": "Puny God",
+            "description": "Perform Hulk's special move on Loki",
+            "icon": "be4280c042a983620b122ff88f1114822532fcfd",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 8.3
+          },
+          {
+            "apiName": "PLAY_AS_AGENT_COULSON",
+            "name": "Welcome to Level 7",
+            "description": "Play as Agent Coulson",
+            "icon": "63d7d4c13cda43b8fc5d61020037f7341463eb9d",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 23.9
+          },
+          {
+            "apiName": "READ_DEADPOOL_COMIC",
+            "name": "It's Me Time!",
+            "description": "Read a comic in Deadpool's room on the Helicarrier",
+            "icon": "c011bd836dd1c8563d35f8a41759e42036e5d35a",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 11.7
+          },
+          {
+            "apiName": "UNLOCK_BLACK_CAT",
+            "name": "Bad Luck?",
+            "description": "Unlock Black Cat (Single Player)",
+            "icon": "7f1c4b9321ec0de22c9df9cf5e50ec6e7f08ed03",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 23.7
+          },
+          {
+            "apiName": "UNLOCK_ALL_ANIMAL_CHARS",
+            "name": "Zoo Believer",
+            "description": "Unlock all animal-themed characters (Single Player)",
+            "icon": "4f5147d790e0d3a46438298770bcf30eb0b88a80",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 11.5
+          },
+          {
+            "apiName": "UNLOCK_GUARDIANS_OF_GALAXY",
+            "name": "Guardians of the Galaxy",
+            "description": "Unlock all the Guardians of the Galaxy (Single Player)",
+            "icon": "9f9a86aebb35ba4892d722c704f1e41c0bf01369",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 12.5
+          },
+          {
+            "apiName": "PERFORM_COLOSSUS_THROW_ON_WOLVERINE",
+            "name": "Fastball Special",
+            "description": "Perform a special throwing move as Colossus on Wolverine",
+            "icon": "e8303d5f819757cdda3bf91757e7bcf0c65d0c8c",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 8.6
+          },
+          {
+            "apiName": "DRIVE_TO_BAXTERBUILDING_IN_MAGNETOMOBILE",
+            "name": "Menace of Magneto",
+            "description": "Drive to the Baxter Building as Magneto in the Magneto Mobile",
+            "icon": "86d6150ab14ad0c7ec9a1fd6f230ba84215c3991",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 7.5
+          },
+          {
+            "apiName": "PERFORM_ALL_BIGFIG_TRANSFORMS",
+            "name": "Alter Ego",
+            "description": "Perform all big LEGO figure transformations",
+            "icon": "8ea8b3c6a69e3314c095c48b6de2b91e22014a85",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 7.3
+          },
+          {
+            "apiName": "REGENRATE_AS_WOLVERINE",
+            "name": "Can't Hurt Me Bub",
+            "description": "Regenerate as Wolverine",
+            "icon": "afa8c820f6a4d3de803c1a4361199e4cbce7a28d",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795461655,
+            "globalPct": 49.4
+          },
+          {
+            "apiName": "CREATE_A_CUSTOM_CHARACTER",
+            "name": "Cosplay",
+            "description": "Create a custom character",
+            "icon": "028cfc6b6d261334abe285b8032ee51451362501",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1797900281,
+            "globalPct": 24.2
+          },
+          {
+            "apiName": "GET_TRUEHERO_ALL_LEVELS",
+            "name": "Ultimate True Believer",
+            "description": "Unlock all True Believers (Single Player)",
+            "icon": "48c33dbb4084deaefa256370e2bb65224cc6524a",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 10.3
+          },
+          {
+            "apiName": "COLLECT_HOWARD_THE_DUCK",
+            "name": "Really?",
+            "description": "Collect Howard the Duck (Single Player)",
+            "icon": "0ca94b61c6c0593481f0fc0f3e2e7ad11baadbb4",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 24
+          }
+        ]
+      }
+    },
+    {
       "appId": 1681430,
       "name": "RoboCop: Rogue City",
       "playtimeHours": 13.9,
@@ -186770,475 +187239,6 @@
             "unlocked": true,
             "unlockTime": 1630192277,
             "globalPct": 2.4
-          }
-        ]
-      }
-    },
-    {
-      "appId": 249130,
-      "name": "LEGO® MARVEL Super Heroes",
-      "playtimeHours": 11.8,
-      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/249130/8462ed9e1004624c7109233eafd7098211da9f86.jpg",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/249130/header.jpg",
-      "genres": [],
-      "playerModes": [],
-      "hardwareSupport": [],
-      "releaseDate": null,
-      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/249130/library_600x900_2x.jpg",
-      "libraryHeaderUrl": null,
-      "achievements": {
-        "total": 45,
-        "unlocked": 14,
-        "items": [
-          {
-            "apiName": "COMPLETE_STORYEVENT1",
-            "name": "Sand Central Station",
-            "description": "Complete Level 1 - Sand Central Station",
-            "icon": "0c296dd974a746858d90ec6e57777b70083c77a8",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795374779,
-            "globalPct": 78.8
-          },
-          {
-            "apiName": "COMPLETE_STORYEVENT2",
-            "name": "Times Square Off",
-            "description": "Complete Level 2 - Times Square Off",
-            "icon": "e5afea011cdb333cd8e1404168b34d23c3ed68f6",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795379062,
-            "globalPct": 65.1
-          },
-          {
-            "apiName": "COMPLETE_STORYEVENT3",
-            "name": "Exploratory Laboratory",
-            "description": "Complete Level 3 - Exploratory Laboratory",
-            "icon": "e330372929590e65ee7f5df25273d89e8ad99a43",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795382287,
-            "globalPct": 57.6
-          },
-          {
-            "apiName": "COMPLETE_STORYEVENT4",
-            "name": "Rock up at the Lock up",
-            "description": "Complete Level 4 - Rock up at the Lock up",
-            "icon": "ab2ccde2cc89f9d503312dc25a054d5f66d8a9f1",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795548823,
-            "globalPct": 50.8
-          },
-          {
-            "apiName": "COMPLETE_STORYEVENT5",
-            "name": "Rebooted, Resuited",
-            "description": "Complete Level 5 - Rebooted, Resuited",
-            "icon": "7509bbb25061487cdfc203026e4887b88830501a",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795551765,
-            "globalPct": 47.8
-          },
-          {
-            "apiName": "COMPLETE_STORYEVENT6",
-            "name": "Red Head Detention",
-            "description": "Complete Level 6 - Red Head Detention",
-            "icon": "e2a4f0f50bc0a0514672f1b08dc1bb572f80d448",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795555899,
-            "globalPct": 44.4
-          },
-          {
-            "apiName": "COMPLETE_STORYEVENT7",
-            "name": "Bifrosty Reception",
-            "description": "Complete Level 7 - Bifrosty Reception",
-            "icon": "a5f9a21354040da96d0eaee95056a96e79610102",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795559141,
-            "globalPct": 42.5
-          },
-          {
-            "apiName": "COMPLETE_STORYEVENT8",
-            "name": "Juggernauts and Crosses",
-            "description": "Complete Level 8 - Juggernauts and Crosses",
-            "icon": "110a7f4b9b3435773d198e269243aca87551cdac",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795643064,
-            "globalPct": 40.2
-          },
-          {
-            "apiName": "COMPLETE_STORYEVENT9",
-            "name": "Doctor in the House",
-            "description": "Complete Level 9 - Doctor in the House",
-            "icon": "a8f78f9d61ae45908f7cf1ff333f51e6b007fbd2",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795723952,
-            "globalPct": 38.1
-          },
-          {
-            "apiName": "COMPLETE_STORYEVENT10",
-            "name": "That Sinking Feeling",
-            "description": "Complete Level 10 - That Sinking Feeling",
-            "icon": "d179cb36f9f1dcb76e4296b9f77c8c336115092a",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795813823,
-            "globalPct": 36.6
-          },
-          {
-            "apiName": "COMPLETE_STORYEVENT11",
-            "name": "Taking Liberties",
-            "description": "Complete Level 11 - Taking Liberties",
-            "icon": "5f39f986f764cafd040936b8bcb9defb2cd2ca3b",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795816349,
-            "globalPct": 35.1
-          },
-          {
-            "apiName": "COMPLETE_STORYEVENT12",
-            "name": "Rapturous Rise",
-            "description": "Complete Level 12 - Rapturous Rise",
-            "icon": "e3abf4c873139e27563caeb7f198dfce198287fd",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795819587,
-            "globalPct": 33.9
-          },
-          {
-            "apiName": "COMPLETE_STORYEVENT13",
-            "name": "Magnetic Personality",
-            "description": "Complete Level 13 - Magnetic Personality",
-            "icon": "2406a2a33e6be55d675bf39ea257111bba7a9bd7",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 32.9
-          },
-          {
-            "apiName": "COMPLETE_STORYEVENT14",
-            "name": "A Doom with a View",
-            "description": "Complete Level 14 - A Doom with a View",
-            "icon": "08ad607c7bf06ce820e7cd99fb14e409d7fe9dfe",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 32
-          },
-          {
-            "apiName": "COMPLETE_STORYEVENT15",
-            "name": "The Good, the Bad and the Hungry",
-            "description": "Complete Level 15 - The Good, the Bad and the Hungry",
-            "icon": "2005dbdcd500d32df5d4c342d33f3f4e39f1bb7e",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 31.2
-          },
-          {
-            "apiName": "COMPLETE_HELICARRIER_SKYDIVE",
-            "name": "Falling... with Style",
-            "description": "Complete first Helicarrier skydive",
-            "icon": "c517bb09085d69d212ce3c2aa8d8d0076080c96b",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795375140,
-            "globalPct": 74.6
-          },
-          {
-            "apiName": "TEAM_CAPAMERICA_WITH_TORCH",
-            "name": "Don't I Know You?",
-            "description": "Team up Captain America with Human Torch (Co-op)",
-            "icon": "4fe9e9c2f85d0fac051f71f8c08a03b187212bef",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 17.8
-          },
-          {
-            "apiName": "RESCUE_ALL_CITIZENS_IN_PERIL",
-            "name": "Stan-tastic",
-            "description": "Rescue Stan Lee from every peril (Single Player)",
-            "icon": "d3fc577ed40e0be30e8f3d0f7f82380e9592dd78",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 9.5
-          },
-          {
-            "apiName": "DESTROY_X_HUB_VEHICLES",
-            "name": "Road Rage",
-            "description": "Destroy 100 vehicles in the Manhattan hub",
-            "icon": "76bca5828c27fc3d1ff5acfcb8e6589fa559d5e0",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 19.8
-          },
-          {
-            "apiName": "KILL_100_ENEMIES_AS_THING",
-            "name": "It's Clobberin' Time!",
-            "description": "Defeat 100 enemies as the Thing",
-            "icon": "b46839188ed4666bc217b8ff2dd863423508c554",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 25.2
-          },
-          {
-            "apiName": "HULK_UP_100_TIMES",
-            "name": "I'm Always Angry!",
-            "description": "Transform into the Hulk 50 times",
-            "icon": "691e0a25840b258a9a3b35971ac5a413aeedbd9d",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 9.1
-          },
-          {
-            "apiName": "GET_BILLIONS",
-            "name": "Billionaire Philanthropist",
-            "description": "Collect 1,000,000,000 studs (Single Player)",
-            "icon": "a4b2ada17758ce520440aaed93a6597f0e6f2766",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 12.2
-          },
-          {
-            "apiName": "TURN_MRFANTASTIC_INTO_TEAPOT",
-            "name": "This Is fantastic!",
-            "description": "First time turning Mister Fantastic into a teapot",
-            "icon": "044a252a21611fd82fd03a4d7960ab981be1d291",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 61.2
-          },
-          {
-            "apiName": "GET_100_PERCENT",
-            "name": "You Win a No-Prize!",
-            "description": "Complete game 100% (Single Player)",
-            "icon": "b78ed96e4b36caaa1dd08016d3bcb275c7fdfb06",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 7.4
-          },
-          {
-            "apiName": "COLLECT_ALL_AVENGERS",
-            "name": "Avengers Assembled",
-            "description": "Collect all Avengers characters in the game (Single Player)",
-            "icon": "dafb4fabf89c7dace972a0d50731caa9f065d936",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 13.6
-          },
-          {
-            "apiName": "COLLECT_SINISTER_SIX",
-            "name": "Sinister Six",
-            "description": "Collect Doc Ock, Sandman, Mysterio, Kraven the Hunter, Electro and Vulture (Single Player)",
-            "icon": "9fe1b320ca4db8c345127f97096c267381fcb699",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 12.3
-          },
-          {
-            "apiName": "COLLECT_ALL_XMEN_GOODIES",
-            "name": "To Me, My X-Men",
-            "description": "Collect all traditionally heroic mutants (Single Player)",
-            "icon": "e55c1ecf03602f8ee1ea42ec2848e3140d2b492e",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 11.5
-          },
-          {
-            "apiName": "COLLECT_ALL_XMEN_BADDIES",
-            "name": "Brotherhood",
-            "description": "Collect all traditionally evil mutants (Single Player)",
-            "icon": "85b58e2fccf2aaf75067ebc68e01cc0c3ff5a20e",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 12.1
-          },
-          {
-            "apiName": "COLLECT_ALL_IRONMAN_ARMOURS",
-            "name": "I Am Iron Man",
-            "description": "Collect all Iron Man armors (Single Player)",
-            "icon": "1a10c07b8249296e42fded03c2ce9263884dbc56",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 19
-          },
-          {
-            "apiName": "TURN_INTO_STAN_HULK",
-            "name": "Stan's Soapbox",
-            "description": "Turn into Stan Hulk",
-            "icon": "3333ef5d00de9ad670d6d2f7f7c6365efbe9f748",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 8.6
-          },
-          {
-            "apiName": "WATCH_CREDIT_BONUS_SCENE",
-            "name": "Post-Credit Party",
-            "description": "Complete House Party Protocol",
-            "icon": "afb6bc150bcd10060b90e374fccb71b88ce28f5d",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 23.2
-          },
-          {
-            "apiName": "CREATE_TREVOR_CUSTOM_CHAR",
-            "name": "The Toast of Croydon",
-            "description": "Create a character called “Trevor” in the character customizer",
-            "icon": "0cb2cec4d93a8d1aea2948d322796fecb4a88070",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 8.5
-          },
-          {
-            "apiName": "PERFORM_HULK_SPECIALMOVE_ON_LOKI",
-            "name": "Puny God",
-            "description": "Perform Hulk's special move on Loki",
-            "icon": "be4280c042a983620b122ff88f1114822532fcfd",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 8.3
-          },
-          {
-            "apiName": "PLAY_AS_AGENT_COULSON",
-            "name": "Welcome to Level 7",
-            "description": "Play as Agent Coulson",
-            "icon": "63d7d4c13cda43b8fc5d61020037f7341463eb9d",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 23.9
-          },
-          {
-            "apiName": "READ_DEADPOOL_COMIC",
-            "name": "It's Me Time!",
-            "description": "Read a comic in Deadpool's room on the Helicarrier",
-            "icon": "c011bd836dd1c8563d35f8a41759e42036e5d35a",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 11.7
-          },
-          {
-            "apiName": "UNLOCK_BLACK_CAT",
-            "name": "Bad Luck?",
-            "description": "Unlock Black Cat (Single Player)",
-            "icon": "7f1c4b9321ec0de22c9df9cf5e50ec6e7f08ed03",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 23.7
-          },
-          {
-            "apiName": "UNLOCK_ALL_ANIMAL_CHARS",
-            "name": "Zoo Believer",
-            "description": "Unlock all animal-themed characters (Single Player)",
-            "icon": "4f5147d790e0d3a46438298770bcf30eb0b88a80",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 11.5
-          },
-          {
-            "apiName": "UNLOCK_GUARDIANS_OF_GALAXY",
-            "name": "Guardians of the Galaxy",
-            "description": "Unlock all the Guardians of the Galaxy (Single Player)",
-            "icon": "9f9a86aebb35ba4892d722c704f1e41c0bf01369",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 12.5
-          },
-          {
-            "apiName": "PERFORM_COLOSSUS_THROW_ON_WOLVERINE",
-            "name": "Fastball Special",
-            "description": "Perform a special throwing move as Colossus on Wolverine",
-            "icon": "e8303d5f819757cdda3bf91757e7bcf0c65d0c8c",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 8.6
-          },
-          {
-            "apiName": "DRIVE_TO_BAXTERBUILDING_IN_MAGNETOMOBILE",
-            "name": "Menace of Magneto",
-            "description": "Drive to the Baxter Building as Magneto in the Magneto Mobile",
-            "icon": "86d6150ab14ad0c7ec9a1fd6f230ba84215c3991",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 7.5
-          },
-          {
-            "apiName": "PERFORM_ALL_BIGFIG_TRANSFORMS",
-            "name": "Alter Ego",
-            "description": "Perform all big LEGO figure transformations",
-            "icon": "8ea8b3c6a69e3314c095c48b6de2b91e22014a85",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 7.3
-          },
-          {
-            "apiName": "REGENRATE_AS_WOLVERINE",
-            "name": "Can't Hurt Me Bub",
-            "description": "Regenerate as Wolverine",
-            "icon": "afa8c820f6a4d3de803c1a4361199e4cbce7a28d",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795461655,
-            "globalPct": 49.4
-          },
-          {
-            "apiName": "CREATE_A_CUSTOM_CHARACTER",
-            "name": "Cosplay",
-            "description": "Create a custom character",
-            "icon": "028cfc6b6d261334abe285b8032ee51451362501",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 24.2
-          },
-          {
-            "apiName": "GET_TRUEHERO_ALL_LEVELS",
-            "name": "Ultimate True Believer",
-            "description": "Unlock all True Believers (Single Player)",
-            "icon": "48c33dbb4084deaefa256370e2bb65224cc6524a",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 10.3
-          },
-          {
-            "apiName": "COLLECT_HOWARD_THE_DUCK",
-            "name": "Really?",
-            "description": "Collect Howard the Duck (Single Player)",
-            "icon": "0ca94b61c6c0593481f0fc0f3e2e7ad11baadbb4",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 24
           }
         ]
       }
@@ -361432,7 +361432,7 @@
     },
     {
       "appId": 1104660,
-      "name": "MO:Astray",
+      "name": "MO: Astray",
       "playtimeHours": 0,
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/1104660/e8d7ffc6a097ebc66c4d374929055bc98f5f2e38.jpg",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1104660/header.jpg",
@@ -377233,7 +377233,10 @@
       "releaseDate": null,
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3763820/d0e07082bc8beab7576aaf0251c452130991f7d5/library_capsule_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3763820/a15fc0c3169abb545a7d6a3f3010d7c07b573d5d/library_header_2x.jpg",
-      "achievements": null
+      "achievements": {
+        "total": 0,
+        "unlocked": 0
+      }
     },
     {
       "appId": 3772810,
@@ -378129,7 +378132,7 @@
       "dateAdded": 1617748603,
       "priority": 0,
       "name": "Intruder",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/518150/header.jpg?t=1797533196",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/518150/header.jpg?t=1797916248",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/518150/library_600x900_2x.jpg"
     },
     {
@@ -378145,7 +378148,7 @@
       "dateAdded": 1551024519,
       "priority": 213,
       "name": "DRIFT CE",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/520950/header.jpg?t=1758622969",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/520950/header.jpg?t=1797938923",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/520950/library_600x900_2x.jpg"
     },
     {
@@ -379040,7 +379043,7 @@
       "dateAdded": 1630055890,
       "priority": 0,
       "name": "City Game Studio: Your Game Dev Adventure Begins",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/726840/87c8f6901c5fc151b8b9bbb452cfcc21aee211c8/header.jpg?t=1795510915",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/726840/87c8f6901c5fc151b8b9bbb452cfcc21aee211c8/header.jpg?t=1797850608",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/726840/967c9748ab92537731b85e06302b3586a4e0a0e4/library_capsule_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/726840/f0bc98220b4dbb35d505112bf2a15b99ecd9c9cd/library_header_2x.jpg"
     },
@@ -379089,7 +379092,7 @@
       "dateAdded": 1538501315,
       "priority": 392,
       "name": "Mega Man 11",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/742300/header.jpg?t=1787717265",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/742300/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/742300/library_600x900_2x.jpg"
     },
     {
@@ -379097,7 +379100,7 @@
       "dateAdded": 1560357191,
       "priority": 394,
       "name": "Duck Season PC",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/746510/header.jpg?t=1667678098",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/746510/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/746510/library_600x900_2x.jpg"
     },
     {
@@ -379105,7 +379108,7 @@
       "dateAdded": 1593087169,
       "priority": 0,
       "name": "Cloudpunk",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/746850/header.jpg?t=1729027817",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/746850/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/746850/library_600x900_2x.jpg"
     },
     {
@@ -379147,7 +379150,7 @@
       "dateAdded": 1592340823,
       "priority": 0,
       "name": "Outer Wilds",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/753640/header.jpg",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/753640/079ae4a7ff4b5875adc5c63c4c0b84e5a3e6966b/header.jpg?t=1785424341",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/753640/library_600x900_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/753640/cf6845ca2d307ea8da4af903f3596f521346839e/library_header_2x.jpg"
     },
@@ -379182,7 +379185,7 @@
       "dateAdded": 1605736966,
       "priority": 0,
       "name": "Occupy Mars: The Game",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/758690/5e2f0eefa8e24969fe4d378ced4ecd819d259e0f/header.jpg?t=1795124508",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/758690/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/758690/47e3333e29936ffbe5f82b7fc13959a7cae34c90/library_capsule_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/758690/cb3f48293ce1b1ba0f3ba1ce9f27413b833b6bf6/library_header_2x.jpg"
     },
@@ -379260,7 +379263,7 @@
       "dateAdded": 1539807012,
       "priority": 412,
       "name": "The Jackbox Party Pack 5",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/774461/header.jpg?t=1797022764",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/774461/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/774461/library_600x900_2x.jpg"
     },
     {
@@ -379284,7 +379287,7 @@
       "dateAdded": 1552579673,
       "priority": 418,
       "name": "Workers & Resources: Soviet Republic",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/784150/header.jpg?t=1797516941",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/784150/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/784150/library_600x900_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/784150/library_header.jpg"
     },
@@ -379323,7 +379326,7 @@
       "dateAdded": 1596309015,
       "priority": 0,
       "name": "Terraforming Mars",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/800270/header.jpg?t=1769091240",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/800270/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/800270/123587e1fcf3674e1a5f86f729ec964e33c9b2a4/library_600x900_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/800270/12325b0c5d7aa35b788b1a82e3d1d5ece9530e31/library_header_2x.jpg"
     },
@@ -379674,15 +379677,6 @@
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/881940/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/881940/e387f80783bbb014a67835ed04922309462588f7/library_capsule_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/881940/55edb2e63dc016a4ef504a2eab9e9d8cb63d66e9/library_header_2x.jpg"
-    },
-    {
-      "appId": 885160,
-      "dateAdded": 1749485238,
-      "priority": 0,
-      "name": "BOTSU",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/885160/header.jpg",
-      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/885160/f3834e2ec1405da9e5f28dba2d2875eac1eb9359/library_600x900_2x.jpg",
-      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/885160/4a17615931b9b8980d0380ceb635545b87725bc5/library_header_2x.jpg"
     },
     {
       "appId": 888530,
@@ -380833,7 +380827,7 @@
       "name": "Ancient Dungeon",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1125240/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1125240/9fdf25360546b9dac0709bde8b4c39ba9562699b/library_capsule_2x.jpg",
-      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1125240/f173cf6e258898af59b7c96f6eb4c238bd224e15/library_header_2x.jpg"
+      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1125240/5c6baf624969dc45837294562b07eb851331af33/library_header_2x.jpg"
     },
     {
       "appId": 1127840,
@@ -382894,7 +382888,7 @@
       "name": "Killing Floor 3",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1430190/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1430190/4d1b8dc62bf7b2552aa182a88bf91903d585b902/library_capsule_2x.jpg",
-      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1430190/b5a1a3572edc75b4fce836fdb90b7180ce3a3326/library_header_2x.jpg"
+      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1430190/a3d5b0b99c0b8d9de05981eae96e16acf8a8cd48/library_header_2x.jpg"
     },
     {
       "appId": 1430760,
@@ -383230,15 +383224,6 @@
       "name": "Youtubers Life 2",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1493760/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1493760/library_600x900_2x.jpg"
-    },
-    {
-      "appId": 1496260,
-      "dateAdded": 1672451876,
-      "priority": 0,
-      "name": "App 1496260",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1496260/header.jpg",
-      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1496260/3e26ae66bcbc51312b6aa000cfe7b5fbaba9a65d/library_600x900_2x.jpg",
-      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1496260/a000c48a7ab0f918f5e407ef7c2e271b20c7689b/library_header_2x.jpg"
     },
     {
       "appId": 1497000,
@@ -385321,15 +385306,6 @@
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1846700/957b7e61bf8cb5e91f5dce21403a4288d78fb7b7/library_header_2x.jpg"
     },
     {
-      "appId": 1846720,
-      "dateAdded": 1675803172,
-      "priority": 0,
-      "name": "App 1846720",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1846720/header.jpg",
-      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1846720/library_600x900_2x.jpg",
-      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1846720/e4e10f39c6a26b4965db509b8a08e4a59c7a6552/library_header.jpg"
-    },
-    {
       "appId": 1849790,
       "dateAdded": 1661274574,
       "priority": 0,
@@ -385597,8 +385573,8 @@
       "priority": 0,
       "name": "OPERATOR",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1913370/header.jpg",
-      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1913370/d1e8907271f84ba5930c71a31f7e4ce49f6bacb6/library_600x900_2x.jpg",
-      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1913370/888913b5ae21a24c82c76f5034191ed2a84c3222/library_header_2x.jpg"
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1913370/85abfddb2cf0561b74dafd9b27bab948f3c98111/library_capsule_2x.jpg",
+      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1913370/14226ddfb2a04462a2792e32da4cbceb88c71d05/library_header_2x.jpg"
     },
     {
       "appId": 1914710,
@@ -386754,7 +386730,7 @@
       "dateAdded": 1685667235,
       "priority": 0,
       "name": "Tiny Glade",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2198150/header.jpg?t=1797256555",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/2198150/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2198150/library_600x900_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2198150/library_header_2x.jpg"
     },
@@ -386781,7 +386757,7 @@
       "dateAdded": 1757377102,
       "priority": 0,
       "name": "Jurassic Park: Survival",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2208810/5d10da69efd0cfb1b09019cbdbe53ca0a376710d/header.jpg?t=1790866184",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/2208810/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2208810/library_600x900_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2208810/5d10da69efd0cfb1b09019cbdbe53ca0a376710d/library_header_2x.jpg"
     },
@@ -386826,7 +386802,7 @@
       "dateAdded": 1709757174,
       "priority": 0,
       "name": "Ghost of Tsushima DIRECTOR'S CUT",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/header.jpg?t=1763409398",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/2215430/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/library_600x900_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/library_header.jpg"
     },
@@ -386862,7 +386838,7 @@
       "dateAdded": 1762176828,
       "priority": 0,
       "name": "Nomad Drive",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2223980/433d5727162af686f0e7d56de539f8476fb0cf0e/header.jpg?t=1793667805",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/2223980/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2223980/ec42f18fabd758e64db37957050c61cdca671e09/library_capsule_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2223980/b7cfc24f60eee95c4b6778e6bf5ef2e30a55a5d6/library_header_2x.jpg"
     },
@@ -386958,7 +386934,7 @@
       "dateAdded": 1760393569,
       "priority": 0,
       "name": "Everwind",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2253100/81c5fb1f7602d9fe92ae9971e9c2b587e6cbeb54/header.jpg?t=1796984480",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/2253100/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2253100/6580d37f8525105c60a1dcf7f8a8774651802c5f/library_600x900_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2253100/6deabbed7536143510f6f3325d9e68de6c194f9d/library_header_2x.jpg"
     },
@@ -390236,13 +390212,6 @@
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2986110/795a4428c69218d3622896ecebe1355ed3dcf86d/library_header_2x.jpg"
     },
     {
-      "appId": 2986410,
-      "dateAdded": 1745600980,
-      "priority": 0,
-      "name": "App 2986410",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/2986410/header.jpg"
-    },
-    {
       "appId": 2988030,
       "dateAdded": 1744416796,
       "priority": 0,
@@ -391533,8 +391502,8 @@
       "priority": 0,
       "name": "DEATH STRANDING 2: ON THE BEACH",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/3280350/header.jpg",
-      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3280350/9b523fd411eeaefe80f238489745325a1cd2317f/library_capsule_2x.jpg",
-      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3280350/6270c77b0729e2df0a17d660286eeddfd9169386/library_header_2x.jpg"
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3280350/7d43f3df2fb732172fb27cf9ab35031fb1d6b4c8/library_capsule_2x.jpg",
+      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3280350/dab8535fc32668ce23a0c7a6a05863d3875b71f3/library_header_2x.jpg"
     },
     {
       "appId": 3283240,
@@ -392595,8 +392564,8 @@
       "priority": 0,
       "name": "Blossom: The Seed of Life",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/3576870/header.jpg",
-      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3576870/9c3fe742080445a08af74de502a1b6d87a52b50d/library_capsule_2x.jpg",
-      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3576870/9608efef5c200fb64e98a4ef68340eff48f25ce7/library_header_2x.jpg"
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3576870/419a4ed5a83e455b76355762c6ab7f6a71c8f77b/library_capsule_2x.jpg",
+      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3576870/bfe1057d16f7f1aa520f39b3da61e65ed0018a85/library_header_2x.jpg"
     },
     {
       "appId": 3577020,
@@ -393304,8 +393273,8 @@
       "priority": 0,
       "name": "Bodycam Onrecord",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/3738830/header.jpg",
-      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3738830/6b14eaa81e5a3f7d7e9dfedc0ba222049655c043/library_capsule_2x.jpg",
-      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3738830/418ce95ea409a5a13216811d9f43bce70ad4c828/library_header_2x.jpg"
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3738830/6f633200e0d2ba495c487992f73c48820df332ad/library_capsule_2x.jpg",
+      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3738830/6f620454ef72bc39d9c238f61138c6cdb3564f49/library_header_2x.jpg"
     },
     {
       "appId": 3740360,
@@ -393943,7 +393912,7 @@
       "priority": 0,
       "name": "WheelMates",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/3905450/header.jpg",
-      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3905450/52a12de34ce0be1c1ca0dc3755442f7875a9d82c/library_capsule_2x.jpg",
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3905450/8b22eefbfe1c9f6b8ebe7bc59c42dd873c377af8/library_capsule_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3905450/9df2584a14f715931fffd9a772710266d6fe8525/library_header_2x.jpg"
     },
     {
@@ -394933,8 +394902,8 @@
       "priority": 0,
       "name": "Sublustrum",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/4151300/header.jpg",
-      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4151300/2879c2a93b96b7c6b0c504d599aa0c9b660156a9/library_capsule_2x.jpg",
-      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4151300/74c7afa0d72783b7ecf01d10271162cba94f15dd/library_header_2x.jpg"
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4151300/9407e49c6322fff7895b033cc5a36954ea3e2a56/library_capsule_2x.jpg",
+      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4151300/5368974e4e0520daa2b93c7ec2861c34843f097a/library_header_2x.jpg"
     },
     {
       "appId": 4154790,
@@ -394946,13 +394915,13 @@
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4154790/d53b159d03c5c8ed695f2e58807f8af7c61f25c4/library_header_2x.jpg"
     },
     {
-      "appId": 4156770,
-      "dateAdded": 1783692947,
+      "appId": 5288740,
+      "dateAdded": 1797889826,
       "priority": 0,
-      "name": "Mysarium",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/4156770/header.jpg",
-      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4156770/4a000ba3760dc2ae849303467830749c3243d149/library_capsule_2x.jpg",
-      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4156770/913d06151ef9af322fe086cba46af86444a0be99/library_header_2x.jpg"
+      "name": "App 5288740",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/5288740/header.jpg",
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5288740/dc3734fde36e3a9ae6982cf1afbbc39bd03d1e84/library_capsule_2x.jpg",
+      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5288740/9f47729ec3c94837a882d6e54f80b1ca8e36fc2b/library_header_2x.jpg"
     },
     {
       "appId": 4157430,
@@ -395836,8 +395805,8 @@
       "priority": 0,
       "name": "The 9th Dragon",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/4402330/header.jpg",
-      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4402330/65ae5590d6aa20557dc15defc0e711be22819060/library_capsule_2x.jpg",
-      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4402330/769e9e029738541bc2cf947e4e033b6aa40d8a62/library_header_2x.jpg"
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4402330/aed84180bba64c7e730d8f755dc4d01d0b36a3c1/library_capsule_2x.jpg",
+      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4402330/d3a3a037a0afd9feca87d7b9c8e4525e3fdff6fb/library_header_2x.jpg"
     },
     {
       "appId": 4402500,
@@ -396576,15 +396545,6 @@
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/4666770/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4666770/d9d2c67b7a5eb53ac392074b92977eed7aebe9ca/library_capsule_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4666770/d8eb254400ecd02319834e8de8a1daa421b480e8/library_header_2x.jpg"
-    },
-    {
-      "appId": 4678470,
-      "dateAdded": 1779980950,
-      "priority": 0,
-      "name": "App 4678470",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/4678470/header.jpg",
-      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4678470/79ff9cd21ac5c3b5315b6f04be1927026d39d3f3/library_capsule_2x.jpg",
-      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4678470/09f60a558953c01d8892ed2d2d3093d9109a5289/library_header_2x.jpg"
     },
     {
       "appId": 4679450,
