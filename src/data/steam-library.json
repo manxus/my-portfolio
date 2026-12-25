@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-12-24T03:11:53.042Z",
+  "fetchedAt": "2026-12-25T03:04:21.717Z",
   "profile": {
     "steamId": "76561198063836659",
     "personaName": "Manxus",
     "avatarUrl": "https://avatars.steamstatic.com/f2ae06c1a578e40f3ebaa08c64d69c726a6026f0_full.jpg",
     "profileUrl": "https://steamcommunity.com/id/manxuss/",
-    "lastLogoff": 1798047719
+    "lastLogoff": 1798143970
   },
   "games": [
     {
@@ -50,7 +50,7 @@
     {
       "appId": 1454400,
       "name": "Cookie Clicker",
-      "playtimeHours": 3027.6,
+      "playtimeHours": 3027.7,
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/1454400/e0c68bbdb2813528f0802ef6751655e33a42c9bb.jpg",
       "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1454400/header.jpg?t=1775781221",
       "genres": [
@@ -34792,7 +34792,7 @@
     {
       "appId": 1267910,
       "name": "Melvor Idle",
-      "playtimeHours": 234.4,
+      "playtimeHours": 236.3,
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/1267910/88eca64c662c128de095b4e452881398ac71969c.jpg",
       "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1267910/header.jpg?t=1718290779",
       "genres": [
@@ -37330,6 +37330,20 @@
       }
     },
     {
+      "appId": 3809900,
+      "name": "Habbo Hotel: Origins",
+      "playtimeHours": 167.8,
+      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/3809900/711460e96508785cefae53b05debeff63f4ad930.jpg",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/3809900/header.jpg",
+      "genres": [],
+      "playerModes": [],
+      "hardwareSupport": [],
+      "releaseDate": null,
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3809900/75bbbb3348f27099951079822249bd4bda81966d/library_capsule_2x.jpg",
+      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3809900/e04036cdb75e1da7a3c158b72edb029dffdd8644/library_header_2x.jpg",
+      "achievements": null
+    },
+    {
       "appId": 113200,
       "name": "The Binding of Isaac",
       "playtimeHours": 164.9,
@@ -38689,20 +38703,6 @@
       "releaseDate": "Feb 28, 2018",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/433850/library_600x900_2x.jpg",
       "libraryHeaderUrl": null,
-      "achievements": null
-    },
-    {
-      "appId": 3809900,
-      "name": "Habbo Hotel: Origins",
-      "playtimeHours": 161.4,
-      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/3809900/711460e96508785cefae53b05debeff63f4ad930.jpg",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/3809900/header.jpg",
-      "genres": [],
-      "playerModes": [],
-      "hardwareSupport": [],
-      "releaseDate": null,
-      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3809900/75bbbb3348f27099951079822249bd4bda81966d/library_capsule_2x.jpg",
-      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3809900/e04036cdb75e1da7a3c158b72edb029dffdd8644/library_header_2x.jpg",
       "achievements": null
     },
     {
@@ -377778,7 +377778,7 @@
       "dateAdded": 1520720233,
       "priority": 159,
       "name": "Eco",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/382310/669bd5d9c8d2469a776d81011670f2889fac86b0/header.jpg?t=1780512554",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/382310/669bd5d9c8d2469a776d81011670f2889fac86b0/header.jpg?t=1798135845",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/382310/library_600x900_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/382310/669bd5d9c8d2469a776d81011670f2889fac86b0/library_header_2x.jpg"
     },
@@ -379070,7 +379070,7 @@
       "dateAdded": 1509560660,
       "priority": 383,
       "name": "EMERGENCY 20",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/735280/header.jpg?t=1667223561",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/735280/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/735280/library_600x900_2x.jpg"
     },
     {
@@ -379078,7 +379078,7 @@
       "dateAdded": 1524265466,
       "priority": 385,
       "name": "Squad 44",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/736220/header.jpg?t=1790967343",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/736220/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/736220/fae382a414c681d84f743a85cef8bf33352e5eaf/library_capsule_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/736220/d9ab5f721701f675483d8b93ed61831f54425088/library_header_2x.jpg"
     },
@@ -379152,7 +379152,7 @@
       "dateAdded": 1592340823,
       "priority": 0,
       "name": "Outer Wilds",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/753640/header.jpg",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/753640/079ae4a7ff4b5875adc5c63c4c0b84e5a3e6966b/header.jpg?t=1785424341",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/753640/library_600x900_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/753640/cf6845ca2d307ea8da4af903f3596f521346839e/library_header_2x.jpg"
     },
@@ -379169,7 +379169,7 @@
       "dateAdded": 1551024850,
       "priority": 402,
       "name": "Contraband Police",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/756800/header.jpg",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/756800/18d980a530540d58324982aa4538edfabc182b59/header.jpg?t=1797504493",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/756800/library_600x900_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/756800/18d980a530540d58324982aa4538edfabc182b59/library_header_2x.jpg"
     },
@@ -381372,7 +381372,7 @@
       "dateAdded": 1766148845,
       "priority": 0,
       "name": "Happy Game",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1206060/header.jpg?t=1791539931",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1206060/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1206060/library_600x900_2x.jpg"
     },
     {
@@ -384185,7 +384185,7 @@
       "dateAdded": 1686530962,
       "priority": 0,
       "name": "StarRupture",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1631270/header.jpg",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1631270/header.jpg?t=1797333972",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1631270/library_600x900_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1631270/library_header_2x.jpg"
     },
@@ -384324,7 +384324,7 @@
       "dateAdded": 1704733773,
       "priority": 0,
       "name": "En Garde!",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1654660/header.jpg",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1654660/header.jpg?t=1732721748",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1654660/library_600x900_2x.jpg"
     },
     {
@@ -384473,7 +384473,7 @@
       "dateAdded": 1648597386,
       "priority": 0,
       "name": "ABRISS - build to destroy",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1671480/header.jpg",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1671480/header.jpg?t=1741102773",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1671480/library_600x900_2x.jpg"
     },
     {
@@ -384633,7 +384633,7 @@
       "dateAdded": 1636329691,
       "priority": 0,
       "name": "App 1708091",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1708091/header.jpg"
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1708091/header.jpg?t=1763578010"
     },
     {
       "appId": 1709700,
@@ -384674,7 +384674,7 @@
       "dateAdded": 1657212456,
       "priority": 0,
       "name": "Project Castaway",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1713350/header.jpg",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1713350/affd71f60acaa75e8fea4d6569e6197d9d7a5ce5/header.jpg?t=1776448859",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1713350/5cfdfcd6eb5f0d252299efdab7abeac32f895963/library_capsule_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1713350/971e166b9b97170bf27718cc88f1b153b5a03e39/library_header_2x.jpg"
     },
@@ -392259,7 +392259,7 @@
       "dateAdded": 1777563430,
       "priority": 0,
       "name": "Gambonanza",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/3509230/header.jpg",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3509230/header.jpg?t=1787236729",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3509230/8b289db391b5074daf3cb183a48fe8b008136f98/library_600x900_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3509230/a46f3d0d67125d65f3404cb23b9201bdf43569cc/library_header_2x.jpg"
     },
@@ -392286,7 +392286,7 @@
       "dateAdded": 1782907711,
       "priority": 0,
       "name": "Tenebyss",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/3516100/header.jpg",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3516100/header.jpg?t=1796088216",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3516100/8ad13daaf801135e85d08cba63732163da8eee9e/library_600x900_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3516100/c0485be9126c84b6b1476310b96f8448b36be5bd/library_header_2x.jpg"
     },
