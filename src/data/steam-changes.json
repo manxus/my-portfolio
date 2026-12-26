@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T03:04:21.736Z",
+  "generatedAt": "2026-12-26T02:53:44.597Z",
   "events": [
     {
       "appId": 1794680,
@@ -126,13 +126,6 @@
       "added": 2,
       "total": 46,
       "date": "2026-09-28"
-    },
-    {
-      "appId": 3108510,
-      "name": "FlyKnight",
-      "added": 1,
-      "total": 6,
-      "date": "2026-09-26"
     }
   ]
 }

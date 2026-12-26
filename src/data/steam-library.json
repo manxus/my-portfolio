@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-12-25T03:04:21.717Z",
+  "fetchedAt": "2026-12-26T02:53:44.505Z",
   "profile": {
     "steamId": "76561198063836659",
     "personaName": "Manxus",
     "avatarUrl": "https://avatars.steamstatic.com/f2ae06c1a578e40f3ebaa08c64d69c726a6026f0_full.jpg",
     "profileUrl": "https://steamcommunity.com/id/manxuss/",
-    "lastLogoff": 1798143970
+    "lastLogoff": 1798217031
   },
   "games": [
     {
@@ -34792,7 +34792,7 @@
     {
       "appId": 1267910,
       "name": "Melvor Idle",
-      "playtimeHours": 236.3,
+      "playtimeHours": 236.4,
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/1267910/88eca64c662c128de095b4e452881398ac71969c.jpg",
       "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1267910/header.jpg?t=1718290779",
       "genres": [
@@ -37332,7 +37332,7 @@
     {
       "appId": 3809900,
       "name": "Habbo Hotel: Origins",
-      "playtimeHours": 167.8,
+      "playtimeHours": 168.5,
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/3809900/711460e96508785cefae53b05debeff63f4ad930.jpg",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/3809900/header.jpg",
       "genres": [],
@@ -64144,6 +64144,1284 @@
       }
     },
     {
+      "appId": 306020,
+      "name": "Bloons TD5",
+      "playtimeHours": 97.9,
+      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/306020/b584e669fff85196944f692bebce56200d52bd92.jpg",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/306020/header.jpg?t=1770223235",
+      "genres": [
+        "Action",
+        "Strategy"
+      ],
+      "playerModes": [
+        "Single-player",
+        "Multi-player",
+        "Co-op",
+        "Online Co-op",
+        "Cross-Platform Multiplayer"
+      ],
+      "hardwareSupport": [],
+      "releaseDate": "Nov 19, 2014",
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/306020/library_600x900_2x.jpg",
+      "libraryHeaderUrl": null,
+      "achievements": {
+        "total": 135,
+        "unlocked": 79,
+        "items": [
+          {
+            "apiName": "BTD5_OnlyOne",
+            "name": "Highlander",
+            "description": "Complete the There Can Only Be One Special Mission",
+            "icon": "24ab857d0ba3066d8e95a9b28b482e1ca8131e0e",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1486074498,
+            "globalPct": 9.8
+          },
+          {
+            "apiName": "BTD5_3TimesAroundOlympian",
+            "name": "3 Times Around Olympian",
+            "description": "Earn all 3 medals on 3 Times Around map",
+            "icon": "36f0033e41abafce2c5d45fb76b117210d9a2330",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1486483572,
+            "globalPct": 11.1
+          },
+          {
+            "apiName": "BTD5_4OfAKind",
+            "name": "4 of a Kind",
+            "description": "Complete all daily challenges in one day.",
+            "icon": "68b6c23f029eafc3a6a69ab273b0cf91baa1d4d8",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1487863620,
+            "globalPct": 2.6
+          },
+          {
+            "apiName": "BTD5_AlpineLakeCoopOlympian",
+            "name": "Alpine Lake Co-Op Olympian",
+            "description": "Earn all 3 medals on Alpine Lake co-op map",
+            "icon": "cb5ddb054a0cdc88c566c8546acb43c55d52052c",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1797773128,
+            "globalPct": 1.8
+          },
+          {
+            "apiName": "BTD5_AlwaysOn",
+            "name": "Always On",
+            "description": "Activate all upgrades for Ability Cooldowns",
+            "icon": "05f4a1c5d352dacb6936d56159fe911df09b912a",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 2.6
+          },
+          {
+            "apiName": "BTD5_AmazinglyRandom",
+            "name": "Amazingly Random",
+            "description": "Win 200 Random Missions",
+            "icon": "fc1e79b3ade49a2af6842ef50081e6c3092d23d3",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 1.4
+          },
+          {
+            "apiName": "BTD5_ArchipelagoOlympian",
+            "name": "Archipelago Olympian",
+            "description": "Earn all 3 medals on Archipelago map",
+            "icon": "708797ddca3593419acc56e2a0770292c4472134",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1628175859,
+            "globalPct": 3.4
+          },
+          {
+            "apiName": "BTD5_ArtfulDodgersOlympian",
+            "name": "Roswell Olympian",
+            "description": "Earn all 3 medals on Roswell map",
+            "icon": "5a0d27bba5b51e2d4f3db6466e6480617673f4c3",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1487188230,
+            "globalPct": 6.2
+          },
+          {
+            "apiName": "BTD5_BFBBrawler",
+            "name": "BFB Brawler",
+            "description": "Destroy 2000 BFBs",
+            "icon": "bb123ddc08c0b897b83c3537b91a548912c42366",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1485659192,
+            "globalPct": 54.8
+          },
+          {
+            "apiName": "BTD5_BloonCirclesOlympian",
+            "name": "Bloon Circles Olympian",
+            "description": "Earn all 3 medals on Bloon Circles map",
+            "icon": "a7867dc48a1940306236f5d586bdd6ddebdf824d",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1610847095,
+            "globalPct": 3.4
+          },
+          {
+            "apiName": "BTD5_BloonsOfClubsOlympian",
+            "name": "Bloons Of Clubs Olympian",
+            "description": "Earn all 3 medals on Bloons Of Clubs map",
+            "icon": "41dbb21212cc6ee8f464091b2ba90853c3f849e3",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1489477798,
+            "globalPct": 3.4
+          },
+          {
+            "apiName": "BTD5_BloontoniumOlympian",
+            "name": "Bloontonium Lab Olympian",
+            "description": "Earn all 3 medals on Bloontonium Lab map",
+            "icon": "de25c2ba476fed4047f898657b32b703e5106360",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1489141525,
+            "globalPct": 2.6
+          },
+          {
+            "apiName": "BTD5_BrickWallOlympian",
+            "name": "Brick Wall Olympian",
+            "description": "Earn all 3 medals on Brick Wall map",
+            "icon": "fa9a00c9f4b410be27e5cd277f6c9e81454a9a8a",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1487158261,
+            "globalPct": 7.1
+          },
+          {
+            "apiName": "BTD5_CashMoneyCoopOlympian",
+            "name": "Cash Money Co-Op Olympian",
+            "description": "Earn all 3 medals on Cash Money co-op map",
+            "icon": "fd35f478f1b10b765ec840cfc6d5b09ca2d572a8",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1798212729,
+            "globalPct": 1.4
+          },
+          {
+            "apiName": "BTD5_CastleCoopOlympian",
+            "name": "Castle Co-Op Olympian",
+            "description": "Earn all 3 medals on Castle co-op map",
+            "icon": "5fcb018caf80ff3d7756e02b53f602f3a05ca9a8",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1798208917,
+            "globalPct": 1.9
+          },
+          {
+            "apiName": "BTD5_CastleOlympian",
+            "name": "Castle Olympian",
+            "description": "Earn all 3 medals on Castle map",
+            "icon": "2f4edb9b37f64cd3407a2e2e3fd0dec30425d4c1",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1628346207,
+            "globalPct": 3.2
+          },
+          {
+            "apiName": "BTD5_Centurion",
+            "name": "Centurion",
+            "description": "Complete 100 daily challenges.",
+            "icon": "d25ac338acbd4eb7dda3487c216cfb6a9e8a0131",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 1.4
+          },
+          {
+            "apiName": "BTD5_ChallengerDeepCoopOlympian",
+            "name": "Challenger Deep Co-Op Olympian",
+            "description": "Earn all 3 medals on Challenger Deep co-op map",
+            "icon": "5374ff2c31b0d0e57810e18753c5b1ea919273f6",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 1.4
+          },
+          {
+            "apiName": "BTD5_ChallengerDeepOlympian",
+            "name": "Challenger Deep Olympian",
+            "description": "Earn all 3 medals on Challenger Deep map",
+            "icon": "d5a6d5c468d2df68788d3ca3f1c7ed5ac0d70477",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1628347855,
+            "globalPct": 2.9
+          },
+          {
+            "apiName": "BTD5_ClockOlympian",
+            "name": "Clock Olympian",
+            "description": "Earn all 3 medals on Clock map",
+            "icon": "9b23aee435f432248fbfa5d366d4d5ef09b457d7",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796523036,
+            "globalPct": 2.8
+          },
+          {
+            "apiName": "BTD5_CountryRoadCoopOlympian",
+            "name": "Country Road Co-Op Olympian",
+            "description": "Earn all 3 medals on Country Road co-op map",
+            "icon": "627a1021ca16e0e45351e75cded56097093b6e20",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1798214595,
+            "globalPct": 1.5
+          },
+          {
+            "apiName": "BTD5_CountryRoadOlympian",
+            "name": "Country Road Olympian",
+            "description": "Earn all 3 medals on Country Road map",
+            "icon": "1cfe4d987bf6eb44ebbd1bdcb8a808f817e43c43",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1558791544,
+            "globalPct": 3.5
+          },
+          {
+            "apiName": "BTD5_CovertPops",
+            "name": "Covert Pops",
+            "description": "Complete the Covert Pops Special Mission",
+            "icon": "94d7e0fcb0b23c37e9b0148d59a6fa0ea3e065d0",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1486075173,
+            "globalPct": 13.2
+          },
+          {
+            "apiName": "BTD5_DeathValleyOlympian",
+            "name": "Death Valley Olympian",
+            "description": "Earn all 3 medals on Death Valley map",
+            "icon": "0ce61439832a425bee15a5848594f80b454067ca",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 2.4
+          },
+          {
+            "apiName": "BTD5_DocksideOlympian",
+            "name": "Dockside Olympian",
+            "description": "Earn all 3 medals on Dockside map",
+            "icon": "d5842da92907619f14242156f6fd64644cfe6218",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1628191918,
+            "globalPct": 3.1
+          },
+          {
+            "apiName": "BTD5_DoubleDoubleCrossOlympian",
+            "name": "Double Double Cross Olympian",
+            "description": "Earn all 3 medals on Double Double Cross map",
+            "icon": "fcf52a0cbac495ab7b6afa968448d956dc845b49",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1628261168,
+            "globalPct": 3.1
+          },
+          {
+            "apiName": "BTD5_DownTheDrainCoopOlympian",
+            "name": "Down the Drain Co-Op Olympian",
+            "description": "Earn all 3 medals on Down the Drain co-op map",
+            "icon": "aa7b3d28d467ebc81f28702461620c9c04f54d16",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 1.3
+          },
+          {
+            "apiName": "BTD5_DownTheDrainOlympian",
+            "name": "Down the Drain Olympian",
+            "description": "Earn all 3 medals on Down the Drain map",
+            "icon": "1d7fa2ff66413a1367aa926160ccdcfbfde2486f",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 2.4
+          },
+          {
+            "apiName": "BTD5_DragStripOlympian",
+            "name": "Drag Strip Olympian",
+            "description": "Earn all 3 medals on Drag Strip map",
+            "icon": "ad6c90a53058f35b54b6ae5cf4779574cb4629e5",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 2.5
+          },
+          {
+            "apiName": "BTD5_DuneSeaCoopOlympian",
+            "name": "Dune Sea Co-Op Olympian",
+            "description": "Earn all 3 medals on Dune Sea co-op map",
+            "icon": "e10641e578d3749529f5d44ba1668c82c0ef1845",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 1.4
+          },
+          {
+            "apiName": "BTD5_DuneSeaOlympian",
+            "name": "Dune Sea Olympian",
+            "description": "Earn all 3 medals on Dune Sea map",
+            "icon": "8687999562243306b2debf0eac6e5fd16a453481",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1558789803,
+            "globalPct": 3.8
+          },
+          {
+            "apiName": "BTD5_EntirelyRandom",
+            "name": "Entirely Random",
+            "description": "Win 250 Random Missions",
+            "icon": "bde0436cf3cec0bdcacb64dfb307d574c484366e",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 1.3
+          },
+          {
+            "apiName": "BTD5_FastandFurious",
+            "name": "Fast And Furious",
+            "description": "Activate all upgrades for Attack Speed",
+            "icon": "295c1c3036ae30245161abc4fa6e9b872bef7c04",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 3.2
+          },
+          {
+            "apiName": "BTD5_FastTrack",
+            "name": "Fast Track",
+            "description": "Complete the Fast Upgrades Special Mission",
+            "icon": "3e193a1e1f8816a841a4a6da710b54c15dfbe8bd",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1486311162,
+            "globalPct": 11.5
+          },
+          {
+            "apiName": "BTD5_FireworksOlympian",
+            "name": "Fireworks Olympian",
+            "description": "Earn all 3 medals on Fireworks map",
+            "icon": "d3f8939b312337616cb932ffad0db17a2d14c5a2",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1487156023,
+            "globalPct": 6.7
+          },
+          {
+            "apiName": "BTD5_FullHouse",
+            "name": "Full House",
+            "description": "Complete the Full House Special Mission",
+            "icon": "d4261815b9bb0f7f9857dae52277e4d6ae2df1d9",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1485648410,
+            "globalPct": 18.6
+          },
+          {
+            "apiName": "BTD5_GreatDivide",
+            "name": "The Great Divide Olympian",
+            "description": "Earn all 3 medals on The Great Divide map",
+            "icon": "f8a4cf0c01d8401360bb5809b04e38db2cc46ef7",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 2.4
+          },
+          {
+            "apiName": "BTD5_GrottoCoopOlympian",
+            "name": "North Pole Co-Op Olympian",
+            "description": "Earn all 3 medals on North Pole co-op map",
+            "icon": "41965d058375f8e9348a66eae921f3c86c3b199b",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1797689273,
+            "globalPct": 2.1
+          },
+          {
+            "apiName": "BTD5_GrottoOlympian",
+            "name": "North Pole Olympian",
+            "description": "Earn all 3 medals on North Pole map",
+            "icon": "5dc1d7eef96eb7123b69c4eef3ffd5c7e4543d00",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1487062508,
+            "globalPct": 7.7
+          },
+          {
+            "apiName": "BTD5_HardBaked",
+            "name": "Hard Baked",
+            "description": "Pop 250,000 Ceramic bloons",
+            "icon": "9e01199b42222ac04d1ba07a3d7e6e906a0f4165",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1485729700,
+            "globalPct": 33.9
+          },
+          {
+            "apiName": "BTD5_HauntedSwampCoopOlympian",
+            "name": "Haunted Swamp Co-Op Olympian",
+            "description": "Earn all 3 medals on Haunted Swamp co-op map",
+            "icon": "e5669ed9aa309938f87a370246d9e63260397d52",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 1.5
+          },
+          {
+            "apiName": "BTD5_IceFlowCoopOlympian",
+            "name": "Ice Flow Co-Op Olympian",
+            "description": "Earn all 3 medals on Ice Flow co-op map",
+            "icon": "5b0959938a8471db256b52e62019e4429c2045d9",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 1.4
+          },
+          {
+            "apiName": "BTD5_IceFlowOlympian",
+            "name": "Ice Flow Olympian",
+            "description": "Earn all 3 medals on Ice Flow map",
+            "icon": "cab93c261430e74d28b18d93c82a9f4ac2896b14",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1610848381,
+            "globalPct": 3.4
+          },
+          {
+            "apiName": "BTD5_Impoppable",
+            "name": "Impoppable",
+            "description": "Pop 50,000,000 bloons",
+            "icon": "18e2622fb1b16035c1777c1a0b245689b515d2b5",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1797686267,
+            "globalPct": 5.5
+          },
+          {
+            "apiName": "BTD5_IncreasinglyRandom",
+            "name": "Increasingly Random",
+            "description": "Win 50 Random Missions",
+            "icon": "6cfff58e6c9290bd60c9f3cc0fd0ab786242042a",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 2
+          },
+          {
+            "apiName": "BTD5_Infrared",
+            "name": "Infrared",
+            "description": "Pop 250,000 Camo bloons",
+            "icon": "d1537bd7d6110d541b83ae7e336fddbe07952901",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1486074498,
+            "globalPct": 35.6
+          },
+          {
+            "apiName": "BTD5_JungleCoopOlympian",
+            "name": "Jungle Co-Op Olympian",
+            "description": "Earn all 3 medals on Jungle co-op map",
+            "icon": "4d960e3e03c2ce609da343cd47ed5a97ae425e0c",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 1.3
+          },
+          {
+            "apiName": "BTD5_JungleOlympian",
+            "name": "Jungle Olympian",
+            "description": "Earn all 3 medals on Jungle map",
+            "icon": "4d960e3e03c2ce609da343cd47ed5a97ae425e0c",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1627995003,
+            "globalPct": 3.3
+          },
+          {
+            "apiName": "BTD5_LavaFieldsCoopOlympian",
+            "name": "Lava Fields Co-op Olympian",
+            "description": "Earn all 3 medals on Lava Fields co-op map",
+            "icon": "123f5a6c89d3537759fe5b16394dee7f62544641",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 1.4
+          },
+          {
+            "apiName": "BTD5_LavaFieldsOlympian",
+            "name": "Lava Fields Olympian",
+            "description": "Earn all 3 medals on Lava Fields map",
+            "icon": "8a8f80c0982d5bfa9e55b595380071836a9cc852",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1558792466,
+            "globalPct": 3.4
+          },
+          {
+            "apiName": "BTD5_LightningScarOlympian",
+            "name": "Lightning Scar Olympian",
+            "description": "Earn all 3 medals on Lightning Scar map",
+            "icon": "1de4b2abc1fc7e27f0ec58d6a6611d04f0f41fc1",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 2.6
+          },
+          {
+            "apiName": "BTD5_LobbyOlympian",
+            "name": "Lobby Olympian",
+            "description": "Earn all 3 medals on Lobby map",
+            "icon": "24b24502dfe72b27112b588e340c037873e2314c",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1486566560,
+            "globalPct": 8.3
+          },
+          {
+            "apiName": "BTD5_LongLived",
+            "name": "Long Lived",
+            "description": "Activate all upgrades for Starting Lives",
+            "icon": "79a4d2691b19209da43550b1fab26c874ab451c4",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 2.7
+          },
+          {
+            "apiName": "BTD5_LongRangeCoopOlympian",
+            "name": "Long Range Co-Op Olympian",
+            "description": "Earn all 3 medals on Long Range co-op map",
+            "icon": "ef0b1d2305b19fe633db8549a59075df5dddb6a8",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 1.3
+          },
+          {
+            "apiName": "BTD5_LongRangeOlympian",
+            "name": "Long Range Olympian",
+            "description": "Earn all 3 medals on Long Range map",
+            "icon": "beb1986c8a681ff776dce554cd158639cca8dca1",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 2.6
+          },
+          {
+            "apiName": "BTD5_MainStreetOlympian",
+            "name": "Main Street Olympian",
+            "description": "Earn all 3 medals on Main Street map",
+            "icon": "9408d5a99bd2b9acb652cb3991c7e0c604ca872d",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 2.6
+          },
+          {
+            "apiName": "BTD5_MazeOlympian",
+            "name": "Maze Olympian",
+            "description": "Earn all 3 medals on Maze map",
+            "icon": "a7dcd600522922bf4fdbbc308cde6e795be0d77e",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1487098820,
+            "globalPct": 7.1
+          },
+          {
+            "apiName": "BTD5_MissionAccomplished",
+            "name": "Mission Accomplished",
+            "description": "Win all 10 launch Special Missions",
+            "icon": "3807a4040a303dd0767e70119fdbe3df893410f5",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1487070284,
+            "globalPct": 3.9
+          },
+          {
+            "apiName": "BTD5_MOABAssassin",
+            "name": "MOAB Assassin",
+            "description": "Destroy 5000 MOABs",
+            "icon": "8ec10b2cc4291fd9db3f6d3d7ebf8b0bf2552746",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1485651090,
+            "globalPct": 60.5
+          },
+          {
+            "apiName": "BTD5_MOABMadness",
+            "name": "MOAB Madness",
+            "description": "Complete the MOAB Madness Special Mission",
+            "icon": "c7325d3b76b8dad35e365d5dd282e5c0c8dd5b59",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1485646573,
+            "globalPct": 24.5
+          },
+          {
+            "apiName": "BTD5_MOABMauler",
+            "name": "MOAB Mauler",
+            "description": "Activate all upgrades for Big Bloons Sabotage",
+            "icon": "4dbde45efe9bda60688bc48e45ff8bd560410a53",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 2.9
+          },
+          {
+            "apiName": "BTD5_Moneybags",
+            "name": "Moneybags",
+            "description": "Activate all upgrades for Starting Cash",
+            "icon": "a49d0d75a8463d3d740de7324df19feb2893de8a",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 3.4
+          },
+          {
+            "apiName": "BTD5_MonkeyLaneOlympian",
+            "name": "Monkey Lane Olympian",
+            "description": "Earn all 3 medals on Monkey Lane map",
+            "icon": "a7dfe26183ee165002c78492e4d4030ac4897214",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1486067579,
+            "globalPct": 27.7
+          },
+          {
+            "apiName": "BTD5_MonkeyTown",
+            "name": "Protect Monkey Town",
+            "description": "Complete the Protect Monkey Town Special Mission",
+            "icon": "c50e1a11c177d637a2c761664f6a6146f12c414e",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1485788573,
+            "globalPct": 17.7
+          },
+          {
+            "apiName": "BTD5_MonkeyTycoon",
+            "name": "Monkey Tycoon",
+            "description": "Activate all upgrades for Sell Percentage",
+            "icon": "8f97b335050ddd14c226a5504934fa8d29a8fb30",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 2.7
+          },
+          {
+            "apiName": "BTD5_MountMagma",
+            "name": "Mount Magma Olympian",
+            "description": "Earn all 3 medals on Mount Magma map",
+            "icon": "1f1ee2ac12d881c0eedda3b9f4fdc23ab66c3ad0",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 2.5
+          },
+          {
+            "apiName": "BTD5_NighImpoppable",
+            "name": "Nigh Impoppable",
+            "description": "Demonstrate your skills by winning the Impoppable difficulty medal on 25 or more maps",
+            "icon": "f3b8127596ac698e0e8f1cac0f0edf1a2bc8df6f",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1490706221,
+            "globalPct": 6.6
+          },
+          {
+            "apiName": "BTD5_NoEscape",
+            "name": "No Escape",
+            "description": "Complete the No Escape Special Mission",
+            "icon": "eeae3bc28287f89b75f715b42d73f9a48492a4e9",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1486311433,
+            "globalPct": 10.8
+          },
+          {
+            "apiName": "BTD5_OneDirectionOlympian",
+            "name": "Phase Portals Olympian",
+            "description": "Earn all 3 medals on Phase Portals map",
+            "icon": "893b0a0a5d6972ba26e6ff11dcaa9a95c114453c",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 2.6
+          },
+          {
+            "apiName": "BTD5_ParkPathOlympian",
+            "name": "Park Path Olympian",
+            "description": "Earn all 3 medals on Park Path map",
+            "icon": "1269c77d639671b43c9720e30af1aed5366e6cd4",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1487174144,
+            "globalPct": 7.2
+          },
+          {
+            "apiName": "BTD5_PatchCoopOlympian",
+            "name": "Patch Co-Op Olympian",
+            "description": "Earn all 3 medals on Patch co-op map",
+            "icon": "b102b3ce72b26ee7ac0a97d44b76a693bdc4dbbe",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1797775197,
+            "globalPct": 1.8
+          },
+          {
+            "apiName": "BTD5_PatchOlympian",
+            "name": "Patch Olympian",
+            "description": "Earn all 3 medals on Patch map",
+            "icon": "0c51dbc75a79a03f19512d08c98f642eaa1783bd",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1487081263,
+            "globalPct": 8.2
+          },
+          {
+            "apiName": "BTD5_PerfectWeek",
+            "name": "Perfect Week",
+            "description": "Complete all daily challenges in a week.",
+            "icon": "e849555d853df47f0d3167a6d00af0dd8af6500a",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 1.8
+          },
+          {
+            "apiName": "BTD5_PersistentlyRandom",
+            "name": "Persistently Random",
+            "description": "Win 100 Random Missions",
+            "icon": "860404da0c5328e3ffe72b4e72ec67c4a8faa4ee",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 1.6
+          },
+          {
+            "apiName": "BTD5_PointyBits",
+            "name": "Pointy Bits",
+            "description": "Activate all upgrades for Pierce",
+            "icon": "827d12bbf92e3eddbc575496302dca13667d85e3",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 3.1
+          },
+          {
+            "apiName": "BTD5_Poppable",
+            "name": "Poppable",
+            "description": "Achieve glorious victory on any map on Impoppable difficulty",
+            "icon": "0801880064e08ecb6ea3eaa9609b14fdef2a09b5",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1486076953,
+            "globalPct": 29.2
+          },
+          {
+            "apiName": "BTD5_Reverse",
+            "name": "Role Reverser",
+            "description": "Complete any track in reverse",
+            "icon": "93dee95bf489ad302afeb0d525f09c956bf985e9",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1485859043,
+            "globalPct": 29.5
+          },
+          {
+            "apiName": "BTD5_RinkRevengeCoopOlympian",
+            "name": "Rink Revenge Co-Op Olympian",
+            "description": "Earn all 3 medals on Rink Revenge co-op map",
+            "icon": "2ff5301fde7676614a34218931794f09386d7a0c",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 1.3
+          },
+          {
+            "apiName": "BTD5_RinkRevengeOlympian",
+            "name": "Rink Revenge Olympian",
+            "description": "Earn all 3 medals on Rink Revenge map",
+            "icon": "be10601694c58294d1c5ff3650d39829e5debfa9",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1628259380,
+            "globalPct": 2.9
+          },
+          {
+            "apiName": "BTD5_RunwayCoopOlympian",
+            "name": "Runway Co-Op Olympian",
+            "description": "Earn all 3 medals on Runway co-op map",
+            "icon": "a883dd2fa22c7224c56cd1ab0cbbc8fc3bb81190",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 1.5
+          },
+          {
+            "apiName": "BTD5_RunwayOlympian",
+            "name": "Runway Olympian",
+            "description": "Earn all 3 medals on Runway map",
+            "icon": "0012ab83c61fa31d369c2e221cb0c3e098d0b6b0",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 2.6
+          },
+          {
+            "apiName": "BTD5_ScorchedEarthCoopOlympian",
+            "name": "Scorched Earth Co-Op Olympian",
+            "description": "Earn all 3 medals on Scorched Earth co-op map",
+            "icon": "b360f3a433d727bec6d04060c8d2e63b5ebe5a71",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 1.3
+          },
+          {
+            "apiName": "BTD5_ScorchedEarthOlympian",
+            "name": "Scorched Earth Olympian",
+            "description": "Earn all 3 medals on Scorched Earth map",
+            "icon": "ed51281a77ad3a98fead71514a33837297511c9f",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 2.6
+          },
+          {
+            "apiName": "BTD5_ShortLived",
+            "name": "Short-Lived",
+            "description": "Complete the Short-Lived Special Mission",
+            "icon": "d537fa48e7728e5a8c141b4d7f2fd594fbe88289",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1487069376,
+            "globalPct": 8
+          },
+          {
+            "apiName": "BTD5_SkullPeakOlympian",
+            "name": "Mountain Skull Peak Olympian",
+            "description": "Earn all 3 medals on Mountain Skull Peak map",
+            "icon": "8f93cdbd1df6d42ce415097c50949259bdbd1b7c",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1486508304,
+            "globalPct": 9.1
+          },
+          {
+            "apiName": "BTD5_SlalomOlympian",
+            "name": "Slalom Olympian",
+            "description": "Earn all 3 medals on Slalom map",
+            "icon": "e436892de4fd5a49c9137d7f2b682622b3d0b801",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1610849514,
+            "globalPct": 3.3
+          },
+          {
+            "apiName": "BTD5_SnakeRiverCoopOlympian",
+            "name": "Snake River Co-Op Olympian",
+            "description": "Earn all 3 medals on Snake River co-op map",
+            "icon": "941da18540fe8dd63adfb1deed92ff6384c8dbe5",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 1.4
+          },
+          {
+            "apiName": "BTD5_SnakeRiverOlympian",
+            "name": "Snake River Olympian",
+            "description": "Earn all 3 medals on Snake River map",
+            "icon": "6db3379e1ad1f4cf29d5ef172df64a57178883b6",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1628181299,
+            "globalPct": 3.2
+          },
+          {
+            "apiName": "BTD5_SomewhatRandom",
+            "name": "Somewhat Random",
+            "description": "Win 10 Random Missions",
+            "icon": "11e5f13dc519ca822313dd95150c4991f1ae3cdb",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1486481995,
+            "globalPct": 4.3
+          },
+          {
+            "apiName": "BTD5_SouthCoastCoopOlympian",
+            "name": "South Coast Co-Op Olympian",
+            "description": "Earn all 3 medals on South Coast co-op map",
+            "icon": "178891f0368b3955fff46049ed7f29f29c28be3b",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 1.4
+          },
+          {
+            "apiName": "BTD5_SpaceTruckinOlympian",
+            "name": "Space Truckin' Olympian",
+            "description": "Earn all 3 medals on Space Truckin' map",
+            "icon": "012ad16297739de07b62949110386ea82de6484f",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1487189768,
+            "globalPct": 6.4
+          },
+          {
+            "apiName": "BTD5_SpecialAgentsOnly",
+            "name": "Isn't That Special",
+            "description": "Complete the Special Agents Only Special Mission",
+            "icon": "f9b08481436f882195358f2ee69d583131070219",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1487070284,
+            "globalPct": 5.5
+          },
+          {
+            "apiName": "BTD5_SpiderMapCoopOlympian",
+            "name": "Spider Map Co-Op Olympian",
+            "description": "Earn all 3 medals on Spider Map co-op map",
+            "icon": "bcfc6160369d379723a9f26be0dda73dcf0388ff",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 1.4
+          },
+          {
+            "apiName": "BTD5_Steeley",
+            "name": "Steeley",
+            "description": "Pop 250,000 Lead bloons",
+            "icon": "45f5217ce2a5aab593aefd457fdcf5e3d612cf45",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 1.3
+          },
+          {
+            "apiName": "BTD5_SwitchOlympian",
+            "name": "Switch Olympian",
+            "description": "Earn all 3 medals on Switch map",
+            "icon": "56481bc7ca863b7bdf1793c328caa03ab4574db6",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 2.4
+          },
+          {
+            "apiName": "BTD5_TheEyeCoopOlympian",
+            "name": "The Eye Co-Op Olympian",
+            "description": "Earn all 3 medals on The Eye co-op map",
+            "icon": "231aad2b30e416d2fb1d77865578a1133e1f2ab6",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 1.3
+          },
+          {
+            "apiName": "BTD5_TheEyeOlympian",
+            "name": "The Eye Olympian",
+            "description": "Earn all 3 medals on The Eye map",
+            "icon": "b41d6613c675bfb6504a0714ee4541938b1a8fd1",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 2.5
+          },
+          {
+            "apiName": "BTD5_TheGreatDivideCoopOlympian",
+            "name": "The Great Divide Co-Op Olympian",
+            "description": "Earn all 3 medals on The Great Divide co-op map",
+            "icon": "0dcf0115e79cbe0ff0c8f82df0b444b566136bdf",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 1.3
+          },
+          {
+            "apiName": "BTD5_TheRinkOlympian",
+            "name": "The Rink Olympian",
+            "description": "Earn all 3 medals on The Rink map",
+            "icon": "cce223bb9094dd2a108f6f3eea2ed47b6881a08d",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1487176028,
+            "globalPct": 6.8
+          },
+          {
+            "apiName": "BTD5_TokenAffection",
+            "name": "A Token of My Affection",
+            "description": "Collect 50 Tokens",
+            "icon": "87c5ca6cb7808c5b3faaf2a595c9dac8cf50241f",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1486122415,
+            "globalPct": 33.3
+          },
+          {
+            "apiName": "BTD5_TrackStar",
+            "name": "Track Star",
+            "description": "Win all launch tracks on any difficulty",
+            "icon": "c6d90a60d1cbc4015685fa5e16f40f4621ab8277",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1489408271,
+            "globalPct": 3.1
+          },
+          {
+            "apiName": "BTD5_TreetopsCoopOlympian",
+            "name": "Treetop Co-Op Olympian",
+            "description": "Earn all 3 medals on Treetop co-op map",
+            "icon": "0a9604a35c2262b9098c4c08ba17d573c9616f55",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 1.3
+          },
+          {
+            "apiName": "BTD5_TreetopsOlympian",
+            "name": "Treetop Olympian",
+            "description": "Earn all 3 medals on Treetop map",
+            "icon": "fad84868d775601b041d53e12dad1ea6a7d51890",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 2.4
+          },
+          {
+            "apiName": "BTD5_TunnelsOlympian",
+            "name": "Tunnels Olympian",
+            "description": "Earn all 3 medals on Tunnels map",
+            "icon": "db771816afe4ae6169f04233f68ccf31905aedb2",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1551447823,
+            "globalPct": 4.2
+          },
+          {
+            "apiName": "BTD5_UltimateAgent",
+            "name": "Ultimate Agent",
+            "description": "Get all launch Special Agents to Pro status",
+            "icon": "c60fb7fae9755d69154c6d17211ac6a300731cfc",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 3.8
+          },
+          {
+            "apiName": "BTD5_UltimateSpecialist",
+            "name": "Ultimate Specialist",
+            "description": "Fully upgrade all launch Specialty Buildings",
+            "icon": "db5e450d0565c630908cacb293581f00ef19f276",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1796521910,
+            "globalPct": 6.4
+          },
+          {
+            "apiName": "BTD5_UnfairShareCoopOlympian",
+            "name": "Unfair Share Co-Op Olympian",
+            "description": "Earn all 3 medals on Unfair Share co-op map",
+            "icon": "f1bd0d3e25d80d04631cbaa731051024bbcfcc04",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 1.3
+          },
+          {
+            "apiName": "BTD5_UTurnCoopOlympian",
+            "name": "U-Turn Co-Op Olympian",
+            "description": "Earn all 3 medals on U-Turn co-op map",
+            "icon": "43f93672223fd0c47967db93383565839db49548",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 1.3
+          },
+          {
+            "apiName": "BTD5_UTurnOlympian",
+            "name": "U-Turn Olympian",
+            "description": "Earn all 3 medals on U-Turn map",
+            "icon": "71872b92352cade36ae2861d751fe3a4005c5d23",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 2.7
+          },
+          {
+            "apiName": "BTD5_WaterHazardCoopOlympian",
+            "name": "Water Hazard Co-Op Olympian",
+            "description": "Earn all 3 medals on Water Hazard co-op map",
+            "icon": "fe8ba2f6b4b0fc115c0ce2307f1c06bccbbc5665",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 1.4
+          },
+          {
+            "apiName": "BTD5_WaterHazardOlympian",
+            "name": "Water Hazard Olympian",
+            "description": "Earn all 3 medals on Water Hazard map",
+            "icon": "4cf082f0149fe0623465d1c02a4f7436a715c69b",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 2.9
+          },
+          {
+            "apiName": "BTD5_WizardLord",
+            "name": "Wizard Lord",
+            "description": "Complete the Wizard Lord Special Mission",
+            "icon": "48c757fc5c25bd3c4b44c5f6d759bd4ffec4435c",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1486565165,
+            "globalPct": 7.4
+          },
+          {
+            "apiName": "BTD5_WorkshopOlympian",
+            "name": "Workshop Olympian",
+            "description": "Earn all 3 medals on the Workshop map",
+            "icon": "e42573b50677d8f24dc1062e94dd865be49739a9",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1628190437,
+            "globalPct": 3.1
+          },
+          {
+            "apiName": "BTD5_ZFactorCoopOlympian",
+            "name": "Z Factor Co-Op Olympian",
+            "description": "Earn all 3 medals on Z Factor co-op map",
+            "icon": "cf26a7162ccf3e862be4cccabed342e22102a3f4",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1798210859,
+            "globalPct": 1.9
+          },
+          {
+            "apiName": "BTD5_ZFactorOlympian",
+            "name": "Z Factor Olympian",
+            "description": "Earn all 3 medals on Z Factor map",
+            "icon": "39d9e1e1d97c1b0118ce78e85e2ce3996fa4159e",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1487160049,
+            "globalPct": 6.4
+          },
+          {
+            "apiName": "BTD5_ZOMGinator",
+            "name": "ZOMGinator",
+            "description": "Destroy 1000 ZOMGs",
+            "icon": "bd46478978b1ba99f9b96500e54db1fc3139bf11",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1485661566,
+            "globalPct": 36.3
+          },
+          {
+            "apiName": "BTD5_CheckersOlympian",
+            "name": "Checkers Olympian",
+            "description": "Earn all 3 medals on Checkers map",
+            "icon": "026b13f0fa854b0fd550d4d3c4516c3b07a66d0b",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1486251570,
+            "globalPct": 11.8
+          },
+          {
+            "apiName": "BTD5_CheckersCoopOlympian",
+            "name": "Checkers Co-Op Olympian",
+            "description": "Earn all 3 medals on Checkers co-op map",
+            "icon": "9c7ab2786c565c8498f91464fb1a07cc716639da",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1797686429,
+            "globalPct": 2.8
+          },
+          {
+            "apiName": "BTD5_CryptKeeperOlympian",
+            "name": "Crypt Keeper Olympian",
+            "description": "Earn all 3 medals on Crypt Keeper map",
+            "icon": "b4751e67fd0994bd73e19bec8e589ef37ba4249a",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 2.6
+          },
+          {
+            "apiName": "BTD5_CryptKeeperCoopOlympian",
+            "name": "Crypt Keeper Co-Op Olympian",
+            "description": "Earn all 3 medals on Crypt Keeper co-op map",
+            "icon": "e4be39d0d21c075eb103c6c63df20edab967c088",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 1.3
+          },
+          {
+            "apiName": "BTD5_CandylandOlympian",
+            "name": "Candyland Olympian",
+            "description": "Earn all 3 medals on Candyland map",
+            "icon": "5921b50cb8c85d88c46279b78ddae73716aff693",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 2.7
+          },
+          {
+            "apiName": "BTD5_CandylandCoopOlympian",
+            "name": "Candyland Co-Op Olympian",
+            "description": "Earn all 3 medals on Candyland co-op map",
+            "icon": "e8a1432c64f7ec72eeb9a8d5459277341d33fedf",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 1.3
+          },
+          {
+            "apiName": "BTD5_ExpressShipping",
+            "name": "Express Shipping Olympian",
+            "description": "Earn all 3 medals on Express Shipping map",
+            "icon": "79d9646369fff20a881a127394d7561490de0b44",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1486143538,
+            "globalPct": 10.6
+          },
+          {
+            "apiName": "BTD5_Pyramids",
+            "name": "Pyramids Olympian",
+            "description": "Earn all 3 medals on Pyramids map",
+            "icon": "3984966b17837a8aba126d1bee6bd34b8462f3fe",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1489498802,
+            "globalPct": 4
+          },
+          {
+            "apiName": "BTD5_TarPit",
+            "name": "Tar Pit Olympian",
+            "description": "Earn all 3 medals on Tar Pit map",
+            "icon": "10c57fdf534541f688f133aa16104a1c02f8d425",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 2.4
+          }
+        ]
+      }
+    },
+    {
       "appId": 3673060,
       "name": "How to Train Your Cock",
       "playtimeHours": 96.8,
@@ -65628,1284 +66906,6 @@
             "unlocked": true,
             "unlockTime": 1757436252,
             "globalPct": 4
-          }
-        ]
-      }
-    },
-    {
-      "appId": 306020,
-      "name": "Bloons TD5",
-      "playtimeHours": 95.8,
-      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/306020/b584e669fff85196944f692bebce56200d52bd92.jpg",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/306020/header.jpg?t=1770223235",
-      "genres": [
-        "Action",
-        "Strategy"
-      ],
-      "playerModes": [
-        "Single-player",
-        "Multi-player",
-        "Co-op",
-        "Online Co-op",
-        "Cross-Platform Multiplayer"
-      ],
-      "hardwareSupport": [],
-      "releaseDate": "Nov 19, 2014",
-      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/306020/library_600x900_2x.jpg",
-      "libraryHeaderUrl": null,
-      "achievements": {
-        "total": 135,
-        "unlocked": 75,
-        "items": [
-          {
-            "apiName": "BTD5_OnlyOne",
-            "name": "Highlander",
-            "description": "Complete the There Can Only Be One Special Mission",
-            "icon": "24ab857d0ba3066d8e95a9b28b482e1ca8131e0e",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1486074498,
-            "globalPct": 9.8
-          },
-          {
-            "apiName": "BTD5_3TimesAroundOlympian",
-            "name": "3 Times Around Olympian",
-            "description": "Earn all 3 medals on 3 Times Around map",
-            "icon": "36f0033e41abafce2c5d45fb76b117210d9a2330",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1486483572,
-            "globalPct": 11.1
-          },
-          {
-            "apiName": "BTD5_4OfAKind",
-            "name": "4 of a Kind",
-            "description": "Complete all daily challenges in one day.",
-            "icon": "68b6c23f029eafc3a6a69ab273b0cf91baa1d4d8",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1487863620,
-            "globalPct": 2.6
-          },
-          {
-            "apiName": "BTD5_AlpineLakeCoopOlympian",
-            "name": "Alpine Lake Co-Op Olympian",
-            "description": "Earn all 3 medals on Alpine Lake co-op map",
-            "icon": "cb5ddb054a0cdc88c566c8546acb43c55d52052c",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1797773128,
-            "globalPct": 1.8
-          },
-          {
-            "apiName": "BTD5_AlwaysOn",
-            "name": "Always On",
-            "description": "Activate all upgrades for Ability Cooldowns",
-            "icon": "05f4a1c5d352dacb6936d56159fe911df09b912a",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 2.6
-          },
-          {
-            "apiName": "BTD5_AmazinglyRandom",
-            "name": "Amazingly Random",
-            "description": "Win 200 Random Missions",
-            "icon": "fc1e79b3ade49a2af6842ef50081e6c3092d23d3",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 1.4
-          },
-          {
-            "apiName": "BTD5_ArchipelagoOlympian",
-            "name": "Archipelago Olympian",
-            "description": "Earn all 3 medals on Archipelago map",
-            "icon": "708797ddca3593419acc56e2a0770292c4472134",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1628175859,
-            "globalPct": 3.4
-          },
-          {
-            "apiName": "BTD5_ArtfulDodgersOlympian",
-            "name": "Roswell Olympian",
-            "description": "Earn all 3 medals on Roswell map",
-            "icon": "5a0d27bba5b51e2d4f3db6466e6480617673f4c3",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1487188230,
-            "globalPct": 6.2
-          },
-          {
-            "apiName": "BTD5_BFBBrawler",
-            "name": "BFB Brawler",
-            "description": "Destroy 2000 BFBs",
-            "icon": "bb123ddc08c0b897b83c3537b91a548912c42366",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1485659192,
-            "globalPct": 54.8
-          },
-          {
-            "apiName": "BTD5_BloonCirclesOlympian",
-            "name": "Bloon Circles Olympian",
-            "description": "Earn all 3 medals on Bloon Circles map",
-            "icon": "a7867dc48a1940306236f5d586bdd6ddebdf824d",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1610847095,
-            "globalPct": 3.4
-          },
-          {
-            "apiName": "BTD5_BloonsOfClubsOlympian",
-            "name": "Bloons Of Clubs Olympian",
-            "description": "Earn all 3 medals on Bloons Of Clubs map",
-            "icon": "41dbb21212cc6ee8f464091b2ba90853c3f849e3",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1489477798,
-            "globalPct": 3.4
-          },
-          {
-            "apiName": "BTD5_BloontoniumOlympian",
-            "name": "Bloontonium Lab Olympian",
-            "description": "Earn all 3 medals on Bloontonium Lab map",
-            "icon": "de25c2ba476fed4047f898657b32b703e5106360",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1489141525,
-            "globalPct": 2.6
-          },
-          {
-            "apiName": "BTD5_BrickWallOlympian",
-            "name": "Brick Wall Olympian",
-            "description": "Earn all 3 medals on Brick Wall map",
-            "icon": "fa9a00c9f4b410be27e5cd277f6c9e81454a9a8a",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1487158261,
-            "globalPct": 7.1
-          },
-          {
-            "apiName": "BTD5_CashMoneyCoopOlympian",
-            "name": "Cash Money Co-Op Olympian",
-            "description": "Earn all 3 medals on Cash Money co-op map",
-            "icon": "fd35f478f1b10b765ec840cfc6d5b09ca2d572a8",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 1.4
-          },
-          {
-            "apiName": "BTD5_CastleCoopOlympian",
-            "name": "Castle Co-Op Olympian",
-            "description": "Earn all 3 medals on Castle co-op map",
-            "icon": "5fcb018caf80ff3d7756e02b53f602f3a05ca9a8",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 1.9
-          },
-          {
-            "apiName": "BTD5_CastleOlympian",
-            "name": "Castle Olympian",
-            "description": "Earn all 3 medals on Castle map",
-            "icon": "2f4edb9b37f64cd3407a2e2e3fd0dec30425d4c1",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1628346207,
-            "globalPct": 3.2
-          },
-          {
-            "apiName": "BTD5_Centurion",
-            "name": "Centurion",
-            "description": "Complete 100 daily challenges.",
-            "icon": "d25ac338acbd4eb7dda3487c216cfb6a9e8a0131",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 1.4
-          },
-          {
-            "apiName": "BTD5_ChallengerDeepCoopOlympian",
-            "name": "Challenger Deep Co-Op Olympian",
-            "description": "Earn all 3 medals on Challenger Deep co-op map",
-            "icon": "5374ff2c31b0d0e57810e18753c5b1ea919273f6",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 1.4
-          },
-          {
-            "apiName": "BTD5_ChallengerDeepOlympian",
-            "name": "Challenger Deep Olympian",
-            "description": "Earn all 3 medals on Challenger Deep map",
-            "icon": "d5a6d5c468d2df68788d3ca3f1c7ed5ac0d70477",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1628347855,
-            "globalPct": 2.9
-          },
-          {
-            "apiName": "BTD5_ClockOlympian",
-            "name": "Clock Olympian",
-            "description": "Earn all 3 medals on Clock map",
-            "icon": "9b23aee435f432248fbfa5d366d4d5ef09b457d7",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796523036,
-            "globalPct": 2.8
-          },
-          {
-            "apiName": "BTD5_CountryRoadCoopOlympian",
-            "name": "Country Road Co-Op Olympian",
-            "description": "Earn all 3 medals on Country Road co-op map",
-            "icon": "627a1021ca16e0e45351e75cded56097093b6e20",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 1.5
-          },
-          {
-            "apiName": "BTD5_CountryRoadOlympian",
-            "name": "Country Road Olympian",
-            "description": "Earn all 3 medals on Country Road map",
-            "icon": "1cfe4d987bf6eb44ebbd1bdcb8a808f817e43c43",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1558791544,
-            "globalPct": 3.5
-          },
-          {
-            "apiName": "BTD5_CovertPops",
-            "name": "Covert Pops",
-            "description": "Complete the Covert Pops Special Mission",
-            "icon": "94d7e0fcb0b23c37e9b0148d59a6fa0ea3e065d0",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1486075173,
-            "globalPct": 13.2
-          },
-          {
-            "apiName": "BTD5_DeathValleyOlympian",
-            "name": "Death Valley Olympian",
-            "description": "Earn all 3 medals on Death Valley map",
-            "icon": "0ce61439832a425bee15a5848594f80b454067ca",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 2.4
-          },
-          {
-            "apiName": "BTD5_DocksideOlympian",
-            "name": "Dockside Olympian",
-            "description": "Earn all 3 medals on Dockside map",
-            "icon": "d5842da92907619f14242156f6fd64644cfe6218",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1628191918,
-            "globalPct": 3.1
-          },
-          {
-            "apiName": "BTD5_DoubleDoubleCrossOlympian",
-            "name": "Double Double Cross Olympian",
-            "description": "Earn all 3 medals on Double Double Cross map",
-            "icon": "fcf52a0cbac495ab7b6afa968448d956dc845b49",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1628261168,
-            "globalPct": 3.1
-          },
-          {
-            "apiName": "BTD5_DownTheDrainCoopOlympian",
-            "name": "Down the Drain Co-Op Olympian",
-            "description": "Earn all 3 medals on Down the Drain co-op map",
-            "icon": "aa7b3d28d467ebc81f28702461620c9c04f54d16",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 1.3
-          },
-          {
-            "apiName": "BTD5_DownTheDrainOlympian",
-            "name": "Down the Drain Olympian",
-            "description": "Earn all 3 medals on Down the Drain map",
-            "icon": "1d7fa2ff66413a1367aa926160ccdcfbfde2486f",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 2.4
-          },
-          {
-            "apiName": "BTD5_DragStripOlympian",
-            "name": "Drag Strip Olympian",
-            "description": "Earn all 3 medals on Drag Strip map",
-            "icon": "ad6c90a53058f35b54b6ae5cf4779574cb4629e5",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 2.5
-          },
-          {
-            "apiName": "BTD5_DuneSeaCoopOlympian",
-            "name": "Dune Sea Co-Op Olympian",
-            "description": "Earn all 3 medals on Dune Sea co-op map",
-            "icon": "e10641e578d3749529f5d44ba1668c82c0ef1845",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 1.4
-          },
-          {
-            "apiName": "BTD5_DuneSeaOlympian",
-            "name": "Dune Sea Olympian",
-            "description": "Earn all 3 medals on Dune Sea map",
-            "icon": "8687999562243306b2debf0eac6e5fd16a453481",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1558789803,
-            "globalPct": 3.8
-          },
-          {
-            "apiName": "BTD5_EntirelyRandom",
-            "name": "Entirely Random",
-            "description": "Win 250 Random Missions",
-            "icon": "bde0436cf3cec0bdcacb64dfb307d574c484366e",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 1.3
-          },
-          {
-            "apiName": "BTD5_FastandFurious",
-            "name": "Fast And Furious",
-            "description": "Activate all upgrades for Attack Speed",
-            "icon": "295c1c3036ae30245161abc4fa6e9b872bef7c04",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 3.2
-          },
-          {
-            "apiName": "BTD5_FastTrack",
-            "name": "Fast Track",
-            "description": "Complete the Fast Upgrades Special Mission",
-            "icon": "3e193a1e1f8816a841a4a6da710b54c15dfbe8bd",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1486311162,
-            "globalPct": 11.5
-          },
-          {
-            "apiName": "BTD5_FireworksOlympian",
-            "name": "Fireworks Olympian",
-            "description": "Earn all 3 medals on Fireworks map",
-            "icon": "d3f8939b312337616cb932ffad0db17a2d14c5a2",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1487156023,
-            "globalPct": 6.7
-          },
-          {
-            "apiName": "BTD5_FullHouse",
-            "name": "Full House",
-            "description": "Complete the Full House Special Mission",
-            "icon": "d4261815b9bb0f7f9857dae52277e4d6ae2df1d9",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1485648410,
-            "globalPct": 18.6
-          },
-          {
-            "apiName": "BTD5_GreatDivide",
-            "name": "The Great Divide Olympian",
-            "description": "Earn all 3 medals on The Great Divide map",
-            "icon": "f8a4cf0c01d8401360bb5809b04e38db2cc46ef7",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 2.4
-          },
-          {
-            "apiName": "BTD5_GrottoCoopOlympian",
-            "name": "North Pole Co-Op Olympian",
-            "description": "Earn all 3 medals on North Pole co-op map",
-            "icon": "41965d058375f8e9348a66eae921f3c86c3b199b",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1797689273,
-            "globalPct": 2.1
-          },
-          {
-            "apiName": "BTD5_GrottoOlympian",
-            "name": "North Pole Olympian",
-            "description": "Earn all 3 medals on North Pole map",
-            "icon": "5dc1d7eef96eb7123b69c4eef3ffd5c7e4543d00",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1487062508,
-            "globalPct": 7.7
-          },
-          {
-            "apiName": "BTD5_HardBaked",
-            "name": "Hard Baked",
-            "description": "Pop 250,000 Ceramic bloons",
-            "icon": "9e01199b42222ac04d1ba07a3d7e6e906a0f4165",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1485729700,
-            "globalPct": 33.9
-          },
-          {
-            "apiName": "BTD5_HauntedSwampCoopOlympian",
-            "name": "Haunted Swamp Co-Op Olympian",
-            "description": "Earn all 3 medals on Haunted Swamp co-op map",
-            "icon": "e5669ed9aa309938f87a370246d9e63260397d52",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 1.5
-          },
-          {
-            "apiName": "BTD5_IceFlowCoopOlympian",
-            "name": "Ice Flow Co-Op Olympian",
-            "description": "Earn all 3 medals on Ice Flow co-op map",
-            "icon": "5b0959938a8471db256b52e62019e4429c2045d9",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 1.4
-          },
-          {
-            "apiName": "BTD5_IceFlowOlympian",
-            "name": "Ice Flow Olympian",
-            "description": "Earn all 3 medals on Ice Flow map",
-            "icon": "cab93c261430e74d28b18d93c82a9f4ac2896b14",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1610848381,
-            "globalPct": 3.4
-          },
-          {
-            "apiName": "BTD5_Impoppable",
-            "name": "Impoppable",
-            "description": "Pop 50,000,000 bloons",
-            "icon": "18e2622fb1b16035c1777c1a0b245689b515d2b5",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1797686267,
-            "globalPct": 5.5
-          },
-          {
-            "apiName": "BTD5_IncreasinglyRandom",
-            "name": "Increasingly Random",
-            "description": "Win 50 Random Missions",
-            "icon": "6cfff58e6c9290bd60c9f3cc0fd0ab786242042a",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 2
-          },
-          {
-            "apiName": "BTD5_Infrared",
-            "name": "Infrared",
-            "description": "Pop 250,000 Camo bloons",
-            "icon": "d1537bd7d6110d541b83ae7e336fddbe07952901",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1486074498,
-            "globalPct": 35.6
-          },
-          {
-            "apiName": "BTD5_JungleCoopOlympian",
-            "name": "Jungle Co-Op Olympian",
-            "description": "Earn all 3 medals on Jungle co-op map",
-            "icon": "4d960e3e03c2ce609da343cd47ed5a97ae425e0c",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 1.3
-          },
-          {
-            "apiName": "BTD5_JungleOlympian",
-            "name": "Jungle Olympian",
-            "description": "Earn all 3 medals on Jungle map",
-            "icon": "4d960e3e03c2ce609da343cd47ed5a97ae425e0c",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1627995003,
-            "globalPct": 3.3
-          },
-          {
-            "apiName": "BTD5_LavaFieldsCoopOlympian",
-            "name": "Lava Fields Co-op Olympian",
-            "description": "Earn all 3 medals on Lava Fields co-op map",
-            "icon": "123f5a6c89d3537759fe5b16394dee7f62544641",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 1.4
-          },
-          {
-            "apiName": "BTD5_LavaFieldsOlympian",
-            "name": "Lava Fields Olympian",
-            "description": "Earn all 3 medals on Lava Fields map",
-            "icon": "8a8f80c0982d5bfa9e55b595380071836a9cc852",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1558792466,
-            "globalPct": 3.4
-          },
-          {
-            "apiName": "BTD5_LightningScarOlympian",
-            "name": "Lightning Scar Olympian",
-            "description": "Earn all 3 medals on Lightning Scar map",
-            "icon": "1de4b2abc1fc7e27f0ec58d6a6611d04f0f41fc1",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 2.6
-          },
-          {
-            "apiName": "BTD5_LobbyOlympian",
-            "name": "Lobby Olympian",
-            "description": "Earn all 3 medals on Lobby map",
-            "icon": "24b24502dfe72b27112b588e340c037873e2314c",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1486566560,
-            "globalPct": 8.3
-          },
-          {
-            "apiName": "BTD5_LongLived",
-            "name": "Long Lived",
-            "description": "Activate all upgrades for Starting Lives",
-            "icon": "79a4d2691b19209da43550b1fab26c874ab451c4",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 2.7
-          },
-          {
-            "apiName": "BTD5_LongRangeCoopOlympian",
-            "name": "Long Range Co-Op Olympian",
-            "description": "Earn all 3 medals on Long Range co-op map",
-            "icon": "ef0b1d2305b19fe633db8549a59075df5dddb6a8",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 1.3
-          },
-          {
-            "apiName": "BTD5_LongRangeOlympian",
-            "name": "Long Range Olympian",
-            "description": "Earn all 3 medals on Long Range map",
-            "icon": "beb1986c8a681ff776dce554cd158639cca8dca1",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 2.6
-          },
-          {
-            "apiName": "BTD5_MainStreetOlympian",
-            "name": "Main Street Olympian",
-            "description": "Earn all 3 medals on Main Street map",
-            "icon": "9408d5a99bd2b9acb652cb3991c7e0c604ca872d",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 2.6
-          },
-          {
-            "apiName": "BTD5_MazeOlympian",
-            "name": "Maze Olympian",
-            "description": "Earn all 3 medals on Maze map",
-            "icon": "a7dcd600522922bf4fdbbc308cde6e795be0d77e",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1487098820,
-            "globalPct": 7.1
-          },
-          {
-            "apiName": "BTD5_MissionAccomplished",
-            "name": "Mission Accomplished",
-            "description": "Win all 10 launch Special Missions",
-            "icon": "3807a4040a303dd0767e70119fdbe3df893410f5",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1487070284,
-            "globalPct": 3.9
-          },
-          {
-            "apiName": "BTD5_MOABAssassin",
-            "name": "MOAB Assassin",
-            "description": "Destroy 5000 MOABs",
-            "icon": "8ec10b2cc4291fd9db3f6d3d7ebf8b0bf2552746",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1485651090,
-            "globalPct": 60.5
-          },
-          {
-            "apiName": "BTD5_MOABMadness",
-            "name": "MOAB Madness",
-            "description": "Complete the MOAB Madness Special Mission",
-            "icon": "c7325d3b76b8dad35e365d5dd282e5c0c8dd5b59",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1485646573,
-            "globalPct": 24.5
-          },
-          {
-            "apiName": "BTD5_MOABMauler",
-            "name": "MOAB Mauler",
-            "description": "Activate all upgrades for Big Bloons Sabotage",
-            "icon": "4dbde45efe9bda60688bc48e45ff8bd560410a53",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 2.9
-          },
-          {
-            "apiName": "BTD5_Moneybags",
-            "name": "Moneybags",
-            "description": "Activate all upgrades for Starting Cash",
-            "icon": "a49d0d75a8463d3d740de7324df19feb2893de8a",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 3.4
-          },
-          {
-            "apiName": "BTD5_MonkeyLaneOlympian",
-            "name": "Monkey Lane Olympian",
-            "description": "Earn all 3 medals on Monkey Lane map",
-            "icon": "a7dfe26183ee165002c78492e4d4030ac4897214",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1486067579,
-            "globalPct": 27.7
-          },
-          {
-            "apiName": "BTD5_MonkeyTown",
-            "name": "Protect Monkey Town",
-            "description": "Complete the Protect Monkey Town Special Mission",
-            "icon": "c50e1a11c177d637a2c761664f6a6146f12c414e",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1485788573,
-            "globalPct": 17.7
-          },
-          {
-            "apiName": "BTD5_MonkeyTycoon",
-            "name": "Monkey Tycoon",
-            "description": "Activate all upgrades for Sell Percentage",
-            "icon": "8f97b335050ddd14c226a5504934fa8d29a8fb30",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 2.7
-          },
-          {
-            "apiName": "BTD5_MountMagma",
-            "name": "Mount Magma Olympian",
-            "description": "Earn all 3 medals on Mount Magma map",
-            "icon": "1f1ee2ac12d881c0eedda3b9f4fdc23ab66c3ad0",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 2.5
-          },
-          {
-            "apiName": "BTD5_NighImpoppable",
-            "name": "Nigh Impoppable",
-            "description": "Demonstrate your skills by winning the Impoppable difficulty medal on 25 or more maps",
-            "icon": "f3b8127596ac698e0e8f1cac0f0edf1a2bc8df6f",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1490706221,
-            "globalPct": 6.6
-          },
-          {
-            "apiName": "BTD5_NoEscape",
-            "name": "No Escape",
-            "description": "Complete the No Escape Special Mission",
-            "icon": "eeae3bc28287f89b75f715b42d73f9a48492a4e9",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1486311433,
-            "globalPct": 10.8
-          },
-          {
-            "apiName": "BTD5_OneDirectionOlympian",
-            "name": "Phase Portals Olympian",
-            "description": "Earn all 3 medals on Phase Portals map",
-            "icon": "893b0a0a5d6972ba26e6ff11dcaa9a95c114453c",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 2.6
-          },
-          {
-            "apiName": "BTD5_ParkPathOlympian",
-            "name": "Park Path Olympian",
-            "description": "Earn all 3 medals on Park Path map",
-            "icon": "1269c77d639671b43c9720e30af1aed5366e6cd4",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1487174144,
-            "globalPct": 7.2
-          },
-          {
-            "apiName": "BTD5_PatchCoopOlympian",
-            "name": "Patch Co-Op Olympian",
-            "description": "Earn all 3 medals on Patch co-op map",
-            "icon": "b102b3ce72b26ee7ac0a97d44b76a693bdc4dbbe",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1797775197,
-            "globalPct": 1.8
-          },
-          {
-            "apiName": "BTD5_PatchOlympian",
-            "name": "Patch Olympian",
-            "description": "Earn all 3 medals on Patch map",
-            "icon": "0c51dbc75a79a03f19512d08c98f642eaa1783bd",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1487081263,
-            "globalPct": 8.2
-          },
-          {
-            "apiName": "BTD5_PerfectWeek",
-            "name": "Perfect Week",
-            "description": "Complete all daily challenges in a week.",
-            "icon": "e849555d853df47f0d3167a6d00af0dd8af6500a",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 1.8
-          },
-          {
-            "apiName": "BTD5_PersistentlyRandom",
-            "name": "Persistently Random",
-            "description": "Win 100 Random Missions",
-            "icon": "860404da0c5328e3ffe72b4e72ec67c4a8faa4ee",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 1.6
-          },
-          {
-            "apiName": "BTD5_PointyBits",
-            "name": "Pointy Bits",
-            "description": "Activate all upgrades for Pierce",
-            "icon": "827d12bbf92e3eddbc575496302dca13667d85e3",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 3.1
-          },
-          {
-            "apiName": "BTD5_Poppable",
-            "name": "Poppable",
-            "description": "Achieve glorious victory on any map on Impoppable difficulty",
-            "icon": "0801880064e08ecb6ea3eaa9609b14fdef2a09b5",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1486076953,
-            "globalPct": 29.2
-          },
-          {
-            "apiName": "BTD5_Reverse",
-            "name": "Role Reverser",
-            "description": "Complete any track in reverse",
-            "icon": "93dee95bf489ad302afeb0d525f09c956bf985e9",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1485859043,
-            "globalPct": 29.5
-          },
-          {
-            "apiName": "BTD5_RinkRevengeCoopOlympian",
-            "name": "Rink Revenge Co-Op Olympian",
-            "description": "Earn all 3 medals on Rink Revenge co-op map",
-            "icon": "2ff5301fde7676614a34218931794f09386d7a0c",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 1.3
-          },
-          {
-            "apiName": "BTD5_RinkRevengeOlympian",
-            "name": "Rink Revenge Olympian",
-            "description": "Earn all 3 medals on Rink Revenge map",
-            "icon": "be10601694c58294d1c5ff3650d39829e5debfa9",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1628259380,
-            "globalPct": 2.9
-          },
-          {
-            "apiName": "BTD5_RunwayCoopOlympian",
-            "name": "Runway Co-Op Olympian",
-            "description": "Earn all 3 medals on Runway co-op map",
-            "icon": "a883dd2fa22c7224c56cd1ab0cbbc8fc3bb81190",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 1.5
-          },
-          {
-            "apiName": "BTD5_RunwayOlympian",
-            "name": "Runway Olympian",
-            "description": "Earn all 3 medals on Runway map",
-            "icon": "0012ab83c61fa31d369c2e221cb0c3e098d0b6b0",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 2.6
-          },
-          {
-            "apiName": "BTD5_ScorchedEarthCoopOlympian",
-            "name": "Scorched Earth Co-Op Olympian",
-            "description": "Earn all 3 medals on Scorched Earth co-op map",
-            "icon": "b360f3a433d727bec6d04060c8d2e63b5ebe5a71",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 1.3
-          },
-          {
-            "apiName": "BTD5_ScorchedEarthOlympian",
-            "name": "Scorched Earth Olympian",
-            "description": "Earn all 3 medals on Scorched Earth map",
-            "icon": "ed51281a77ad3a98fead71514a33837297511c9f",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 2.6
-          },
-          {
-            "apiName": "BTD5_ShortLived",
-            "name": "Short-Lived",
-            "description": "Complete the Short-Lived Special Mission",
-            "icon": "d537fa48e7728e5a8c141b4d7f2fd594fbe88289",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1487069376,
-            "globalPct": 8
-          },
-          {
-            "apiName": "BTD5_SkullPeakOlympian",
-            "name": "Mountain Skull Peak Olympian",
-            "description": "Earn all 3 medals on Mountain Skull Peak map",
-            "icon": "8f93cdbd1df6d42ce415097c50949259bdbd1b7c",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1486508304,
-            "globalPct": 9.1
-          },
-          {
-            "apiName": "BTD5_SlalomOlympian",
-            "name": "Slalom Olympian",
-            "description": "Earn all 3 medals on Slalom map",
-            "icon": "e436892de4fd5a49c9137d7f2b682622b3d0b801",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1610849514,
-            "globalPct": 3.3
-          },
-          {
-            "apiName": "BTD5_SnakeRiverCoopOlympian",
-            "name": "Snake River Co-Op Olympian",
-            "description": "Earn all 3 medals on Snake River co-op map",
-            "icon": "941da18540fe8dd63adfb1deed92ff6384c8dbe5",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 1.4
-          },
-          {
-            "apiName": "BTD5_SnakeRiverOlympian",
-            "name": "Snake River Olympian",
-            "description": "Earn all 3 medals on Snake River map",
-            "icon": "6db3379e1ad1f4cf29d5ef172df64a57178883b6",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1628181299,
-            "globalPct": 3.2
-          },
-          {
-            "apiName": "BTD5_SomewhatRandom",
-            "name": "Somewhat Random",
-            "description": "Win 10 Random Missions",
-            "icon": "11e5f13dc519ca822313dd95150c4991f1ae3cdb",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1486481995,
-            "globalPct": 4.3
-          },
-          {
-            "apiName": "BTD5_SouthCoastCoopOlympian",
-            "name": "South Coast Co-Op Olympian",
-            "description": "Earn all 3 medals on South Coast co-op map",
-            "icon": "178891f0368b3955fff46049ed7f29f29c28be3b",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 1.4
-          },
-          {
-            "apiName": "BTD5_SpaceTruckinOlympian",
-            "name": "Space Truckin' Olympian",
-            "description": "Earn all 3 medals on Space Truckin' map",
-            "icon": "012ad16297739de07b62949110386ea82de6484f",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1487189768,
-            "globalPct": 6.4
-          },
-          {
-            "apiName": "BTD5_SpecialAgentsOnly",
-            "name": "Isn't That Special",
-            "description": "Complete the Special Agents Only Special Mission",
-            "icon": "f9b08481436f882195358f2ee69d583131070219",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1487070284,
-            "globalPct": 5.5
-          },
-          {
-            "apiName": "BTD5_SpiderMapCoopOlympian",
-            "name": "Spider Map Co-Op Olympian",
-            "description": "Earn all 3 medals on Spider Map co-op map",
-            "icon": "bcfc6160369d379723a9f26be0dda73dcf0388ff",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 1.4
-          },
-          {
-            "apiName": "BTD5_Steeley",
-            "name": "Steeley",
-            "description": "Pop 250,000 Lead bloons",
-            "icon": "45f5217ce2a5aab593aefd457fdcf5e3d612cf45",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 1.3
-          },
-          {
-            "apiName": "BTD5_SwitchOlympian",
-            "name": "Switch Olympian",
-            "description": "Earn all 3 medals on Switch map",
-            "icon": "56481bc7ca863b7bdf1793c328caa03ab4574db6",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 2.4
-          },
-          {
-            "apiName": "BTD5_TheEyeCoopOlympian",
-            "name": "The Eye Co-Op Olympian",
-            "description": "Earn all 3 medals on The Eye co-op map",
-            "icon": "231aad2b30e416d2fb1d77865578a1133e1f2ab6",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 1.3
-          },
-          {
-            "apiName": "BTD5_TheEyeOlympian",
-            "name": "The Eye Olympian",
-            "description": "Earn all 3 medals on The Eye map",
-            "icon": "b41d6613c675bfb6504a0714ee4541938b1a8fd1",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 2.5
-          },
-          {
-            "apiName": "BTD5_TheGreatDivideCoopOlympian",
-            "name": "The Great Divide Co-Op Olympian",
-            "description": "Earn all 3 medals on The Great Divide co-op map",
-            "icon": "0dcf0115e79cbe0ff0c8f82df0b444b566136bdf",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 1.3
-          },
-          {
-            "apiName": "BTD5_TheRinkOlympian",
-            "name": "The Rink Olympian",
-            "description": "Earn all 3 medals on The Rink map",
-            "icon": "cce223bb9094dd2a108f6f3eea2ed47b6881a08d",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1487176028,
-            "globalPct": 6.8
-          },
-          {
-            "apiName": "BTD5_TokenAffection",
-            "name": "A Token of My Affection",
-            "description": "Collect 50 Tokens",
-            "icon": "87c5ca6cb7808c5b3faaf2a595c9dac8cf50241f",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1486122415,
-            "globalPct": 33.3
-          },
-          {
-            "apiName": "BTD5_TrackStar",
-            "name": "Track Star",
-            "description": "Win all launch tracks on any difficulty",
-            "icon": "c6d90a60d1cbc4015685fa5e16f40f4621ab8277",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1489408271,
-            "globalPct": 3.1
-          },
-          {
-            "apiName": "BTD5_TreetopsCoopOlympian",
-            "name": "Treetop Co-Op Olympian",
-            "description": "Earn all 3 medals on Treetop co-op map",
-            "icon": "0a9604a35c2262b9098c4c08ba17d573c9616f55",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 1.3
-          },
-          {
-            "apiName": "BTD5_TreetopsOlympian",
-            "name": "Treetop Olympian",
-            "description": "Earn all 3 medals on Treetop map",
-            "icon": "fad84868d775601b041d53e12dad1ea6a7d51890",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 2.4
-          },
-          {
-            "apiName": "BTD5_TunnelsOlympian",
-            "name": "Tunnels Olympian",
-            "description": "Earn all 3 medals on Tunnels map",
-            "icon": "db771816afe4ae6169f04233f68ccf31905aedb2",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1551447823,
-            "globalPct": 4.2
-          },
-          {
-            "apiName": "BTD5_UltimateAgent",
-            "name": "Ultimate Agent",
-            "description": "Get all launch Special Agents to Pro status",
-            "icon": "c60fb7fae9755d69154c6d17211ac6a300731cfc",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 3.8
-          },
-          {
-            "apiName": "BTD5_UltimateSpecialist",
-            "name": "Ultimate Specialist",
-            "description": "Fully upgrade all launch Specialty Buildings",
-            "icon": "db5e450d0565c630908cacb293581f00ef19f276",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1796521910,
-            "globalPct": 6.4
-          },
-          {
-            "apiName": "BTD5_UnfairShareCoopOlympian",
-            "name": "Unfair Share Co-Op Olympian",
-            "description": "Earn all 3 medals on Unfair Share co-op map",
-            "icon": "f1bd0d3e25d80d04631cbaa731051024bbcfcc04",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 1.3
-          },
-          {
-            "apiName": "BTD5_UTurnCoopOlympian",
-            "name": "U-Turn Co-Op Olympian",
-            "description": "Earn all 3 medals on U-Turn co-op map",
-            "icon": "43f93672223fd0c47967db93383565839db49548",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 1.3
-          },
-          {
-            "apiName": "BTD5_UTurnOlympian",
-            "name": "U-Turn Olympian",
-            "description": "Earn all 3 medals on U-Turn map",
-            "icon": "71872b92352cade36ae2861d751fe3a4005c5d23",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 2.7
-          },
-          {
-            "apiName": "BTD5_WaterHazardCoopOlympian",
-            "name": "Water Hazard Co-Op Olympian",
-            "description": "Earn all 3 medals on Water Hazard co-op map",
-            "icon": "fe8ba2f6b4b0fc115c0ce2307f1c06bccbbc5665",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 1.4
-          },
-          {
-            "apiName": "BTD5_WaterHazardOlympian",
-            "name": "Water Hazard Olympian",
-            "description": "Earn all 3 medals on Water Hazard map",
-            "icon": "4cf082f0149fe0623465d1c02a4f7436a715c69b",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 2.9
-          },
-          {
-            "apiName": "BTD5_WizardLord",
-            "name": "Wizard Lord",
-            "description": "Complete the Wizard Lord Special Mission",
-            "icon": "48c757fc5c25bd3c4b44c5f6d759bd4ffec4435c",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1486565165,
-            "globalPct": 7.4
-          },
-          {
-            "apiName": "BTD5_WorkshopOlympian",
-            "name": "Workshop Olympian",
-            "description": "Earn all 3 medals on the Workshop map",
-            "icon": "e42573b50677d8f24dc1062e94dd865be49739a9",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1628190437,
-            "globalPct": 3.1
-          },
-          {
-            "apiName": "BTD5_ZFactorCoopOlympian",
-            "name": "Z Factor Co-Op Olympian",
-            "description": "Earn all 3 medals on Z Factor co-op map",
-            "icon": "cf26a7162ccf3e862be4cccabed342e22102a3f4",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 1.9
-          },
-          {
-            "apiName": "BTD5_ZFactorOlympian",
-            "name": "Z Factor Olympian",
-            "description": "Earn all 3 medals on Z Factor map",
-            "icon": "39d9e1e1d97c1b0118ce78e85e2ce3996fa4159e",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1487160049,
-            "globalPct": 6.4
-          },
-          {
-            "apiName": "BTD5_ZOMGinator",
-            "name": "ZOMGinator",
-            "description": "Destroy 1000 ZOMGs",
-            "icon": "bd46478978b1ba99f9b96500e54db1fc3139bf11",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1485661566,
-            "globalPct": 36.3
-          },
-          {
-            "apiName": "BTD5_CheckersOlympian",
-            "name": "Checkers Olympian",
-            "description": "Earn all 3 medals on Checkers map",
-            "icon": "026b13f0fa854b0fd550d4d3c4516c3b07a66d0b",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1486251570,
-            "globalPct": 11.8
-          },
-          {
-            "apiName": "BTD5_CheckersCoopOlympian",
-            "name": "Checkers Co-Op Olympian",
-            "description": "Earn all 3 medals on Checkers co-op map",
-            "icon": "9c7ab2786c565c8498f91464fb1a07cc716639da",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1797686429,
-            "globalPct": 2.8
-          },
-          {
-            "apiName": "BTD5_CryptKeeperOlympian",
-            "name": "Crypt Keeper Olympian",
-            "description": "Earn all 3 medals on Crypt Keeper map",
-            "icon": "b4751e67fd0994bd73e19bec8e589ef37ba4249a",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 2.6
-          },
-          {
-            "apiName": "BTD5_CryptKeeperCoopOlympian",
-            "name": "Crypt Keeper Co-Op Olympian",
-            "description": "Earn all 3 medals on Crypt Keeper co-op map",
-            "icon": "e4be39d0d21c075eb103c6c63df20edab967c088",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 1.3
-          },
-          {
-            "apiName": "BTD5_CandylandOlympian",
-            "name": "Candyland Olympian",
-            "description": "Earn all 3 medals on Candyland map",
-            "icon": "5921b50cb8c85d88c46279b78ddae73716aff693",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 2.7
-          },
-          {
-            "apiName": "BTD5_CandylandCoopOlympian",
-            "name": "Candyland Co-Op Olympian",
-            "description": "Earn all 3 medals on Candyland co-op map",
-            "icon": "e8a1432c64f7ec72eeb9a8d5459277341d33fedf",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 1.3
-          },
-          {
-            "apiName": "BTD5_ExpressShipping",
-            "name": "Express Shipping Olympian",
-            "description": "Earn all 3 medals on Express Shipping map",
-            "icon": "79d9646369fff20a881a127394d7561490de0b44",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1486143538,
-            "globalPct": 10.6
-          },
-          {
-            "apiName": "BTD5_Pyramids",
-            "name": "Pyramids Olympian",
-            "description": "Earn all 3 medals on Pyramids map",
-            "icon": "3984966b17837a8aba126d1bee6bd34b8462f3fe",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1489498802,
-            "globalPct": 4
-          },
-          {
-            "apiName": "BTD5_TarPit",
-            "name": "Tar Pit Olympian",
-            "description": "Earn all 3 medals on Tar Pit map",
-            "icon": "10c57fdf534541f688f133aa16104a1c02f8d425",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 2.4
           }
         ]
       }
@@ -170223,6 +170223,475 @@
       }
     },
     {
+      "appId": 249130,
+      "name": "LEGO® MARVEL Super Heroes",
+      "playtimeHours": 14.7,
+      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/249130/8462ed9e1004624c7109233eafd7098211da9f86.jpg",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/249130/header.jpg",
+      "genres": [],
+      "playerModes": [],
+      "hardwareSupport": [],
+      "releaseDate": null,
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/249130/library_600x900_2x.jpg",
+      "libraryHeaderUrl": null,
+      "achievements": {
+        "total": 45,
+        "unlocked": 19,
+        "items": [
+          {
+            "apiName": "COMPLETE_STORYEVENT1",
+            "name": "Sand Central Station",
+            "description": "Complete Level 1 - Sand Central Station",
+            "icon": "0c296dd974a746858d90ec6e57777b70083c77a8",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795374779,
+            "globalPct": 78.8
+          },
+          {
+            "apiName": "COMPLETE_STORYEVENT2",
+            "name": "Times Square Off",
+            "description": "Complete Level 2 - Times Square Off",
+            "icon": "e5afea011cdb333cd8e1404168b34d23c3ed68f6",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795379062,
+            "globalPct": 65.1
+          },
+          {
+            "apiName": "COMPLETE_STORYEVENT3",
+            "name": "Exploratory Laboratory",
+            "description": "Complete Level 3 - Exploratory Laboratory",
+            "icon": "e330372929590e65ee7f5df25273d89e8ad99a43",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795382287,
+            "globalPct": 57.6
+          },
+          {
+            "apiName": "COMPLETE_STORYEVENT4",
+            "name": "Rock up at the Lock up",
+            "description": "Complete Level 4 - Rock up at the Lock up",
+            "icon": "ab2ccde2cc89f9d503312dc25a054d5f66d8a9f1",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795548823,
+            "globalPct": 50.8
+          },
+          {
+            "apiName": "COMPLETE_STORYEVENT5",
+            "name": "Rebooted, Resuited",
+            "description": "Complete Level 5 - Rebooted, Resuited",
+            "icon": "7509bbb25061487cdfc203026e4887b88830501a",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795551765,
+            "globalPct": 47.8
+          },
+          {
+            "apiName": "COMPLETE_STORYEVENT6",
+            "name": "Red Head Detention",
+            "description": "Complete Level 6 - Red Head Detention",
+            "icon": "e2a4f0f50bc0a0514672f1b08dc1bb572f80d448",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795555899,
+            "globalPct": 44.4
+          },
+          {
+            "apiName": "COMPLETE_STORYEVENT7",
+            "name": "Bifrosty Reception",
+            "description": "Complete Level 7 - Bifrosty Reception",
+            "icon": "a5f9a21354040da96d0eaee95056a96e79610102",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795559141,
+            "globalPct": 42.5
+          },
+          {
+            "apiName": "COMPLETE_STORYEVENT8",
+            "name": "Juggernauts and Crosses",
+            "description": "Complete Level 8 - Juggernauts and Crosses",
+            "icon": "110a7f4b9b3435773d198e269243aca87551cdac",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795643064,
+            "globalPct": 40.2
+          },
+          {
+            "apiName": "COMPLETE_STORYEVENT9",
+            "name": "Doctor in the House",
+            "description": "Complete Level 9 - Doctor in the House",
+            "icon": "a8f78f9d61ae45908f7cf1ff333f51e6b007fbd2",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795723952,
+            "globalPct": 38.1
+          },
+          {
+            "apiName": "COMPLETE_STORYEVENT10",
+            "name": "That Sinking Feeling",
+            "description": "Complete Level 10 - That Sinking Feeling",
+            "icon": "d179cb36f9f1dcb76e4296b9f77c8c336115092a",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795813823,
+            "globalPct": 36.6
+          },
+          {
+            "apiName": "COMPLETE_STORYEVENT11",
+            "name": "Taking Liberties",
+            "description": "Complete Level 11 - Taking Liberties",
+            "icon": "5f39f986f764cafd040936b8bcb9defb2cd2ca3b",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795816349,
+            "globalPct": 35.1
+          },
+          {
+            "apiName": "COMPLETE_STORYEVENT12",
+            "name": "Rapturous Rise",
+            "description": "Complete Level 12 - Rapturous Rise",
+            "icon": "e3abf4c873139e27563caeb7f198dfce198287fd",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795819587,
+            "globalPct": 33.9
+          },
+          {
+            "apiName": "COMPLETE_STORYEVENT13",
+            "name": "Magnetic Personality",
+            "description": "Complete Level 13 - Magnetic Personality",
+            "icon": "2406a2a33e6be55d675bf39ea257111bba7a9bd7",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1797896096,
+            "globalPct": 32.9
+          },
+          {
+            "apiName": "COMPLETE_STORYEVENT14",
+            "name": "A Doom with a View",
+            "description": "Complete Level 14 - A Doom with a View",
+            "icon": "08ad607c7bf06ce820e7cd99fb14e409d7fe9dfe",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1797897799,
+            "globalPct": 32
+          },
+          {
+            "apiName": "COMPLETE_STORYEVENT15",
+            "name": "The Good, the Bad and the Hungry",
+            "description": "Complete Level 15 - The Good, the Bad and the Hungry",
+            "icon": "2005dbdcd500d32df5d4c342d33f3f4e39f1bb7e",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1797899459,
+            "globalPct": 31.2
+          },
+          {
+            "apiName": "COMPLETE_HELICARRIER_SKYDIVE",
+            "name": "Falling... with Style",
+            "description": "Complete first Helicarrier skydive",
+            "icon": "c517bb09085d69d212ce3c2aa8d8d0076080c96b",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795375140,
+            "globalPct": 74.6
+          },
+          {
+            "apiName": "TEAM_CAPAMERICA_WITH_TORCH",
+            "name": "Don't I Know You?",
+            "description": "Team up Captain America with Human Torch (Co-op)",
+            "icon": "4fe9e9c2f85d0fac051f71f8c08a03b187212bef",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 17.8
+          },
+          {
+            "apiName": "RESCUE_ALL_CITIZENS_IN_PERIL",
+            "name": "Stan-tastic",
+            "description": "Rescue Stan Lee from every peril (Single Player)",
+            "icon": "d3fc577ed40e0be30e8f3d0f7f82380e9592dd78",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 9.5
+          },
+          {
+            "apiName": "DESTROY_X_HUB_VEHICLES",
+            "name": "Road Rage",
+            "description": "Destroy 100 vehicles in the Manhattan hub",
+            "icon": "76bca5828c27fc3d1ff5acfcb8e6589fa559d5e0",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 19.8
+          },
+          {
+            "apiName": "KILL_100_ENEMIES_AS_THING",
+            "name": "It's Clobberin' Time!",
+            "description": "Defeat 100 enemies as the Thing",
+            "icon": "b46839188ed4666bc217b8ff2dd863423508c554",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 25.2
+          },
+          {
+            "apiName": "HULK_UP_100_TIMES",
+            "name": "I'm Always Angry!",
+            "description": "Transform into the Hulk 50 times",
+            "icon": "691e0a25840b258a9a3b35971ac5a413aeedbd9d",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 9.1
+          },
+          {
+            "apiName": "GET_BILLIONS",
+            "name": "Billionaire Philanthropist",
+            "description": "Collect 1,000,000,000 studs (Single Player)",
+            "icon": "a4b2ada17758ce520440aaed93a6597f0e6f2766",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 12.2
+          },
+          {
+            "apiName": "TURN_MRFANTASTIC_INTO_TEAPOT",
+            "name": "This Is fantastic!",
+            "description": "First time turning Mister Fantastic into a teapot",
+            "icon": "044a252a21611fd82fd03a4d7960ab981be1d291",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 61.2
+          },
+          {
+            "apiName": "GET_100_PERCENT",
+            "name": "You Win a No-Prize!",
+            "description": "Complete game 100% (Single Player)",
+            "icon": "b78ed96e4b36caaa1dd08016d3bcb275c7fdfb06",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 7.4
+          },
+          {
+            "apiName": "COLLECT_ALL_AVENGERS",
+            "name": "Avengers Assembled",
+            "description": "Collect all Avengers characters in the game (Single Player)",
+            "icon": "dafb4fabf89c7dace972a0d50731caa9f065d936",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 13.6
+          },
+          {
+            "apiName": "COLLECT_SINISTER_SIX",
+            "name": "Sinister Six",
+            "description": "Collect Doc Ock, Sandman, Mysterio, Kraven the Hunter, Electro and Vulture (Single Player)",
+            "icon": "9fe1b320ca4db8c345127f97096c267381fcb699",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 12.3
+          },
+          {
+            "apiName": "COLLECT_ALL_XMEN_GOODIES",
+            "name": "To Me, My X-Men",
+            "description": "Collect all traditionally heroic mutants (Single Player)",
+            "icon": "e55c1ecf03602f8ee1ea42ec2848e3140d2b492e",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 11.5
+          },
+          {
+            "apiName": "COLLECT_ALL_XMEN_BADDIES",
+            "name": "Brotherhood",
+            "description": "Collect all traditionally evil mutants (Single Player)",
+            "icon": "85b58e2fccf2aaf75067ebc68e01cc0c3ff5a20e",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 12.1
+          },
+          {
+            "apiName": "COLLECT_ALL_IRONMAN_ARMOURS",
+            "name": "I Am Iron Man",
+            "description": "Collect all Iron Man armors (Single Player)",
+            "icon": "1a10c07b8249296e42fded03c2ce9263884dbc56",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 19
+          },
+          {
+            "apiName": "TURN_INTO_STAN_HULK",
+            "name": "Stan's Soapbox",
+            "description": "Turn into Stan Hulk",
+            "icon": "3333ef5d00de9ad670d6d2f7f7c6365efbe9f748",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 8.6
+          },
+          {
+            "apiName": "WATCH_CREDIT_BONUS_SCENE",
+            "name": "Post-Credit Party",
+            "description": "Complete House Party Protocol",
+            "icon": "afb6bc150bcd10060b90e374fccb71b88ce28f5d",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 23.2
+          },
+          {
+            "apiName": "CREATE_TREVOR_CUSTOM_CHAR",
+            "name": "The Toast of Croydon",
+            "description": "Create a character called “Trevor” in the character customizer",
+            "icon": "0cb2cec4d93a8d1aea2948d322796fecb4a88070",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1797900278,
+            "globalPct": 8.5
+          },
+          {
+            "apiName": "PERFORM_HULK_SPECIALMOVE_ON_LOKI",
+            "name": "Puny God",
+            "description": "Perform Hulk's special move on Loki",
+            "icon": "be4280c042a983620b122ff88f1114822532fcfd",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 8.3
+          },
+          {
+            "apiName": "PLAY_AS_AGENT_COULSON",
+            "name": "Welcome to Level 7",
+            "description": "Play as Agent Coulson",
+            "icon": "63d7d4c13cda43b8fc5d61020037f7341463eb9d",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 23.9
+          },
+          {
+            "apiName": "READ_DEADPOOL_COMIC",
+            "name": "It's Me Time!",
+            "description": "Read a comic in Deadpool's room on the Helicarrier",
+            "icon": "c011bd836dd1c8563d35f8a41759e42036e5d35a",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 11.7
+          },
+          {
+            "apiName": "UNLOCK_BLACK_CAT",
+            "name": "Bad Luck?",
+            "description": "Unlock Black Cat (Single Player)",
+            "icon": "7f1c4b9321ec0de22c9df9cf5e50ec6e7f08ed03",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 23.7
+          },
+          {
+            "apiName": "UNLOCK_ALL_ANIMAL_CHARS",
+            "name": "Zoo Believer",
+            "description": "Unlock all animal-themed characters (Single Player)",
+            "icon": "4f5147d790e0d3a46438298770bcf30eb0b88a80",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 11.5
+          },
+          {
+            "apiName": "UNLOCK_GUARDIANS_OF_GALAXY",
+            "name": "Guardians of the Galaxy",
+            "description": "Unlock all the Guardians of the Galaxy (Single Player)",
+            "icon": "9f9a86aebb35ba4892d722c704f1e41c0bf01369",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 12.5
+          },
+          {
+            "apiName": "PERFORM_COLOSSUS_THROW_ON_WOLVERINE",
+            "name": "Fastball Special",
+            "description": "Perform a special throwing move as Colossus on Wolverine",
+            "icon": "e8303d5f819757cdda3bf91757e7bcf0c65d0c8c",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 8.6
+          },
+          {
+            "apiName": "DRIVE_TO_BAXTERBUILDING_IN_MAGNETOMOBILE",
+            "name": "Menace of Magneto",
+            "description": "Drive to the Baxter Building as Magneto in the Magneto Mobile",
+            "icon": "86d6150ab14ad0c7ec9a1fd6f230ba84215c3991",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 7.5
+          },
+          {
+            "apiName": "PERFORM_ALL_BIGFIG_TRANSFORMS",
+            "name": "Alter Ego",
+            "description": "Perform all big LEGO figure transformations",
+            "icon": "8ea8b3c6a69e3314c095c48b6de2b91e22014a85",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 7.3
+          },
+          {
+            "apiName": "REGENRATE_AS_WOLVERINE",
+            "name": "Can't Hurt Me Bub",
+            "description": "Regenerate as Wolverine",
+            "icon": "afa8c820f6a4d3de803c1a4361199e4cbce7a28d",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1795461655,
+            "globalPct": 49.4
+          },
+          {
+            "apiName": "CREATE_A_CUSTOM_CHARACTER",
+            "name": "Cosplay",
+            "description": "Create a custom character",
+            "icon": "028cfc6b6d261334abe285b8032ee51451362501",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1797900281,
+            "globalPct": 24.2
+          },
+          {
+            "apiName": "GET_TRUEHERO_ALL_LEVELS",
+            "name": "Ultimate True Believer",
+            "description": "Unlock all True Believers (Single Player)",
+            "icon": "48c33dbb4084deaefa256370e2bb65224cc6524a",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 10.3
+          },
+          {
+            "apiName": "COLLECT_HOWARD_THE_DUCK",
+            "name": "Really?",
+            "description": "Collect Howard the Duck (Single Player)",
+            "icon": "0ca94b61c6c0593481f0fc0f3e2e7ad11baadbb4",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 24
+          }
+        ]
+      }
+    },
+    {
       "appId": 409710,
       "name": "BioShock Remastered",
       "playtimeHours": 14.7,
@@ -174547,475 +175016,6 @@
             "unlocked": false,
             "unlockTime": 0,
             "globalPct": 0.7
-          }
-        ]
-      }
-    },
-    {
-      "appId": 249130,
-      "name": "LEGO® MARVEL Super Heroes",
-      "playtimeHours": 14,
-      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/249130/8462ed9e1004624c7109233eafd7098211da9f86.jpg",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/249130/header.jpg",
-      "genres": [],
-      "playerModes": [],
-      "hardwareSupport": [],
-      "releaseDate": null,
-      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/249130/library_600x900_2x.jpg",
-      "libraryHeaderUrl": null,
-      "achievements": {
-        "total": 45,
-        "unlocked": 19,
-        "items": [
-          {
-            "apiName": "COMPLETE_STORYEVENT1",
-            "name": "Sand Central Station",
-            "description": "Complete Level 1 - Sand Central Station",
-            "icon": "0c296dd974a746858d90ec6e57777b70083c77a8",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795374779,
-            "globalPct": 78.8
-          },
-          {
-            "apiName": "COMPLETE_STORYEVENT2",
-            "name": "Times Square Off",
-            "description": "Complete Level 2 - Times Square Off",
-            "icon": "e5afea011cdb333cd8e1404168b34d23c3ed68f6",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795379062,
-            "globalPct": 65.1
-          },
-          {
-            "apiName": "COMPLETE_STORYEVENT3",
-            "name": "Exploratory Laboratory",
-            "description": "Complete Level 3 - Exploratory Laboratory",
-            "icon": "e330372929590e65ee7f5df25273d89e8ad99a43",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795382287,
-            "globalPct": 57.6
-          },
-          {
-            "apiName": "COMPLETE_STORYEVENT4",
-            "name": "Rock up at the Lock up",
-            "description": "Complete Level 4 - Rock up at the Lock up",
-            "icon": "ab2ccde2cc89f9d503312dc25a054d5f66d8a9f1",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795548823,
-            "globalPct": 50.8
-          },
-          {
-            "apiName": "COMPLETE_STORYEVENT5",
-            "name": "Rebooted, Resuited",
-            "description": "Complete Level 5 - Rebooted, Resuited",
-            "icon": "7509bbb25061487cdfc203026e4887b88830501a",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795551765,
-            "globalPct": 47.8
-          },
-          {
-            "apiName": "COMPLETE_STORYEVENT6",
-            "name": "Red Head Detention",
-            "description": "Complete Level 6 - Red Head Detention",
-            "icon": "e2a4f0f50bc0a0514672f1b08dc1bb572f80d448",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795555899,
-            "globalPct": 44.4
-          },
-          {
-            "apiName": "COMPLETE_STORYEVENT7",
-            "name": "Bifrosty Reception",
-            "description": "Complete Level 7 - Bifrosty Reception",
-            "icon": "a5f9a21354040da96d0eaee95056a96e79610102",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795559141,
-            "globalPct": 42.5
-          },
-          {
-            "apiName": "COMPLETE_STORYEVENT8",
-            "name": "Juggernauts and Crosses",
-            "description": "Complete Level 8 - Juggernauts and Crosses",
-            "icon": "110a7f4b9b3435773d198e269243aca87551cdac",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795643064,
-            "globalPct": 40.2
-          },
-          {
-            "apiName": "COMPLETE_STORYEVENT9",
-            "name": "Doctor in the House",
-            "description": "Complete Level 9 - Doctor in the House",
-            "icon": "a8f78f9d61ae45908f7cf1ff333f51e6b007fbd2",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795723952,
-            "globalPct": 38.1
-          },
-          {
-            "apiName": "COMPLETE_STORYEVENT10",
-            "name": "That Sinking Feeling",
-            "description": "Complete Level 10 - That Sinking Feeling",
-            "icon": "d179cb36f9f1dcb76e4296b9f77c8c336115092a",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795813823,
-            "globalPct": 36.6
-          },
-          {
-            "apiName": "COMPLETE_STORYEVENT11",
-            "name": "Taking Liberties",
-            "description": "Complete Level 11 - Taking Liberties",
-            "icon": "5f39f986f764cafd040936b8bcb9defb2cd2ca3b",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795816349,
-            "globalPct": 35.1
-          },
-          {
-            "apiName": "COMPLETE_STORYEVENT12",
-            "name": "Rapturous Rise",
-            "description": "Complete Level 12 - Rapturous Rise",
-            "icon": "e3abf4c873139e27563caeb7f198dfce198287fd",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795819587,
-            "globalPct": 33.9
-          },
-          {
-            "apiName": "COMPLETE_STORYEVENT13",
-            "name": "Magnetic Personality",
-            "description": "Complete Level 13 - Magnetic Personality",
-            "icon": "2406a2a33e6be55d675bf39ea257111bba7a9bd7",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1797896096,
-            "globalPct": 32.9
-          },
-          {
-            "apiName": "COMPLETE_STORYEVENT14",
-            "name": "A Doom with a View",
-            "description": "Complete Level 14 - A Doom with a View",
-            "icon": "08ad607c7bf06ce820e7cd99fb14e409d7fe9dfe",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1797897799,
-            "globalPct": 32
-          },
-          {
-            "apiName": "COMPLETE_STORYEVENT15",
-            "name": "The Good, the Bad and the Hungry",
-            "description": "Complete Level 15 - The Good, the Bad and the Hungry",
-            "icon": "2005dbdcd500d32df5d4c342d33f3f4e39f1bb7e",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1797899459,
-            "globalPct": 31.2
-          },
-          {
-            "apiName": "COMPLETE_HELICARRIER_SKYDIVE",
-            "name": "Falling... with Style",
-            "description": "Complete first Helicarrier skydive",
-            "icon": "c517bb09085d69d212ce3c2aa8d8d0076080c96b",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795375140,
-            "globalPct": 74.6
-          },
-          {
-            "apiName": "TEAM_CAPAMERICA_WITH_TORCH",
-            "name": "Don't I Know You?",
-            "description": "Team up Captain America with Human Torch (Co-op)",
-            "icon": "4fe9e9c2f85d0fac051f71f8c08a03b187212bef",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 17.8
-          },
-          {
-            "apiName": "RESCUE_ALL_CITIZENS_IN_PERIL",
-            "name": "Stan-tastic",
-            "description": "Rescue Stan Lee from every peril (Single Player)",
-            "icon": "d3fc577ed40e0be30e8f3d0f7f82380e9592dd78",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 9.5
-          },
-          {
-            "apiName": "DESTROY_X_HUB_VEHICLES",
-            "name": "Road Rage",
-            "description": "Destroy 100 vehicles in the Manhattan hub",
-            "icon": "76bca5828c27fc3d1ff5acfcb8e6589fa559d5e0",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 19.8
-          },
-          {
-            "apiName": "KILL_100_ENEMIES_AS_THING",
-            "name": "It's Clobberin' Time!",
-            "description": "Defeat 100 enemies as the Thing",
-            "icon": "b46839188ed4666bc217b8ff2dd863423508c554",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 25.2
-          },
-          {
-            "apiName": "HULK_UP_100_TIMES",
-            "name": "I'm Always Angry!",
-            "description": "Transform into the Hulk 50 times",
-            "icon": "691e0a25840b258a9a3b35971ac5a413aeedbd9d",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 9.1
-          },
-          {
-            "apiName": "GET_BILLIONS",
-            "name": "Billionaire Philanthropist",
-            "description": "Collect 1,000,000,000 studs (Single Player)",
-            "icon": "a4b2ada17758ce520440aaed93a6597f0e6f2766",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 12.2
-          },
-          {
-            "apiName": "TURN_MRFANTASTIC_INTO_TEAPOT",
-            "name": "This Is fantastic!",
-            "description": "First time turning Mister Fantastic into a teapot",
-            "icon": "044a252a21611fd82fd03a4d7960ab981be1d291",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 61.2
-          },
-          {
-            "apiName": "GET_100_PERCENT",
-            "name": "You Win a No-Prize!",
-            "description": "Complete game 100% (Single Player)",
-            "icon": "b78ed96e4b36caaa1dd08016d3bcb275c7fdfb06",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 7.4
-          },
-          {
-            "apiName": "COLLECT_ALL_AVENGERS",
-            "name": "Avengers Assembled",
-            "description": "Collect all Avengers characters in the game (Single Player)",
-            "icon": "dafb4fabf89c7dace972a0d50731caa9f065d936",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 13.6
-          },
-          {
-            "apiName": "COLLECT_SINISTER_SIX",
-            "name": "Sinister Six",
-            "description": "Collect Doc Ock, Sandman, Mysterio, Kraven the Hunter, Electro and Vulture (Single Player)",
-            "icon": "9fe1b320ca4db8c345127f97096c267381fcb699",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 12.3
-          },
-          {
-            "apiName": "COLLECT_ALL_XMEN_GOODIES",
-            "name": "To Me, My X-Men",
-            "description": "Collect all traditionally heroic mutants (Single Player)",
-            "icon": "e55c1ecf03602f8ee1ea42ec2848e3140d2b492e",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 11.5
-          },
-          {
-            "apiName": "COLLECT_ALL_XMEN_BADDIES",
-            "name": "Brotherhood",
-            "description": "Collect all traditionally evil mutants (Single Player)",
-            "icon": "85b58e2fccf2aaf75067ebc68e01cc0c3ff5a20e",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 12.1
-          },
-          {
-            "apiName": "COLLECT_ALL_IRONMAN_ARMOURS",
-            "name": "I Am Iron Man",
-            "description": "Collect all Iron Man armors (Single Player)",
-            "icon": "1a10c07b8249296e42fded03c2ce9263884dbc56",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 19
-          },
-          {
-            "apiName": "TURN_INTO_STAN_HULK",
-            "name": "Stan's Soapbox",
-            "description": "Turn into Stan Hulk",
-            "icon": "3333ef5d00de9ad670d6d2f7f7c6365efbe9f748",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 8.6
-          },
-          {
-            "apiName": "WATCH_CREDIT_BONUS_SCENE",
-            "name": "Post-Credit Party",
-            "description": "Complete House Party Protocol",
-            "icon": "afb6bc150bcd10060b90e374fccb71b88ce28f5d",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 23.2
-          },
-          {
-            "apiName": "CREATE_TREVOR_CUSTOM_CHAR",
-            "name": "The Toast of Croydon",
-            "description": "Create a character called “Trevor” in the character customizer",
-            "icon": "0cb2cec4d93a8d1aea2948d322796fecb4a88070",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1797900278,
-            "globalPct": 8.5
-          },
-          {
-            "apiName": "PERFORM_HULK_SPECIALMOVE_ON_LOKI",
-            "name": "Puny God",
-            "description": "Perform Hulk's special move on Loki",
-            "icon": "be4280c042a983620b122ff88f1114822532fcfd",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 8.3
-          },
-          {
-            "apiName": "PLAY_AS_AGENT_COULSON",
-            "name": "Welcome to Level 7",
-            "description": "Play as Agent Coulson",
-            "icon": "63d7d4c13cda43b8fc5d61020037f7341463eb9d",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 23.9
-          },
-          {
-            "apiName": "READ_DEADPOOL_COMIC",
-            "name": "It's Me Time!",
-            "description": "Read a comic in Deadpool's room on the Helicarrier",
-            "icon": "c011bd836dd1c8563d35f8a41759e42036e5d35a",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 11.7
-          },
-          {
-            "apiName": "UNLOCK_BLACK_CAT",
-            "name": "Bad Luck?",
-            "description": "Unlock Black Cat (Single Player)",
-            "icon": "7f1c4b9321ec0de22c9df9cf5e50ec6e7f08ed03",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 23.7
-          },
-          {
-            "apiName": "UNLOCK_ALL_ANIMAL_CHARS",
-            "name": "Zoo Believer",
-            "description": "Unlock all animal-themed characters (Single Player)",
-            "icon": "4f5147d790e0d3a46438298770bcf30eb0b88a80",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 11.5
-          },
-          {
-            "apiName": "UNLOCK_GUARDIANS_OF_GALAXY",
-            "name": "Guardians of the Galaxy",
-            "description": "Unlock all the Guardians of the Galaxy (Single Player)",
-            "icon": "9f9a86aebb35ba4892d722c704f1e41c0bf01369",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 12.5
-          },
-          {
-            "apiName": "PERFORM_COLOSSUS_THROW_ON_WOLVERINE",
-            "name": "Fastball Special",
-            "description": "Perform a special throwing move as Colossus on Wolverine",
-            "icon": "e8303d5f819757cdda3bf91757e7bcf0c65d0c8c",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 8.6
-          },
-          {
-            "apiName": "DRIVE_TO_BAXTERBUILDING_IN_MAGNETOMOBILE",
-            "name": "Menace of Magneto",
-            "description": "Drive to the Baxter Building as Magneto in the Magneto Mobile",
-            "icon": "86d6150ab14ad0c7ec9a1fd6f230ba84215c3991",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 7.5
-          },
-          {
-            "apiName": "PERFORM_ALL_BIGFIG_TRANSFORMS",
-            "name": "Alter Ego",
-            "description": "Perform all big LEGO figure transformations",
-            "icon": "8ea8b3c6a69e3314c095c48b6de2b91e22014a85",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 7.3
-          },
-          {
-            "apiName": "REGENRATE_AS_WOLVERINE",
-            "name": "Can't Hurt Me Bub",
-            "description": "Regenerate as Wolverine",
-            "icon": "afa8c820f6a4d3de803c1a4361199e4cbce7a28d",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1795461655,
-            "globalPct": 49.4
-          },
-          {
-            "apiName": "CREATE_A_CUSTOM_CHARACTER",
-            "name": "Cosplay",
-            "description": "Create a custom character",
-            "icon": "028cfc6b6d261334abe285b8032ee51451362501",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1797900281,
-            "globalPct": 24.2
-          },
-          {
-            "apiName": "GET_TRUEHERO_ALL_LEVELS",
-            "name": "Ultimate True Believer",
-            "description": "Unlock all True Believers (Single Player)",
-            "icon": "48c33dbb4084deaefa256370e2bb65224cc6524a",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 10.3
-          },
-          {
-            "apiName": "COLLECT_HOWARD_THE_DUCK",
-            "name": "Really?",
-            "description": "Collect Howard the Duck (Single Player)",
-            "icon": "0ca94b61c6c0593481f0fc0f3e2e7ad11baadbb4",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 24
           }
         ]
       }
@@ -331326,7 +331326,7 @@
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/282800/1076ed1e28e33835a110dc1eac8139b96ef7de2d/library_600x900_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/282800/74b8f808c2ea623f9aee9ed20c6d76c7e536e137/library_header_2x.jpg",
       "achievements": {
-        "total": 369,
+        "total": 365,
         "unlocked": 0
       }
     },
@@ -368590,6 +368590,32 @@
       "achievements": null
     },
     {
+      "appId": 1507580,
+      "name": "Enigma of Fear",
+      "playtimeHours": 0,
+      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/1507580/f3924051474c5f1c9d0c85e51a534481c7699ed0.jpg",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1507580/d2eaee8dd8ac01fa84b5197e44fd1492d0c82dae/header.jpg?t=1793066019",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie"
+      ],
+      "playerModes": [
+        "Single-player"
+      ],
+      "hardwareSupport": [
+        "Full controller support",
+        "Remote Play on TV"
+      ],
+      "releaseDate": "Nov 28, 2024",
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1507580/ce7bb523cc488f0a026d9326c28afd53f7c08ebd/library_600x900_2x.jpg",
+      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1507580/92c5d227edb495e910184b7ea60f4ea8298b9bfe/library_header_2x.jpg",
+      "achievements": {
+        "total": 19,
+        "unlocked": 0
+      }
+    },
+    {
       "appId": 1508400,
       "name": "Kaiju Wars",
       "playtimeHours": 0,
@@ -371825,6 +371851,34 @@
       "achievements": null
     },
     {
+      "appId": 1836730,
+      "name": "Echo Point Nova",
+      "playtimeHours": 0,
+      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/1836730/e127de25605e0a939e2fc50d1672a1b75022b5a0.jpg",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1836730/80d80e7510d9df1659801115516cf0100bc85cf2/header.jpg?t=1775572906",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie"
+      ],
+      "playerModes": [
+        "Single-player",
+        "Multi-player",
+        "Co-op",
+        "Online Co-op"
+      ],
+      "hardwareSupport": [
+        "Full controller support"
+      ],
+      "releaseDate": "Sep 24, 2024",
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1836730/ebe37e581c2a24f993a677939616bf917497ccf5/library_capsule_2x.jpg",
+      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1836730/80d80e7510d9df1659801115516cf0100bc85cf2/library_header_2x.jpg",
+      "achievements": {
+        "total": 19,
+        "unlocked": 0
+      }
+    },
+    {
       "appId": 1837750,
       "name": "Demeo - PC Edition",
       "playtimeHours": 0,
@@ -372738,6 +372792,34 @@
       "achievements": null
     },
     {
+      "appId": 1963570,
+      "name": "Cuisineer",
+      "playtimeHours": 0,
+      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/1963570/462dd105345d8a87f5200b0518046e4b345f2063.jpg",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1963570/header.jpg?t=1762794644",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Casual",
+        "Indie",
+        "RPG",
+        "Simulation"
+      ],
+      "playerModes": [
+        "Single-player"
+      ],
+      "hardwareSupport": [
+        "Partial Controller Support"
+      ],
+      "releaseDate": "Nov 9, 2023",
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1963570/library_600x900_2x.jpg",
+      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1963570/library_header_2x.jpg",
+      "achievements": {
+        "total": 70,
+        "unlocked": 0
+      }
+    },
+    {
       "appId": 1966720,
       "name": "Lethal Company",
       "playtimeHours": 0,
@@ -373228,6 +373310,31 @@
       "libraryHeaderUrl": null,
       "achievements": {
         "total": 43,
+        "unlocked": 0
+      }
+    },
+    {
+      "appId": 2026820,
+      "name": "Die in the Dungeon",
+      "playtimeHours": 0,
+      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/2026820/3709178513c4324129fc1fe3598cdc54cfb90b3c.jpg",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2026820/42a0cf38c5dec51fb73f6483faf6e5e68ad19170/header.jpg?t=1789059198",
+      "genres": [
+        "Indie",
+        "RPG",
+        "Strategy"
+      ],
+      "playerModes": [
+        "Single-player"
+      ],
+      "hardwareSupport": [
+        "Full controller support"
+      ],
+      "releaseDate": "May 1, 2026",
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2026820/af8c837d69b916151962087c1db26b3d1f325f17/library_capsule_2x.jpg",
+      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2026820/2d30bbf33417b855dc38b65b1c33d77097cf8baa/library_header_2x.jpg",
+      "achievements": {
+        "total": 59,
         "unlocked": 0
       }
     },
@@ -374234,6 +374341,33 @@
       }
     },
     {
+      "appId": 2205850,
+      "name": "Dwarves: Glory, Death and Loot",
+      "playtimeHours": 0,
+      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/2205850/edf59222e501d24418902f89a1f5f6ff14c3f4e1.jpg",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2205850/header.jpg?t=1797220268",
+      "genres": [
+        "Adventure",
+        "Casual",
+        "Indie",
+        "RPG",
+        "Strategy"
+      ],
+      "playerModes": [
+        "Single-player"
+      ],
+      "hardwareSupport": [
+        "Full controller support"
+      ],
+      "releaseDate": "Jan 22, 2026",
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2205850/1325dcb7d1e459073d49318a888bb0cb39c258fb/library_600x900_2x.jpg",
+      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2205850/bd5e265b490cf95cc89275ed5cf8fd945157b002/library_header_2x.jpg",
+      "achievements": {
+        "total": 58,
+        "unlocked": 0
+      }
+    },
+    {
       "appId": 2206210,
       "name": "GYLT",
       "playtimeHours": 0,
@@ -374990,6 +375124,29 @@
       }
     },
     {
+      "appId": 2380050,
+      "name": "Star Trucker",
+      "playtimeHours": 0,
+      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/2380050/7631e6879c528a753c764fb9af22ba7326736655.jpg",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2380050/header.jpg?t=1796237436",
+      "genres": [
+        "Simulation"
+      ],
+      "playerModes": [
+        "Single-player"
+      ],
+      "hardwareSupport": [
+        "Full controller support"
+      ],
+      "releaseDate": "Sep 3, 2024",
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2380050/library_600x900_2x.jpg",
+      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2380050/library_header.jpg",
+      "achievements": {
+        "total": 49,
+        "unlocked": 0
+      }
+    },
+    {
       "appId": 2386310,
       "name": "Ultros",
       "playtimeHours": 0,
@@ -375120,6 +375277,31 @@
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2419090/library_header.jpg",
       "achievements": {
         "total": 37,
+        "unlocked": 0
+      }
+    },
+    {
+      "appId": 2420660,
+      "name": "Neva",
+      "playtimeHours": 0,
+      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/2420660/259a7b4cab806a04df767565d0c8cae95cffd43c.jpg",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2420660/header.jpg?t=1771587898",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie"
+      ],
+      "playerModes": [
+        "Single-player"
+      ],
+      "hardwareSupport": [
+        "Full controller support"
+      ],
+      "releaseDate": "Oct 15, 2024",
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2420660/library_600x900_2x.jpg",
+      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2420660/library_header.jpg",
+      "achievements": {
+        "total": 18,
         "unlocked": 0
       }
     },
@@ -379004,7 +379186,7 @@
       "dateAdded": 1650824739,
       "priority": 0,
       "name": "Holomento",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/721700/header.jpg?t=1788522574",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/721700/header.jpg?t=1798179641",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/721700/library_600x900_2x.jpg"
     },
     {
@@ -379070,7 +379252,7 @@
       "dateAdded": 1509560660,
       "priority": 383,
       "name": "EMERGENCY 20",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/735280/header.jpg",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/735280/header.jpg?t=1667223561",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/735280/library_600x900_2x.jpg"
     },
     {
@@ -379078,7 +379260,7 @@
       "dateAdded": 1524265466,
       "priority": 385,
       "name": "Squad 44",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/736220/header.jpg",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/736220/header.jpg?t=1790967343",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/736220/fae382a414c681d84f743a85cef8bf33352e5eaf/library_capsule_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/736220/d9ab5f721701f675483d8b93ed61831f54425088/library_header_2x.jpg"
     },
@@ -379152,7 +379334,7 @@
       "dateAdded": 1592340823,
       "priority": 0,
       "name": "Outer Wilds",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/753640/079ae4a7ff4b5875adc5c63c4c0b84e5a3e6966b/header.jpg?t=1785424341",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/753640/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/753640/library_600x900_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/753640/cf6845ca2d307ea8da4af903f3596f521346839e/library_header_2x.jpg"
     },
@@ -379169,7 +379351,7 @@
       "dateAdded": 1551024850,
       "priority": 402,
       "name": "Contraband Police",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/756800/18d980a530540d58324982aa4538edfabc182b59/header.jpg?t=1797504493",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/756800/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/756800/library_600x900_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/756800/18d980a530540d58324982aa4538edfabc182b59/library_header_2x.jpg"
     },
@@ -379370,7 +379552,7 @@
       "dateAdded": 1528827082,
       "priority": 434,
       "name": "Assassin's Creed® Odyssey",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/812140/header.jpg",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/812140/header.jpg?t=1793886405",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/812140/library_600x900_2x.jpg"
     },
     {
@@ -384185,7 +384367,7 @@
       "dateAdded": 1686530962,
       "priority": 0,
       "name": "StarRupture",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1631270/header.jpg?t=1797333972",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1631270/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1631270/library_600x900_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1631270/library_header_2x.jpg"
     },
@@ -384324,7 +384506,7 @@
       "dateAdded": 1704733773,
       "priority": 0,
       "name": "En Garde!",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1654660/header.jpg?t=1732721748",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1654660/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1654660/library_600x900_2x.jpg"
     },
     {
@@ -384473,7 +384655,7 @@
       "dateAdded": 1648597386,
       "priority": 0,
       "name": "ABRISS - build to destroy",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1671480/header.jpg?t=1741102773",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1671480/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1671480/library_600x900_2x.jpg"
     },
     {
@@ -384633,7 +384815,7 @@
       "dateAdded": 1636329691,
       "priority": 0,
       "name": "App 1708091",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1708091/header.jpg?t=1763578010"
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1708091/header.jpg"
     },
     {
       "appId": 1709700,
@@ -384674,7 +384856,7 @@
       "dateAdded": 1657212456,
       "priority": 0,
       "name": "Project Castaway",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1713350/affd71f60acaa75e8fea4d6569e6197d9d7a5ce5/header.jpg?t=1776448859",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1713350/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1713350/5cfdfcd6eb5f0d252299efdab7abeac32f895963/library_capsule_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1713350/971e166b9b97170bf27718cc88f1b153b5a03e39/library_header_2x.jpg"
     },
@@ -392259,7 +392441,7 @@
       "dateAdded": 1777563430,
       "priority": 0,
       "name": "Gambonanza",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3509230/header.jpg?t=1787236729",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/3509230/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3509230/8b289db391b5074daf3cb183a48fe8b008136f98/library_600x900_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3509230/a46f3d0d67125d65f3404cb23b9201bdf43569cc/library_header_2x.jpg"
     },
@@ -392286,7 +392468,7 @@
       "dateAdded": 1782907711,
       "priority": 0,
       "name": "Tenebyss",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3516100/header.jpg?t=1796088216",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/3516100/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3516100/8ad13daaf801135e85d08cba63732163da8eee9e/library_600x900_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3516100/c0485be9126c84b6b1476310b96f8448b36be5bd/library_header_2x.jpg"
     },
@@ -395485,8 +395667,8 @@
       "priority": 0,
       "name": "Carry the Pack Rack",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/4298170/header.jpg",
-      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4298170/6570603b5cd2e6ba85b6b2b867d433f1b0641f30/library_capsule_2x.jpg",
-      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4298170/6409ab8aa5c692e64dad5e439a7439ddaa00d5bf/library_header_2x.jpg"
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4298170/c1eeb1949e16569085619cf35bb75fbc88da8d1f/library_capsule_2x.jpg",
+      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4298170/243a8441ffd0c35215b8588c309b83469fffc3c1/library_header_2x.jpg"
     },
     {
       "appId": 4299460,
