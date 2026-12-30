@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-12-28T02:44:15.996Z",
+  "fetchedAt": "2026-12-30T03:21:31.767Z",
   "profile": {
     "steamId": "76561198063836659",
     "personaName": "Manxus",
     "avatarUrl": "https://avatars.steamstatic.com/f2ae06c1a578e40f3ebaa08c64d69c726a6026f0_full.jpg",
     "profileUrl": "https://steamcommunity.com/id/manxuss/",
-    "lastLogoff": 1798368488
+    "lastLogoff": 1798518125
   },
   "games": [
     {
@@ -34792,7 +34792,7 @@
     {
       "appId": 1267910,
       "name": "Melvor Idle",
-      "playtimeHours": 236.9,
+      "playtimeHours": 237,
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/1267910/88eca64c662c128de095b4e452881398ac71969c.jpg",
       "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1267910/header.jpg?t=1718290779",
       "genres": [
@@ -52013,7 +52013,7 @@
     {
       "appId": 1794680,
       "name": "Vampire Survivors",
-      "playtimeHours": 122.8,
+      "playtimeHours": 125.2,
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/1794680/3677cf1be3be1f4ea42261c62ce10519715ade58.jpg",
       "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1794680/header.jpg?t=1763675244",
       "genres": [
@@ -52037,7 +52037,7 @@
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1794680/55468ea70a08dcc84203cbf99d0575acf64e2b18/library_header_2x.jpg",
       "achievements": {
         "total": 501,
-        "unlocked": 368,
+        "unlocked": 380,
         "items": [
           {
             "apiName": "ReachLV5",
@@ -58748,176 +58748,9 @@
       }
     },
     {
-      "appId": 3511030,
-      "name": "Mini Cozy Room: Lo-Fi",
-      "playtimeHours": 99.9,
-      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/3511030/ecb3d143001b2a7b6be6eacc56a958bb1018b89c.jpg",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3511030/6a28b45410fec226b4887c8c4c74dc63955051d1/header_alt_assets_0.jpg?t=1775038465",
-      "genres": [
-        "Casual",
-        "Indie"
-      ],
-      "playerModes": [
-        "Single-player",
-        "Multi-player",
-        "Co-op",
-        "Online Co-op"
-      ],
-      "hardwareSupport": [],
-      "releaseDate": "Mar 30, 2025",
-      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3511030/19e8370ae4cc984d3f8062b3f7efa3d82260df43/library_600x900_2x.jpg",
-      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3511030/63c576a458ec79183c38d2a2961e22425d983006/library_header_2x.jpg",
-      "achievements": {
-        "total": 14,
-        "unlocked": 14,
-        "items": [
-          {
-            "apiName": "LEVEL_UP_2",
-            "name": "Level Up!",
-            "description": "Reach level 2 for the first time.",
-            "icon": "c517897d393dc0f377dc69281ff69c99c4b8e974",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1745249851,
-            "globalPct": 94.3
-          },
-          {
-            "apiName": "UNLOCK_PET_10002",
-            "name": "New Companion",
-            "description": "Unlock a new pet.",
-            "icon": "f2401bd5d20b5350085f905caec1edf565caf42f",
-            "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
-            "globalPct": 84.8
-          },
-          {
-            "apiName": "PLAY_BGM_10",
-            "name": "Lo-Fi Critic",
-            "description": "Listen to 10 different tracks.",
-            "icon": "eada376e8be2295b4702ae3a7287522350f9b272",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1745250033,
-            "globalPct": 82.6
-          },
-          {
-            "apiName": "PLAY_AMBIENCE_10",
-            "name": "Layers of Calm",
-            "description": "Listen to 10 different ambiences.",
-            "icon": "a9e8bc7f8de8ecb0e50915863b602f235ca65695",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1745250254,
-            "globalPct": 42.9
-          },
-          {
-            "apiName": "DECO_UNLOCK_10",
-            "name": "Home Stylist",
-            "description": "Purchase 10 decorations.",
-            "icon": "36285f7c19898e164c074a6db4f2a0eb220371ae",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1745250223,
-            "globalPct": 65.8
-          },
-          {
-            "apiName": "UNLOCK_ROOM_10002",
-            "name": "New Space",
-            "description": "Unlock your second room.",
-            "icon": "c5c27c892b919df5b2ea9ffedd633fbe83a9c039",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1745254188,
-            "globalPct": 72.5
-          },
-          {
-            "apiName": "COMPLETE_TIMER_10",
-            "name": "Time Master",
-            "description": "Complete 10 timer sessions.",
-            "icon": "a4b02440e781803ad5507ecd9d949dc3867138dd",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1745252824,
-            "globalPct": 11
-          },
-          {
-            "apiName": "COMPLETE_TODO_100",
-            "name": "Task Master",
-            "description": "Complete 100 to-do items.",
-            "icon": "7bfd2f22650d08dda399687b21d5bc9c0f3936cd",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1745249990,
-            "globalPct": 6
-          },
-          {
-            "apiName": "PLAY_BGM_TIME_HOUR_10",
-            "name": "Lo-Fi Lover",
-            "description": "Listen to music for 10 hours.",
-            "icon": "ac76dae9eb4d63237c625315c686d51d223ed3d2",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1745349881,
-            "globalPct": 55.8
-          },
-          {
-            "apiName": "DECO_UNLOCK_100",
-            "name": "Cozy Curator",
-            "description": "Purchase 100 decorations.",
-            "icon": "4629f20e030b9f9656ffc31d0d43bd8e9cf3c39a",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1745446515,
-            "globalPct": 15
-          },
-          {
-            "apiName": "UNLOCK_PET_31001",
-            "name": "Hello, Little Fox!",
-            "description": "Unlock a fox.",
-            "icon": "4ac2627cdedc3aa3b86ec3b51a4d54a61b75e587",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1745443512,
-            "globalPct": 51
-          },
-          {
-            "apiName": "UNLOCK_ROOM_10003",
-            "name": "Cozy Room",
-            "description": "Unlock your third room.",
-            "icon": "87346283eef7580cd1f7a87d2b8586f559f4eabc",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1745359331,
-            "globalPct": 54.4
-          },
-          {
-            "apiName": "LEVEL_UP_100",
-            "name": "Level 100",
-            "description": "Reach level 100.",
-            "icon": "c281c379ad4ca5093552cdd50b3fc86ebb69d11c",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1745768931,
-            "globalPct": 37.5
-          },
-          {
-            "apiName": "PLAY_BGM_TIME_HOUR_100",
-            "name": "Lo-Fi Room",
-            "description": "Listen to music for 100 hours.",
-            "icon": "06d9122c19072144db7e616cfb1523fc5efafaff",
-            "hidden": false,
-            "unlocked": true,
-            "unlockTime": 1746372441,
-            "globalPct": 23.9
-          }
-        ]
-      }
-    },
-    {
       "appId": 306020,
       "name": "Bloons TD5",
-      "playtimeHours": 98.8,
+      "playtimeHours": 100.4,
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/306020/b584e669fff85196944f692bebce56200d52bd92.jpg",
       "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/306020/header.jpg?t=1770223235",
       "genres": [
@@ -58937,7 +58770,7 @@
       "libraryHeaderUrl": null,
       "achievements": {
         "total": 135,
-        "unlocked": 80,
+        "unlocked": 83,
         "items": [
           {
             "apiName": "BTD5_OnlyOne",
@@ -59115,8 +58948,8 @@
             "description": "Earn all 3 medals on Challenger Deep co-op map",
             "icon": "5374ff2c31b0d0e57810e18753c5b1ea919273f6",
             "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
+            "unlocked": true,
+            "unlockTime": 1798554285,
             "globalPct": 1.4
           },
           {
@@ -59735,8 +59568,8 @@
             "description": "Earn all 3 medals on Runway co-op map",
             "icon": "a883dd2fa22c7224c56cd1ab0cbbc8fc3bb81190",
             "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
+            "unlocked": true,
+            "unlockTime": 1798552241,
             "globalPct": 1.5
           },
           {
@@ -60005,8 +59838,8 @@
             "description": "Earn all 3 medals on Unfair Share co-op map",
             "icon": "f1bd0d3e25d80d04631cbaa731051024bbcfcc04",
             "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
+            "unlocked": true,
+            "unlockTime": 1798550390,
             "globalPct": 1.3
           },
           {
@@ -60188,6 +60021,173 @@
             "unlocked": false,
             "unlockTime": 0,
             "globalPct": 2.4
+          }
+        ]
+      }
+    },
+    {
+      "appId": 3511030,
+      "name": "Mini Cozy Room: Lo-Fi",
+      "playtimeHours": 99.9,
+      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/3511030/ecb3d143001b2a7b6be6eacc56a958bb1018b89c.jpg",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3511030/6a28b45410fec226b4887c8c4c74dc63955051d1/header_alt_assets_0.jpg?t=1775038465",
+      "genres": [
+        "Casual",
+        "Indie"
+      ],
+      "playerModes": [
+        "Single-player",
+        "Multi-player",
+        "Co-op",
+        "Online Co-op"
+      ],
+      "hardwareSupport": [],
+      "releaseDate": "Mar 30, 2025",
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3511030/19e8370ae4cc984d3f8062b3f7efa3d82260df43/library_600x900_2x.jpg",
+      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3511030/63c576a458ec79183c38d2a2961e22425d983006/library_header_2x.jpg",
+      "achievements": {
+        "total": 14,
+        "unlocked": 14,
+        "items": [
+          {
+            "apiName": "LEVEL_UP_2",
+            "name": "Level Up!",
+            "description": "Reach level 2 for the first time.",
+            "icon": "c517897d393dc0f377dc69281ff69c99c4b8e974",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1745249851,
+            "globalPct": 94.3
+          },
+          {
+            "apiName": "UNLOCK_PET_10002",
+            "name": "New Companion",
+            "description": "Unlock a new pet.",
+            "icon": "f2401bd5d20b5350085f905caec1edf565caf42f",
+            "hidden": false,
+            "unlocked": false,
+            "unlockTime": 0,
+            "globalPct": 84.8
+          },
+          {
+            "apiName": "PLAY_BGM_10",
+            "name": "Lo-Fi Critic",
+            "description": "Listen to 10 different tracks.",
+            "icon": "eada376e8be2295b4702ae3a7287522350f9b272",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1745250033,
+            "globalPct": 82.6
+          },
+          {
+            "apiName": "PLAY_AMBIENCE_10",
+            "name": "Layers of Calm",
+            "description": "Listen to 10 different ambiences.",
+            "icon": "a9e8bc7f8de8ecb0e50915863b602f235ca65695",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1745250254,
+            "globalPct": 42.9
+          },
+          {
+            "apiName": "DECO_UNLOCK_10",
+            "name": "Home Stylist",
+            "description": "Purchase 10 decorations.",
+            "icon": "36285f7c19898e164c074a6db4f2a0eb220371ae",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1745250223,
+            "globalPct": 65.8
+          },
+          {
+            "apiName": "UNLOCK_ROOM_10002",
+            "name": "New Space",
+            "description": "Unlock your second room.",
+            "icon": "c5c27c892b919df5b2ea9ffedd633fbe83a9c039",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1745254188,
+            "globalPct": 72.5
+          },
+          {
+            "apiName": "COMPLETE_TIMER_10",
+            "name": "Time Master",
+            "description": "Complete 10 timer sessions.",
+            "icon": "a4b02440e781803ad5507ecd9d949dc3867138dd",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1745252824,
+            "globalPct": 11
+          },
+          {
+            "apiName": "COMPLETE_TODO_100",
+            "name": "Task Master",
+            "description": "Complete 100 to-do items.",
+            "icon": "7bfd2f22650d08dda399687b21d5bc9c0f3936cd",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1745249990,
+            "globalPct": 6
+          },
+          {
+            "apiName": "PLAY_BGM_TIME_HOUR_10",
+            "name": "Lo-Fi Lover",
+            "description": "Listen to music for 10 hours.",
+            "icon": "ac76dae9eb4d63237c625315c686d51d223ed3d2",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1745349881,
+            "globalPct": 55.8
+          },
+          {
+            "apiName": "DECO_UNLOCK_100",
+            "name": "Cozy Curator",
+            "description": "Purchase 100 decorations.",
+            "icon": "4629f20e030b9f9656ffc31d0d43bd8e9cf3c39a",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1745446515,
+            "globalPct": 15
+          },
+          {
+            "apiName": "UNLOCK_PET_31001",
+            "name": "Hello, Little Fox!",
+            "description": "Unlock a fox.",
+            "icon": "4ac2627cdedc3aa3b86ec3b51a4d54a61b75e587",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1745443512,
+            "globalPct": 51
+          },
+          {
+            "apiName": "UNLOCK_ROOM_10003",
+            "name": "Cozy Room",
+            "description": "Unlock your third room.",
+            "icon": "87346283eef7580cd1f7a87d2b8586f559f4eabc",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1745359331,
+            "globalPct": 54.4
+          },
+          {
+            "apiName": "LEVEL_UP_100",
+            "name": "Level 100",
+            "description": "Reach level 100.",
+            "icon": "c281c379ad4ca5093552cdd50b3fc86ebb69d11c",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1745768931,
+            "globalPct": 37.5
+          },
+          {
+            "apiName": "PLAY_BGM_TIME_HOUR_100",
+            "name": "Lo-Fi Room",
+            "description": "Listen to music for 100 hours.",
+            "icon": "06d9122c19072144db7e616cfb1523fc5efafaff",
+            "hidden": false,
+            "unlocked": true,
+            "unlockTime": 1746372441,
+            "globalPct": 23.9
           }
         ]
       }
@@ -138903,6 +138903,24 @@
       }
     },
     {
+      "appId": 404790,
+      "name": "Godot Engine",
+      "playtimeHours": 20.9,
+      "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/404790/057ae868c1d0975b941d73f58d1dc17c8a15a090.jpg",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/404790/c729c37f6f294e20b5873a560a58e5164ab35a04/header.jpg?t=1759433471",
+      "genres": [
+        "Game Development"
+      ],
+      "playerModes": [],
+      "hardwareSupport": [
+        "Partial Controller Support"
+      ],
+      "releaseDate": "Feb 23, 2016",
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/404790/library_600x900_2x.jpg",
+      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/404790/c729c37f6f294e20b5873a560a58e5164ab35a04/library_header_2x.jpg",
+      "achievements": null
+    },
+    {
       "appId": 1345860,
       "name": "Grapple Dog",
       "playtimeHours": 20.7,
@@ -145171,7 +145189,7 @@
     {
       "appId": 398710,
       "name": "Timberman",
-      "playtimeHours": 19,
+      "playtimeHours": 19.2,
       "iconUrl": "https://media.steampowered.com/steamcommunity/public/images/apps/398710/fa15e1b976f0e202c763c176c849a98e03d36559.jpg",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/398710/header.jpg",
       "genres": [],
@@ -145182,7 +145200,7 @@
       "libraryHeaderUrl": null,
       "achievements": {
         "total": 20,
-        "unlocked": 19,
+        "unlocked": 20,
         "items": [
           {
             "apiName": "NEW_ACHIEVEMENT_1_0",
@@ -145310,8 +145328,8 @@
             "description": "Beat 10 much stronger opponents in multiplayer",
             "icon": "f73c31cd1b2d3470494af143d4164ccbd080719c",
             "hidden": false,
-            "unlocked": false,
-            "unlockTime": 0,
+            "unlocked": true,
+            "unlockTime": 1798594092,
             "globalPct": 5.2
           },
           {
@@ -377549,8 +377567,7 @@
       "dateAdded": 1602011528,
       "priority": 0,
       "name": "App 42680",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/42680/header.jpg?t=1788479870",
-      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/42680/library_600x900_2x.jpg"
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/42680/header.jpg?t=1788479870"
     },
     {
       "appId": 91600,
@@ -378241,7 +378258,7 @@
       "dateAdded": 1635423098,
       "priority": 0,
       "name": "App 498310",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/498310/0f89b3d06f0561d6d9dd69490e3a7e3d8ec8144c/header.jpg?t=1797390240",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/498310/0f89b3d06f0561d6d9dd69490e3a7e3d8ec8144c/header.jpg?t=1798425685",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/498310/9dc11dd75f05b8769d4eb8ff35fe9fab1ea5a514/library_capsule_2x.jpg"
     },
     {
@@ -379292,7 +379309,7 @@
       "dateAdded": 1593087169,
       "priority": 0,
       "name": "Cloudpunk",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/746850/header.jpg",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/746850/header.jpg?t=1729027817",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/746850/library_600x900_2x.jpg"
     },
     {
@@ -379300,7 +379317,7 @@
       "dateAdded": 1617959696,
       "priority": 0,
       "name": "AWAY: The Survival Series",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/750200/header.jpg",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/750200/header.jpg?t=1739840210",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/750200/library_600x900_2x.jpg"
     },
     {
@@ -379308,7 +379325,7 @@
       "dateAdded": 1640607398,
       "priority": 0,
       "name": "Slice of Sea",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/750290/header.jpg",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/750290/header.jpg?t=1748509146",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/750290/library_600x900_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/750290/library_header.jpg"
     },
@@ -379317,7 +379334,7 @@
       "dateAdded": 1784476827,
       "priority": 0,
       "name": "Scientific project: Optic",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/752290/header.jpg",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/752290/15a499844e1f0eb4671c936382529e34f2b5da89/header.jpg?t=1797842052",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/752290/cd373376f2fd6f4acfe2ecb02fdf265bfbd39151/library_capsule_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/752290/15a499844e1f0eb4671c936382529e34f2b5da89/library_header_2x.jpg"
     },
@@ -379326,7 +379343,7 @@
       "dateAdded": 1607460004,
       "priority": 0,
       "name": "Sniper Elite VR",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/752480/header.jpg",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/752480/header.jpg?t=1795622049",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/752480/library_600x900_2x.jpg"
     },
     {
@@ -379334,7 +379351,7 @@
       "dateAdded": 1592340823,
       "priority": 0,
       "name": "Outer Wilds",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/753640/header.jpg",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/753640/079ae4a7ff4b5875adc5c63c4c0b84e5a3e6966b/header.jpg?t=1785424341",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/753640/library_600x900_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/753640/cf6845ca2d307ea8da4af903f3596f521346839e/library_header_2x.jpg"
     },
@@ -379447,7 +379464,7 @@
       "dateAdded": 1539807012,
       "priority": 412,
       "name": "The Jackbox Party Pack 5",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/774461/header.jpg",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/774461/header.jpg?t=1797022764",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/774461/library_600x900_2x.jpg"
     },
     {
@@ -379552,7 +379569,7 @@
       "dateAdded": 1528827082,
       "priority": 434,
       "name": "Assassin's Creed® Odyssey",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/812140/header.jpg",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/812140/header.jpg?t=1793886405",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/812140/library_600x900_2x.jpg"
     },
     {
@@ -379560,7 +379577,7 @@
       "dateAdded": 1654798340,
       "priority": 0,
       "name": "ANIMAL WELL",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/813230/header.jpg",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/813230/header.jpg?t=1788379439",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/813230/library_600x900_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/813230/library_header.jpg"
     },
@@ -379592,7 +379609,7 @@
       "dateAdded": 1537467017,
       "priority": 438,
       "name": "Kingdom Rush Origins - Tower Defense",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/816340/header.jpg",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/816340/header.jpg?t=1797536391",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/816340/library_600x900.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/816340/library_header_2x.jpg"
     },
@@ -379733,7 +379750,7 @@
       "dateAdded": 1642797670,
       "priority": 0,
       "name": "Return to Nangrim",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/860210/d3a3440f81106ca2385f82e6568a5f4ecacd2e83/header.jpg?t=1786658303",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/860210/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/860210/library_600x900_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/860210/f6c4da719b437cc605247cdb6968262e29e60ed6/library_header_2x.jpg"
     },
@@ -379833,7 +379850,7 @@
       "dateAdded": 1699908274,
       "priority": 0,
       "name": "SCP: 5K",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/872670/header.jpg?t=1796937821",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/872670/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/872670/024ee86006ee0ca81af9e84f3ff84e6373f7b153/library_capsule_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/872670/79c6ab18d18bba41f7fcacd07173c589ca2df6ca/library_header_2x.jpg"
     },
@@ -379975,8 +379992,8 @@
       "priority": 0,
       "name": "Mike goes on hike",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/912000/header.jpg",
-      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/912000/3b58cb9dd20ff928bce5c8f4eb16fe003ce00ef5/library_capsule_2x.jpg",
-      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/912000/fe30662e9aacf274cfcd21f3b52a883405bbe6c9/library_header_2x.jpg"
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/912000/5a75bf764f156b380fe7cb5228b7a2930751fb38/library_capsule_2x.jpg",
+      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/912000/a8b9e0a63040ea2e11dfa41bc69c1679b3f00a3c/library_header_2x.jpg"
     },
     {
       "appId": 913720,
@@ -380826,7 +380843,7 @@
       "dateAdded": 1567431259,
       "priority": 0,
       "name": "Gears 5",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1097840/header.jpg?t=1780003997",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1097840/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1097840/library_600x900_2x.jpg"
     },
     {
@@ -380842,7 +380859,7 @@
       "dateAdded": 1566342590,
       "priority": 0,
       "name": "Battle Planet - Judgement Day",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1099170/header.jpg",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1099170/header.jpg?t=1730223520",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1099170/library_600x900_2x.jpg"
     },
     {
@@ -380858,7 +380875,7 @@
       "dateAdded": 1585310257,
       "priority": 0,
       "name": "The Room VR: A Dark Matter",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1104380/header.jpg?t=1646758373",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1104380/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1104380/library_600x900_2x.jpg"
     },
     {
@@ -384377,8 +384394,8 @@
       "priority": 0,
       "name": "Super Zoo Story",
       "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1631920/header.jpg",
-      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1631920/5b88b88275d9b84ee3c4dde2c74ab00bd6cf70f8/library_capsule_2x.jpg",
-      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1631920/5c51e4af7f69909364d90719bdffc0da89b5fa0b/library_header_2x.jpg"
+      "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1631920/bdb40d7f4414b060f60ff90e5e2acb0d5f07f82d/library_capsule_2x.jpg",
+      "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1631920/f3ce3a7183ff11020796f6eb5ea035ac68069c91/library_header_2x.jpg"
     },
     {
       "appId": 1634220,
@@ -387260,7 +387277,7 @@
       "dateAdded": 1683631360,
       "priority": 0,
       "name": "Riders Republic",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2290180/5427bea5b9a92b69a446b70af45e52a0f6919826/header_alt_assets_7.jpg?t=1796892686",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/2290180/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2290180/2d8b6957dd44011ce53faeaa60ccef5d37ff07e4/library_capsule_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2290180/c384df0cbfeba26c167fab3d30961f3850b17b3d/library_header_2x.jpg"
     },
@@ -387305,7 +387322,7 @@
       "dateAdded": 1710119574,
       "priority": 0,
       "name": "Into the Radius 2",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2307350/c392da3c356501b682aca2645f990f14d39bfea4/header.jpg?t=1796988059",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/2307350/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2307350/6fc497a866ce6b849cb1fe8b4370dc33530900dd/library_capsule_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2307350/dd0caf73f4f1e768458707969e6d4bc6976392a8/library_header_2x.jpg"
     },
@@ -387377,7 +387394,7 @@
       "dateAdded": 1718473465,
       "priority": 0,
       "name": "God of War Ragnarök",
-      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322010/header.jpg?t=1776465233",
+      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/2322010/header.jpg",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322010/library_600x900_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322010/library_header.jpg"
     },
@@ -391343,7 +391360,7 @@
       "dateAdded": 1745427049,
       "priority": 0,
       "name": "Melvor Idle 2",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/3218350/header.jpg",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3218350/21b3f6881a12eef86b7c17b21640b396f3510f92/header.jpg?t=1798349404",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3218350/4b8c5ecdbd2acfb8f0dfc4f005047f817034be2b/library_capsule_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3218350/21b3f6881a12eef86b7c17b21640b396f3510f92/library_header_2x.jpg"
     },
@@ -392441,7 +392458,7 @@
       "dateAdded": 1782907711,
       "priority": 0,
       "name": "Tenebyss",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/3516100/header.jpg",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3516100/header.jpg?t=1796088216",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3516100/8ad13daaf801135e85d08cba63732163da8eee9e/library_600x900_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3516100/c0485be9126c84b6b1476310b96f8448b36be5bd/library_header_2x.jpg"
     },
@@ -396294,7 +396311,7 @@
       "dateAdded": 1784064574,
       "priority": 0,
       "name": "App 4534960",
-      "headerUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/4534960/header.jpg",
+      "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4534960/7ddef53346afe3e3d4d479dbed740cdb38cfe09a/header.jpg?t=1797357465",
       "libraryCapsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4534960/215c905ee667e229cfd21280a335f4f049333276/library_capsule_2x.jpg",
       "libraryHeaderUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4534960/7ddef53346afe3e3d4d479dbed740cdb38cfe09a/library_header_2x.jpg"
     },
